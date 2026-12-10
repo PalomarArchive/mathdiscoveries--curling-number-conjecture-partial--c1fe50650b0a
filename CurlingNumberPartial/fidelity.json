@@ -1,0 +1,267 @@
+{
+  "schema_version": 2,
+  "target": "CurlingNumberPartial",
+  "spec_module": "Challenge",
+  "discipline": "pure-math",
+  "sources_sha256": "320d27c596ce9bee5728c660871227eaf0beb091dfa34da540efbb4d293a5f24",
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "open_problems": [
+    {
+      "lean_def": "CurlingNumberPartial.CurlingNumberConjecture",
+      "source_quote": "`CurlingNumberConjecture` (registered open problem, Chaffin and Sloane, `arXiv:0912.2382`, Conjecture 1) is `∀ S₀ : List ℤ, S₀ ≠ [] → ∃ m, k (S S₀ m) = 1`. It is stated, never assumed.",
+      "open_citation": "open Curling Number Conjecture, B. Chaffin and N. J. A. Sloane, \"The curling number conjecture\", arXiv:0912.2382, Conjecture 1",
+      "lean_statement_sha256": "2d5ed7e08f5ce556b42c72e8dfc4a6334552da9cd1e78068962c1cf18aa27040"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "recurrent_2223222",
+      "informal_statement": "Internal corollary of T2 at bound `B + 2` (dropping the last two appended entries `3, 2`); likewise vacuous if the conjecture holds, certified via `recurrent_2223222_cond`. For every nonempty integer seed `L` whose orbit never reaches one (`k (S L n) ≠ 1` for all `n`), for every `B` there is `t ≥ B` such that `[2,2,2,3,2,2,2]` is a suffix of `S L t`.",
+      "lean_theorem": "CurlingNumberPartial.recurrent_2223222",
+      "lean_statement_sha256": "f5ac6fc92ac4470fde291de17afa16bb9605949ba348166638c97453693a34d7",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Challenge.lean (recurrent_2223222) and the informal claim ledger, T1. For every nonempty integer seed avoiding output one for all time and every lower bound B, there is a stage t ≥ B whose state ends in 2223222. This is the ledger’s shorter recurrence. Apply T2 beyond B+2 and remove the final two appends. `Sanity.lean` (`recurrent_2223222_cond`) equates existence of the seed and a bound with failure of the open conjecture. Sanity.lean: `recurrent_2223222_cond` proves that the existence of a nonempty seed with all outputs different from one, together with a natural bound B, is equivalent to ¬CurlingNumberConjecture. B can be zero. This gives both directions of satisfiability, without a counterexample.",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CurlingNumberPartial.CurlingNumberConjecture",
+      "conditional_witness": "CurlingNumberPartial.recurrent_2223222_cond",
+      "conditional_statement": "(∃ (L : List ℤ) (_ : L ≠ []) (_ : ∀ (n : ℕ), CurlingNumberPartial.k (CurlingNumberPartial.S L n) ≠ 1) (B : ℕ), True) ↔ ¬CurlingNumberPartial.CurlingNumberConjecture"
+    },
+    {
+      "claim_id": "recurrent_222322232",
+      "informal_statement": "For every nonempty integer seed `L` whose orbit never reaches one (`k (S L n) ≠ 1` for all `n`), for every `B` there is `t ≥ B` such that `[2,2,2,3,2,2,2,3,2]` is a suffix of `S L t`. Proof engine of T3; its hypotheses are jointly satisfiable if and only if `¬ CurlingNumberConjecture`, certified via `recurrent_222322232_cond`.",
+      "lean_theorem": "CurlingNumberPartial.recurrent_222322232",
+      "lean_statement_sha256": "555b35fddf371c70b898d715ce0541748a60d3c765a301c88ad20cfa5c6db806",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Challenge.lean (recurrent_222322232) and the informal claim ledger, T2. The same nonempty, never-one hypothesis gives the suffix 222322232 at some stage at or after each prescribed B. T2 is the ledger’s recurrence engine for T3. `Sanity.lean` (`recurrent_222322232_cond`) gives exactly the same satisfiability equivalence as T1, without exhibiting such a seed. Sanity.lean: `recurrent_222322232_cond` reuses the equivalence for T1 because the two theorems have identical input requirements. An actual never-one seed would refute the open conjecture.",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CurlingNumberPartial.CurlingNumberConjecture",
+      "conditional_witness": "CurlingNumberPartial.recurrent_222322232_cond",
+      "conditional_statement": "(∃ (L : List ℤ) (_ : L ≠ []) (_ : ∀ (n : ℕ), CurlingNumberPartial.k (CurlingNumberPartial.S L n) ≠ 1) (B : ℕ), True) ↔ ¬CurlingNumberPartial.CurlingNumberConjecture"
+    },
+    {
+      "claim_id": "missing_232223_int",
+      "informal_statement": "Every nonempty integer seed `L` that does not contain `[2,3,2,2,2,3]` as a contiguous factor reaches one: `∃ n, k (S L n) = 1`. (Contains, without step bounds, the reach-1 statements of `doi:10.5281/zenodo.24703427`, `doi:10.5281/zenodo.24711952`, and `doi:10.5281/zenodo.24711964`; none of their step bounds is recovered.)",
+      "lean_theorem": "CurlingNumberPartial.reaches_one_of_missing_232223_int",
+      "lean_statement_sha256": "e1c425d688db89ded9b5900146208e441480d8cc46b4d769a6ae61d995599837",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Challenge.lean (reaches_one_of_missing_232223_int) and the informal claim ledger, T3. Every nonempty integer seed lacking the contiguous factor 232223 reaches output one at some stage. The omission concerns the initial list only. T3 supplies existence without a step bound or an alphabet restriction. Sanity.lean: `reaches_one_of_missing_232223_int_nonvacuous` supplies [3,2,2,2,3,2,2,2] and certifies the six-entry exclusion.",
+      "nonvacuous_witness": "CurlingNumberPartial.reaches_one_of_missing_232223_int_nonvacuous"
+    },
+    {
+      "claim_id": "missing_32223",
+      "informal_statement": "Internal corollary of T3 (the `{2, 3}` entry hypothesis is unused). Every nonempty seed `L` with every entry equal to `2` or `3` that does not contain `[3,2,2,2,3]` as a contiguous factor reaches one: `∃ n, k (S L n) = 1`.",
+      "lean_theorem": "CurlingNumberPartial.reaches_one_of_missing_32223",
+      "lean_statement_sha256": "e438b0ce2b95fc93b9714604750b651673a8b6a6a2162b0e3816c98d29ace41c",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Challenge.lean (reaches_one_of_missing_32223) and the informal claim ledger, T4. A nonempty seed over {2,3} omitting the contiguous factor 32223 reaches one. T4 retains the ledger’s binary premise even though forbidding this factor already implies T3’s omission for any integer seed. Sanity.lean: `reaches_one_of_missing_32223_nonvacuous` supplies [2,2,2,3,2,2,3] and certifies both binary membership and the five-entry exclusion.",
+      "nonvacuous_witness": "CurlingNumberPartial.reaches_one_of_missing_32223_nonvacuous"
+    },
+    {
+      "claim_id": "missing_2223",
+      "informal_statement": "Internal corollary of T3. Every nonempty integer seed `L` that does not contain `[2,2,2,3]` as a contiguous factor reaches one: `∃ t, k (S L t) = 1`.",
+      "lean_theorem": "CurlingNumberPartial.reaches_one_of_missing_three_twos_then_three",
+      "lean_statement_sha256": "ed2e5de2338afc94d91fdbd48711c6c27b351e08c45b9ac0afd771d47cde8243",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Challenge.lean (reaches_one_of_missing_three_twos_then_three) and the informal claim ledger, T5. Every nonempty integer seed omitting the contiguous factor 2223 reaches one. Since 2223 occurs within T3’s forbidden word, the four-letter exclusion suffices, as in ledger T5. Sanity.lean: `reaches_one_of_missing_three_twos_then_three_nonvacuous` supplies [2,2,3,2,2,3] and certifies omission of 2223.",
+      "nonvacuous_witness": "CurlingNumberPartial.reaches_one_of_missing_three_twos_then_three_nonvacuous"
+    },
+    {
+      "claim_id": "no_adjacent_23",
+      "informal_statement": "Internal corollary of T3. Every nonempty integer seed `L` that does not contain `[2,3]` as a contiguous factor reaches one: `∃ n, k (S L n) = 1`.",
+      "lean_theorem": "CurlingNumberPartial.reaches_one_of_no_adjacent_two_three",
+      "lean_statement_sha256": "f426000bbf4dfd18d9918c9947ab8c07b4219b9e5ebbb6038e9edc92581eea93",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Challenge.lean (reaches_one_of_no_adjacent_two_three) and the informal claim ledger, T6. Every nonempty integer seed without an adjacent 2 immediately followed by 3 reaches one. This ordered pair is a factor of T3’s forbidden word. T6 permits separate occurrences of both values. Sanity.lean: `reaches_one_of_no_adjacent_two_three_nonvacuous` supplies [3,3,2,2,5,5], which contains both 2 and 3 and satisfies the ordered-pair exclusion.",
+      "nonvacuous_witness": "CurlingNumberPartial.reaches_one_of_no_adjacent_two_three_nonvacuous"
+    },
+    {
+      "claim_id": "no_consecutive_large",
+      "informal_statement": "Derivable from `arXiv:math/0602498` §5.1 plus the append bound (also an internal corollary of T6); not claimed as new. Every nonempty integer seed `S₀` such that no entry `x ≥ 2` of `S₀` has `x + 1` also an entry of `S₀` reaches one: `∃ m, k (S S₀ m) = 1`.",
+      "lean_theorem": "CurlingNumberPartial.curling_number_conjecture_of_no_consecutive_large_values",
+      "lean_statement_sha256": "1c172622915067ff1ddc4da7e5c4b32ae8c2f2608e6a902c25b236718172e127",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Challenge.lean (curling_number_conjecture_of_no_consecutive_large_values) and the informal claim ledger, T7. For every nonempty integer seed, if each member x ≥ 2 has its successor x+1 absent everywhere in the seed, some stage has output one. Ledger T7 concerns membership anywhere, independent of position and order. Its hypothesis implies the exclusion in T6. Sanity.lean: `curling_number_conjecture_of_no_consecutive_large_values_nonvacuous` supplies [2,4,4,2,4,4,6,6] with the required global membership gap.",
+      "nonvacuous_witness": "CurlingNumberPartial.curling_number_conjecture_of_no_consecutive_large_values_nonvacuous"
+    },
+    {
+      "claim_id": "squares_13",
+      "informal_statement": "Equivalent by contraposition to a constraint on any nonempty integer orbit that never reaches curling number one: in every such orbit, arbitrarily late states have no terminal square `Q ++ Q` with `Q` nonempty and `Q.length ≤ 13`. Stated as an implication in `Challenge.lean`: for every nonempty integer seed `L`, if there is `B` such that every state `S L t` with `t ≥ B`, for which `k (S L i) ≠ 1` for all `i ≤ t`, ends in a square `Q ++ Q` with `Q` nonempty and `Q.length ≤ 13`, then `∃ t, k (S L t) = 1`. (For any seed that reaches one, the `∀ i ≤ t, k (S L i) ≠ 1` guard activates only on the finite pre-1 prefix, so the premise holds automatically for every `B` past the first `1`.)",
+      "lean_theorem": "CurlingNumberPartial.reaches_one_of_eventual_squares_thirteen",
+      "lean_statement_sha256": "bd2db4c939587db91462c555e15b5c68d8373954c0fcd6afb2397a801f13e89a",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Challenge.lean (reaches_one_of_eventual_squares_thirteen) and the informal claim ledger, T8. For a nonempty integer seed, suppose some B works for every t ≥ B with all outputs through t different from one. Each such state must end in two copies of some nonempty root of length at most 13, allowed to vary with t. Then one occurs. Equivalently, in a never-one orbit every B admits a t ≥ B with no such square. The guard is then always true. On a reaching orbit the conclusion is already true and the inclusive guard fails starting at the first one. This gives both directions of ledger T8’s classical reformulation. Sanity.lean: `reaches_one_of_eventual_squares_thirteen_nonvacuous` uses [2,2,2,3,2,2] and B=0. It supplies roots at each stage strictly before the first one at stage 8. The witness exercises the finite pre-1 prefix. The substantive claim on a never-1 orbit is the contrapositive.",
+      "nonvacuous_witness": "CurlingNumberPartial.reaches_one_of_eventual_squares_thirteen_nonvacuous"
+    },
+    {
+      "claim_id": "bounded_cube_periods",
+      "informal_statement": "Equivalent by contraposition to a constraint on any nonempty integer orbit that never reaches curling number one: for every `P`, arbitrarily late states with curling number `3` in such an orbit have every terminal cube root of length `> P`. Stated as an implication in `Challenge.lean`: for every nonempty integer seed `L` and all `N, P`, if every state `S L n` with `n ≥ N`, `k (S L n) = 3`, and `k (S L t) ≠ 1` for all `t < n` ends in a cube `Y ++ Y ++ Y` with `Y` nonempty and `Y.length ≤ P`, then `∃ n, k (S L n) = 1`. (For any seed that reaches one, the `∀ t < n, k (S L t) ≠ 1` guard activates only on the finite prefix up to the first `1`, so the premise holds automatically for every `N` past the first `1`.)",
+      "lean_theorem": "CurlingNumberPartial.reaches_one_of_bounded_exact_three_periods",
+      "lean_statement_sha256": "83ac9e64de79f5058e79d12ac7f01ea255fc4b4d8d9cbcb016b76c537debe4d0",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Challenge.lean (reaches_one_of_bounded_exact_three_periods) and the informal claim ledger, T9. Fix a nonempty integer seed and arbitrary naturals N,P. Suppose every n ≥ N with current output exactly three and no one strictly earlier ends in three copies of a nonempty root of length at most P. Then the orbit reaches one. On a never-one orbit, negating the premise for each N,P gives some n ≥ N with output three and every terminal cube root longer than P. Such a cube exists by `Defs.lean` (`k_attained`). Conversely those late states contradict any proposed N,P under the never-one hypothesis. On a reaching orbit, at the first one the strict history guard can still hold but the exact-three test fails. This matches both readings of ledger T9. Sanity.lean: `reaches_one_of_bounded_exact_three_periods_nonvacuous` uses [2,2,2,3,2,2], N=0 and P=4. Its exact-three cases are stages 1, 5 and 6. At stage 8 the output is one and thereafter the strict history guard fails. The witness exercises the finite pre-1 prefix. The substantive claim on a never-1 orbit is the contrapositive.",
+      "nonvacuous_witness": "CurlingNumberPartial.reaches_one_of_bounded_exact_three_periods_nonvacuous"
+    },
+    {
+      "claim_id": "fourth_power_85",
+      "informal_statement": "Derivable from `arXiv:math/0602498` §4.6 (first `5` of `A^(3)` at position `343`, so `4 * Y.length ≤ 341`) and §3; not claimed as new. For all lists `W, X, Y` and stages `n < m` (with no restriction on `W.length`) such that `k (S W n) < 3`, if `k (S W j) ≤ 4` for every `j` with `n < j ≤ m`, and `S W m = X ++ Y^4`, then `Y.length ≤ 85`.",
+      "lean_theorem": "CurlingNumberPartial.fourth_power_root_le_eighty_five",
+      "lean_statement_sha256": "befe3b79840d3db107256850222009228a2df67ea7414e0f022707d3afba0c43",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Challenge.lean (fourth_power_root_le_eighty_five) and the informal claim ledger, T10. For arbitrary integer lists W,X,Y and natural stages n<m, assume output below three at n and at most four at each j with n<j≤m. If the state at m equals X followed by four copies of Y, then Y has length at most 85. Ledger T10 imposes no seed-length condition, and Y=[] is permitted as a trivial case. Sanity.lean: `fourth_power_root_le_eighty_five_nonvacuous` uses W=[3,3,2,3,3,2,3,3], n=0, m=5, X=[3,3,2,3,3,2,3,3,2] and Y=[3]. The fourth power is nonempty and W.length exceeds n+1.",
+      "nonvacuous_witness": "CurlingNumberPartial.fourth_power_root_le_eighty_five_nonvacuous"
+    },
+    {
+      "claim_id": "binary_run_crossing_cube",
+      "informal_statement": "Derivable from `arXiv:math/0602498` §4.6 (first `4` of `A^(2)` at position `42`); not claimed as new. For every list `W` and every `j`, if `2 ≤ k (S W (j + i)) ≤ 3` for every `i ≤ 41`, then there is `i < 41` such that `S W (j + i) = S W j ++ promotedWord 2 i`, `max 2 (k (promotedWord 2 i)) = 2`, `k (S W (j + i)) = 3`, and every terminal cube of that state (`S W (j + i) = X ++ Y^3` with `Y` nonempty) has `i < 3 * Y.length`.",
+      "lean_theorem": "CurlingNumberPartial.binary_run_has_crossing_cube",
+      "lean_statement_sha256": "bce4f2e70d2922ee92645a024dae066db8e9907c29fa7667f1429692bd2e8ded",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Challenge.lean (binary_run_has_crossing_cube) and the informal claim ledger, T11. For any integer seed and start j with outputs in {2,3} at every offset from 0 through 41 inclusive, there exists i<41 where the current state equals the starting state followed by the first i promoted letters at floor two. The promoted next output is two and the actual output is three. For every terminal cube decomposition at this state with nonempty root Y, 3|Y|>i, so the cube includes letters already present at j. The prefix equality gives agreement at all earlier offsets, as required by ledger T11. Sanity.lean: `binary_run_has_crossing_cube_nonvacuous` uses [2,2,3,2,2,2,3,2], j=0 and `bin_orbit` for every input offset through 41. The existential crossing offset comes from the compared theorem.",
+      "nonvacuous_witness": "CurlingNumberPartial.binary_run_has_crossing_cube_nonvacuous"
+    },
+    {
+      "claim_id": "high_excursions_agree",
+      "informal_statement": "Derivable from `arXiv:math/0602498` §3 (adapting Lemma 3 and Theorem 4, printed there for glue prefixes; related to `arXiv:1212.6102` Theorem 23, which assumes the conjecture, while T12 does not); not claimed as new. For all lists `A, B` and naturals `n, m, a, t` with `1 ≤ a`, `k (S A n) < a`, and `k (S B m) < a` (with no restriction on `A.length` or `B.length`), if `a ≤ k (S A (n + 1 + i))` and `a ≤ k (S B (m + 1 + i))` for every `i < t`, then `k (S A (n + 1 + i)) = k (S B (m + 1 + i))` for every `i < t`.",
+      "lean_theorem": "CurlingNumberPartial.high_excursions_agree",
+      "lean_statement_sha256": "fd31b2748c21bc7f700f80ebe6834ad7f4c9166aa924462805fbeb4f855e9306",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Challenge.lean (high_excursions_agree) and the informal claim ledger, T12. For any two integer seeds and any n,m,a,t with a≥1, suppose their outputs at n,m respectively are below a. If the next t outputs in both orbits are all at least a, the two values agree at each corresponding offset i<t, starting one stage after n and m. T12 does not constrain either seed length, require t>0, or assert agreement outside that interval. Sanity.lean: `high_excursions_agree_nonvacuous` takes distinct seeds [1] and [5,4,3,2,1], n=m=3, a=2 and t=4. Both runs satisfy the four high-output conditions, and the second seed is longer than m+1.",
+      "nonvacuous_witness": "CurlingNumberPartial.high_excursions_agree_nonvacuous"
+    },
+    {
+      "claim_id": "record_root",
+      "informal_statement": "For a nonempty seed `L` and naturals `m, p, B, t` with `L.length ≤ B < p` and `k (S L m) = 3`, suppose that every `r` with `IsPow (word L) (L.length + m) r 3` satisfies `p ≤ r`, and that every earlier stage `j < m` whose prefix `L.length + j` of `word L` ends in some cube also ends in a cube of period at most `B`. If `S L m = A ++ Y^3` with `Y.length = p`, `t + 6 * B ≤ 3 * p + 2`, and the orbit of the bare cube `Y^3` has `k (S (Y^3) t) = 1`, then `k (S L (m + t)) = 1`.",
+      "lean_theorem": "CurlingNumberPartial.reaches_one_from_record_root",
+      "lean_statement_sha256": "1bda61a8525d12d09eb447cc534b4e3b92bcb8f229815c8c0570ed467b33aa18",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Challenge.lean (reaches_one_from_record_root) and the informal claim ledger, T13. At stage m of a nonempty seed with |L|≤B<p, let the output be three and the state end in an actual cube of a specified root Y of length p. Every terminal cube period there is at least p. At every earlier cube-bearing stage some cube period is at most B. If t+6B≤3p+2 and the bare cube has output one at t, then the full orbit has output one at m+t. Ledger T13 transfers the value at that precise time and does not require a first hit. Sanity.lean: `reaches_one_from_record_root_nonvacuous` takes [1], m=44, p=4, B=1, t=2, A=gij.take 33 and Y=[2,2,2,3]. It discharges the horizon and bare-cube premise at t=2, using `gij_minimal` and `gij_earlier` for the record.",
+      "nonvacuous_witness": "CurlingNumberPartial.reaches_one_from_record_root_nonvacuous"
+    },
+    {
+      "claim_id": "cube_record_iff",
+      "informal_statement": "For a nonempty seed `L` and naturals `m, p, B` with `L.length ≤ B < p ≤ m`, suppose that `IsPow (word L) (L.length + m) p 3` holds, that every `r` with `IsPow (word L) (L.length + m) r 3` satisfies `p ≤ r`, that every earlier stage `j < m` whose prefix `L.length + j` of `word L` ends in some cube also ends in a cube of period at most `B`, that `k (S L m) = 3`, and that `k (S L (m - p)) = 2`. Then `k (S L (m + 1)) = 1` holds if and only if the last `2 * p` entries of `S L (m + 1)` have curling number one (`k ((S L (m + 1)).drop ((S L (m + 1)).length - 2 * p)) = 1`).",
+      "lean_theorem": "CurlingNumberPartial.reaches_one_after_cube_record_iff",
+      "lean_statement_sha256": "507c5d391e44c305712c167a01ac3dd646ba06ba928e2f9325a4b09d238904bd",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Challenge.lean (reaches_one_after_cube_record_iff) and the informal claim ledger, T14. For a nonempty seed with |L|≤B<p≤m, suppose the prefix at stage m admits cube period p, all current cube periods are at least p, and each earlier cube-bearing stage admits some period at most B. Require output three now and two at m−p. At the next stage the full state has curling number one exactly when its final 2p entries do. The stage bound protects m−p. The current cube fits 3p entries, so the next state is long enough for the suffix cut. Ledger T14 asserts an equivalence, allowing both sides to be false (`BARRIERS.md`, T14). Sanity.lean: `reaches_one_after_cube_record_iff_nonvacuous` uses [1] at m=44, p=4, B=1, certifying the period, minimality, earlier bound and values three now and two at stage 40. Its type witnesses the hypotheses. Both sides of the iff are false here: `README.md` and `BARRIERS.md` give k(S [1] 45)=2, and the compared equivalence gives the other side. No true/true instance is supplied.",
+      "nonvacuous_witness": "CurlingNumberPartial.reaches_one_after_cube_record_iff_nonvacuous"
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "kind": "junk_value_api",
+      "declaration": "CurlingNumberPartial.k",
+      "justification": "In Defs.lean, k_le_length explicitly exhibits exponent zero using X=L and Y=[0]. bddAbove_exponents bounds every admissible exponent by length. Thus sSup is taken on a nonempty bounded set even for [], when the maximum is zero. one_le_k and k_attained identify the usual positive maximum on the conjecture’s domain."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "CurlingNumberPartial.IsPow",
+      "justification": "Challenge.lean (IsPow) requires mp≤n and n+p≤i+mp before comparing entries. Together these imply mp+p≤i+mp, hence p≤i. At equality the predecessor index really is zero. The comparisons run from the second block through the last. At m=0 or 1 there is no comparison; p>0 and the fit requirement remain."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "CurlingNumberPartial.reaches_one_after_cube_record_iff",
+      "justification": "Challenge.lean (reaches_one_after_cube_record_iff) requires p≤m for the lookback. Its record premise unfolds IsPow to 3p≤L.length+m with p>0. By Defs.lean (S_length) the successor state has length L.length+m+1, strictly greater than 2p. Subtracting 2p gives the exact drop count and leaves exactly 2p entries."
+    }
+  ],
+  "domain_model_checks": [
+    {
+      "decl": "CurlingNumberPartial.k",
+      "discipline": "pure-math",
+      "canonical_reference": "Chaffin and Sloane, Conjecture 1, via the formal-conjectures definition identified in README.md and formalization.yaml.",
+      "restrictions": [
+        "The ordinary maximum for a nonempty word is extended to an empty input by k [] = 0."
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "restriction_excerpts": [
+        "noncomputable def k (S : List ℤ) : ℕ :=",
+        "sSup {k : ℕ | ∃ X Y : List ℤ, Y ≠ [] ∧ S = X ++ (List.replicate k Y).flatten}"
+      ],
+      "fidelity": "qualified",
+      "notes": "For a finite integer list, take the supremum of the natural exponents of its terminal repetitions with a nonempty root and arbitrary prefix. Zero is admissible even for the empty list. The admissible exponents are bounded by list length, and on a nonempty list the maximum is attained and at least one. The extension to the empty list gives zero. See `Defs.lean` (`k_le_length`, `bddAbove_exponents`, `one_le_k`, `k_attained`) and the informal claim ledger, Notation."
+    },
+    {
+      "decl": "CurlingNumberPartial.S",
+      "discipline": "pure-math",
+      "canonical_reference": "The formal-conjectures append recurrence identified in README.md and the informal claim ledger, Notation.",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "The state at stage zero is the entire integer seed. Each successor appends the preceding state’s natural curling number as an integer. Thus the output at stage n first appears in the state at n+1. The recursion accepts the empty seed as well. See `Challenge.lean` (`S`) and `Defs.lean` (`S_length`). The empty-seed recursion inherits the explicit convention for k."
+    },
+    {
+      "decl": "CurlingNumberPartial.IsPow",
+      "discipline": "pure-math",
+      "canonical_reference": "Terminal block powers of a sequence prefix, the informal claim ledger, Notation.",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "For a sequence over any type, p must be positive and m copies of a block of length p must fit in the first n entries. Within the final mp entries, each entry after the first block agrees with the entry p places earlier. The lower guard n+p ≤ i+mp and the fit condition give p ≤ i whenever a comparison is made. At m=0 the comparison is empty, and at m=1 only the block-fit requirement remains in addition to positivity. See `Challenge.lean` and `Vocab.lean` (`IsPow`) and the informal claim ledger, Notation."
+    },
+    {
+      "decl": "CurlingNumberPartial.word",
+      "discipline": "pure-math",
+      "canonical_reference": "Zero-based reading of the nested orbit prefixes, the informal claim ledger, Notation.",
+      "restrictions": [
+        "The list lookup uses default zero. Its index is in range for every seed and index."
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "restriction_excerpts": [
+        "(S L (i+1)).getD i 0",
+        "so the default `0` is"
+      ],
+      "fidelity": "qualified",
+      "notes": "Index i is zero-based in the infinite word consisting of the seed followed by all its appends. Stage i+1 already contains index i by `Defs.lean` (`S_length`), and later states preserve it by the append equation. The zero fallback in `Vocab.lean` (`word`) is unreachable even for an empty seed."
+    },
+    {
+      "decl": "CurlingNumberPartial.promotedWord",
+      "discipline": "pure-math",
+      "canonical_reference": "Floor-promoted curling recurrence from the empty word in the informal claim ledger, Notation, and the higher-order sequence context in README.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "For any natural floor a, start with an empty list and append the larger of a and the current curling number at each step, cast to an integer. This returns a finite prefix for each stage and permits a=0. See `Defs.lean` (`promotedWord`, `k_le_length`) and the informal claim ledger, Notation."
+    },
+    {
+      "decl": "CurlingNumberPartial.CurlingNumberConjecture",
+      "discipline": "pure-math",
+      "canonical_reference": "Chaffin and Sloane, arXiv:0912.2382, Conjecture 1, as registered in the informal claim ledger and README.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "Every nonempty finite integer seed has some natural stage, possibly zero, whose state has curling number one. This is a parameterless proposition in `Challenge.lean` and `Defs.lean`, registered as open in the informal claim ledger and `formalization.yaml`. It is stated and never assumed. The two equivalences in `Sanity.lean` concern its negation."
+    }
+  ],
+  "external_hypotheses": [],
+  "scope": {
+    "summary": "The ledger in the informal claim ledger covers 14 compared theorems (5 independent not found in the logged searches, 1 conditional recurrence engine, 4 internal corollaries, 4 derivable from prior literature), 6 definitions (including 1 registered open problem), 6 domain-model checks, 3 footgun sign-offs, 12 non-vacuity witnesses, and 2 conditional-on-open-problem receipts. See Challenge.lean, Sanity.lean, BARRIERS.md, formalization.yaml and receipt.json (spec_footguns and sanity).",
+    "disclosures": [
+      "I used staged text, JSON and hashes only. I performed no computational search, orbit simulation, numerical experiment or arithmetic replay. Literature classifications are those of the informal claim ledger.",
+      "I did not build or run Lean directly. Verify.lean contains the axiom queries. The supplied receipt.json has mode static_pre_seal, print_axioms_statements 212 and kernel_fidelity null."
+    ]
+  },
+  "shipped_source_files": 67
+}

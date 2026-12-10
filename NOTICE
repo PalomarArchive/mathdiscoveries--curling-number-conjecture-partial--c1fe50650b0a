@@ -1,0 +1,22 @@
+CurlingNumberPartial
+Copyright (c) 2026 Tyler B. Hughes.
+
+This package includes definitions and basic API lemmas derived from
+google-deepmind/formal-conjectures
+(FormalConjectures/Arxiv/0912.2382/CurlingNumberConjecture.lean,
+git blob 4ea43f60270f6f8802bd3a668d1bb66eb4b278e1), licensed under the
+Apache License, Version 2.0:
+
+  Copyright 2025 The Formal Conjectures Authors.
+
+Modifications from the upstream file (Apache License, Version 2.0, Section 4(b)):
+- `CurlingNumberPartial/Defs.lean`: retains `k`, `S`, and the nine basic API
+  theorems (`exponent_le_length`, `bddAbove_exponents`, `k_le_length`,
+  `one_le_k`, `k_attained`, `S_length`, `S_ne_nil`, `k_singleton`,
+  `curling_number_conjecture_singleton`) under `module` and
+  `namespace CurlingNumberPartial`, and adds `CurlingNumberConjecture` and
+  `promotedWord`.
+- `Challenge.lean`: retains `k` and `S` (with their docstrings) under `module`
+  and `namespace CurlingNumberPartial`, and adds `IsPow`, `word`,
+  `promotedWord`, `CurlingNumberConjecture`, and the 14 compared theorem
+  statements.

@@ -1,0 +1,46 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its source digest and exact shipped bytes; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged.",
+  "files": [
+    {
+      "path": "CurlingNumberPartial/README.md",
+      "source_sha256": "07110b67c846a93237833ca42c34897a60632d3a4fbe6050bcd0b6b380b26f7c",
+      "source_lines": 17,
+      "reader_sha256": "257c111bb465c9c99eef36a0c72d71e4c453c34f255aa5a2820964b2f6205bec",
+      "reader_lines": 17,
+      "summary": "standalone reader metadata export; reader prose normalized"
+    },
+    {
+      "path": "CurlingNumberPartial/fidelity.json",
+      "source_sha256": "f150522234b5ae7c79bc1e0f4767642e4ae7c644eaa3b2295d57802cead14ee9",
+      "source_lines": 307,
+      "reader_sha256": "d43525daecc6a6926bd0547d5e6bb30ec46a3dbeeaa74305bd71ce2ce4d77466",
+      "reader_lines": 267,
+      "summary": "standalone reader metadata export; shipped source digests recomputed"
+    },
+    {
+      "path": "CurlingNumberPartial/receipt.json",
+      "source_sha256": "46b9f27f0d090d4ea5391296ed08591ef653b993eef67d2bfe7d2bb95e3fc69a",
+      "source_lines": 3016,
+      "reader_sha256": "53a0ffaa7759d997c934015be0d206a5331734f0cd2a94d61e518328865f1f59",
+      "reader_lines": 2983,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "38fc13419d8a732af2d79d6d6e9c250e5c97535e9d2eeb10fe50b800efccee41",
+      "source_lines": 83,
+      "reader_sha256": "5b929cfdfaf42a3f393609cffc326759f5c356f844e6dc3e460e830b3376c5fd",
+      "reader_lines": 85,
+      "summary": "reader checksum note added"
+    },
+    {
+      "path": "formalization.yaml",
+      "source_sha256": "ea895f00351074bf2ceb480fdfb891ea1f030783e1da115e82c46dff99a208aa",
+      "source_lines": 179,
+      "reader_sha256": "338c07b40eaec90aa5370e87579a1dddc0f76e3cf07ed25510b3de4cef7bc036",
+      "reader_lines": 179,
+      "summary": "standalone reader metadata export"
+    }
+  ]
+}

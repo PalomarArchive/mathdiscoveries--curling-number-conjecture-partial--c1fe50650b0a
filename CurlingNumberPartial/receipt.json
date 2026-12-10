@@ -1,0 +1,2983 @@
+{
+  "status": "PASS",
+  "verify_file": "CurlingNumberPartial/Verify.lean",
+  "print_axioms_statements": 212,
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge.lean",
+      "line": 61,
+      "kind": "nat_truncating_sub",
+      "declaration": "CurlingNumberPartial.IsPow",
+      "snippet": "0 < p ∧ m * p ≤ n ∧ ∀ i, i < n → n + p ≤ i + m * p → x i = x (i - p)",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 46,
+      "kind": "junk_value_api",
+      "declaration": "CurlingNumberPartial.k",
+      "api": "sSup",
+      "snippet": "sSup {k : ℕ | ∃ X Y : List ℤ, Y ≠ [] ∧ S = X ++ (List.replicate k Y).flatten}",
+      "details": [
+        "sSup",
+        "SupSet.sSup"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 215,
+      "kind": "nat_truncating_sub",
+      "declaration": "CurlingNumberPartial.reaches_one_after_cube_record_iff",
+      "snippet": "(now : k (S L m) = 3) (before : k (S L (m-p)) = 2) :",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 14,
+    "exact_lean_claims": 14,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 14,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": [],
+    "nonvacuity_counts": {
+      "witnessed": 12,
+      "conditional-on-open-problem": 2,
+      "unbound": 0
+    },
+    "conditional_claims": [
+      {
+        "claim_id": "recurrent_2223222",
+        "lean_theorem": "CurlingNumberPartial.recurrent_2223222",
+        "conditional_witness": "CurlingNumberPartial.recurrent_2223222_cond",
+        "open_problem": "CurlingNumberPartial.CurlingNumberConjecture",
+        "kernel_bound": true,
+        "counted": true
+      },
+      {
+        "claim_id": "recurrent_222322232",
+        "lean_theorem": "CurlingNumberPartial.recurrent_222322232",
+        "conditional_witness": "CurlingNumberPartial.recurrent_222322232_cond",
+        "open_problem": "CurlingNumberPartial.CurlingNumberConjecture",
+        "kernel_bound": true,
+        "counted": true
+      }
+    ],
+    "open_problems": [
+      "CurlingNumberPartial.CurlingNumberConjecture"
+    ]
+  },
+  "target": "CurlingNumberPartial",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "CurlingNumberPartial/Sanity.lean",
+  "source_files": 67,
+  "sources_sha256": "320d27c596ce9bee5728c660871227eaf0beb091dfa34da540efbb4d293a5f24",
+  "per_file_sha256": {
+    "CurlingNumberPartial.lean": "1df62c4afc2390f44fe65677e7942d13ab4e7901cd70d0c1725afd5f6d7d39f3",
+    "CurlingNumberPartial/Bank/BinaryRunHasCrossingCube.lean": "8f47727b346f081badd2d9858c7acf1cd48df023e9095173f57c38b6044aed3a",
+    "CurlingNumberPartial/Bank/CurlingNumberConjectureOfNoConsecutiveLargeValues.lean": "989902f518530cf9d93e7af61c242d661493a5633c2b9c7cda9c9358064eb209",
+    "CurlingNumberPartial/Bank/FourthPowerRootLeEightyFive.lean": "8daf7563d44d959a4e67ed55e1c38e8a019d31b3f3897d2dca30958695a38cc9",
+    "CurlingNumberPartial/Bank/HighExcursionsAgree.lean": "fa9fc14cc85ea3e1ddf11e726fb12251200d8890f996e46a9b20a1c9777635f7",
+    "CurlingNumberPartial/Bank/ReachesOneAfterCubeRecordIff.lean": "1caf413af815bfc5a963a7f2127432b25ff74959a0ea5135f9d0fdb1209093c8",
+    "CurlingNumberPartial/Bank/ReachesOneFromRecordRoot.lean": "6fcf43a59a728492f27392f7defa7cf4c4531db0b85b29a096f6848b7bab5b9b",
+    "CurlingNumberPartial/Bank/ReachesOneOfBoundedExactThreePeriods.lean": "e8240354883d4b62c3de80f1d5eceb00004bb189ed22cf60de46558cdd7bc67d",
+    "CurlingNumberPartial/Bank/ReachesOneOfEventualSquaresThirteen.lean": "a9b2ed13bace374970cb61c487077d1fc161ce0e01e204c18c1c7e3ca36b3914",
+    "CurlingNumberPartial/Bank/ReachesOneOfMissing232223Int.lean": "45b5904e6912e77c10403c6d377645977aaf2a07c9d623f277704debf21a4417",
+    "CurlingNumberPartial/Bank/ReachesOneOfMissing32223.lean": "ab8172c3da375d90863bc69c490c0948468428cc91bd69fcd28075bba579aa1c",
+    "CurlingNumberPartial/Bank/ReachesOneOfMissingThreeTwosThenThree.lean": "1db3bf9d90315a6d0d3bffd621069477f34ae609a96042da79b444e032b2a05d",
+    "CurlingNumberPartial/Bank/ReachesOneOfNoAdjacentTwoThree.lean": "d58fb9efe740037eb2f3169343bae7a0b43e68bd928487c33f18e880ef370baf",
+    "CurlingNumberPartial/Bank/Recurrent2223222.lean": "ed4a4074340b6454cfc13dfc1d633b3794d78a8ac83b2dc6902dabca607e2345",
+    "CurlingNumberPartial/Bank/Recurrent222322232.lean": "6afef5eba7dafef743b0d056913862b488e7b7da317b8e7ed399bb9a5880230d",
+    "CurlingNumberPartial/Bridge.lean": "0b5eadd966048ac812fd8d02be9e6e04c36bc6aff22bae57140874e74f11c30e",
+    "CurlingNumberPartial/Defs.lean": "c7cd7a3e09af2469524c29bddad589de14850a94189ea608895a25bea54a1729",
+    "CurlingNumberPartial/Main.lean": "abf01ee6eb4744c1167ac65f95d6382027fee1088451eaa690a836b1c1fe7490",
+    "CurlingNumberPartial/Orbit.lean": "a73124cae2601f5e8952b9578162972857e12845d61861b8f0cc3aace4f54a78",
+    "CurlingNumberPartial/R64/M001.lean": "32c5b6e9bc184b03a3bc9e621e9410ec8ea615e5a32c89de3de55d44dd6918ee",
+    "CurlingNumberPartial/R64/M002.lean": "49f0d5d72c4684072c7b70fce4c81099965cd008f10b363dc8ab328a8dbb44d8",
+    "CurlingNumberPartial/R64/M004.lean": "7c8a0207dcac5779dcb876e3262a85c25a56d9684dbcdb3b596b57bf351267b4",
+    "CurlingNumberPartial/R64/M006.lean": "0de860e1dd26b8621c97f8bd8e6832714ec21286152135d9b9efc3fb66dd5d87",
+    "CurlingNumberPartial/R64/M007.lean": "ede3e598cb7034993293bedaa0876fe1ecf0930d6b6918d5a20def5e2280ea9e",
+    "CurlingNumberPartial/R64/M008.lean": "d2ff112edcee86b8e52d50fe2ba8ae279e9044d69a05a4bed78045b30600252b",
+    "CurlingNumberPartial/R64/M010.lean": "9b38f7e7562675055f0b18d688bbb70d23297fef74d9c03a0f7e59b38b11a0e1",
+    "CurlingNumberPartial/R64/M014.lean": "c7382f4336a1d7702cd7d8bf38db1bb74b8098487ae2b6ff333c9989a7e1432c",
+    "CurlingNumberPartial/R64/M016.lean": "f563d27b9a89abd0f1fc339e33b1426d3498973d7abe81e1f2698893679cc560",
+    "CurlingNumberPartial/R64/M017.lean": "46b34e858057db214679e614c2ec40bba1f9e28329cec380758c7e591dcdb87c",
+    "CurlingNumberPartial/R64/M019.lean": "63a72cc1a93fc45329f0cf7b7f9c475c1ede8d712e25ecb86e5be32415eb7b16",
+    "CurlingNumberPartial/R64/M022.lean": "fc53e54d4c3f0f425d416a1942c886c610428a0e09a8ad44e4444a7e7141e3ec",
+    "CurlingNumberPartial/R64/M027.lean": "8c3dff816cc078b96e8adfc1ca2455c2387d3c97c303eb80def4dccc64e20974",
+    "CurlingNumberPartial/R64/M030.lean": "cd1366fbf2c544dce8c207d923aa7bb3ba503c8158ee263dd01086975426bdf1",
+    "CurlingNumberPartial/R64/M031.lean": "cb2b673918dd52f1b3c81038d755eacfb1faedb2ba0b2a4ac730c83c79aa75fc",
+    "CurlingNumberPartial/R64/M032.lean": "690cc10897e5b5b25880ea10c7aa29dbc1144c133b80e60c7864598da0626383",
+    "CurlingNumberPartial/R64/M034.lean": "e15ed3c1f75496c8f4b91ca20cdd82d772c1905818b36185e2163070bad7f1a9",
+    "CurlingNumberPartial/R64/M036.lean": "2a9549ff47dd73feaca0e29c3807d72e41f3682206cad3d98c308f0183d9c3eb",
+    "CurlingNumberPartial/R64/M041.lean": "192fd82b94c6f2a48b01dae3752d6f833d3cbf9f2b1a807bbff67e34224032e5",
+    "CurlingNumberPartial/R64/M065.lean": "750d0e867802b98915849407f04078aeb423d3233282d3ada5c80cc936e3b580",
+    "CurlingNumberPartial/R64/M081.lean": "2614f69f6483950fbe7225a783f3af26ac410ee5a14cf5688c71965f73ddcbae",
+    "CurlingNumberPartial/R64/M083.lean": "b0e0c5fe3f68a93f4a92caea2eab4ac9524b92da165e816c919912e346ab598e",
+    "CurlingNumberPartial/R64/M085.lean": "237d27812de05cbf2f2cf86bcaf1338c5a75f5741066ca8d090112bff1e05a1e",
+    "CurlingNumberPartial/R64/M097.lean": "b6ec2ae024eca969657bd1cad8db69b38e1c837b31324f990d58d35987496463",
+    "CurlingNumberPartial/R64/M098.lean": "748f40a329a31672306769ea543a725d118bc7e6a6bfb0f735cb415f62a1d1f6",
+    "CurlingNumberPartial/R64/M103.lean": "86e0e66cd7a56b74f3c5518ee15c6366dd9c63ea0c737d8fcd661b689d628b7f",
+    "CurlingNumberPartial/R69/M001.lean": "0d8021a30a23c92153eec324ac5fd4892922702af6092c6ce4512ed08c0bf4d5",
+    "CurlingNumberPartial/R69/M002.lean": "8272103f71b1160825f8e0b3f3ed587bca560409b1fa3a8b7a652fb08c0d3243",
+    "CurlingNumberPartial/R69/M003.lean": "d45af76010e94eb178e0c49acb78c5643bb60a433a7d06cf09d3e25fbf3c4753",
+    "CurlingNumberPartial/R69/M004.lean": "899a93570ebb59bcde2bc148be4fd50173deec73f2c7f169d6b37c41889177b1",
+    "CurlingNumberPartial/R69/M005.lean": "796d2c978b8151e0cd3413a41552b79525a425f4c2361a2ce395080801ff1ad7",
+    "CurlingNumberPartial/R69/M007.lean": "7407cab398b77dda47ec7b77446592c2909d443f28250c25d8e02bd7f7bcb6b2",
+    "CurlingNumberPartial/R69/M008.lean": "e76001ba7f7a90f811f42b643d357d9c82aad6c53681663b38383d109f4d3dd4",
+    "CurlingNumberPartial/R69/M009.lean": "d3427635e3e13f2a5665b5ee81a38ba1f0600a7db036c184a9ea3c9da561ba4a",
+    "CurlingNumberPartial/R69/M010.lean": "a00fa377fbe600d9bceba2dbaabdd8b2e8f448bedf781f65475572dcae8c91fe",
+    "CurlingNumberPartial/R69/M011.lean": "555b1e44a665e4c1fc0a059e72434a657f23a8aa67551d259ed3a11ad03ef279",
+    "CurlingNumberPartial/R69/M013.lean": "181d35f2d6b7ec4a030811d9b32e293aaa1016f32c337249cc8227b2c1f4e8bc",
+    "CurlingNumberPartial/R69/M014.lean": "eda895d91cd72028604180eba4f3f6cf29b7dccc9621a755084063d59dddff2e",
+    "CurlingNumberPartial/R69/M017.lean": "5ef6c0981b73599d2f17bd824d9a98fbae93a4e7ca6aa5af0b877e6deab52aaa",
+    "CurlingNumberPartial/R69/M018.lean": "bb4381921c815b7b92b4fc15529248d8b8a1cee6b3c51ae2134937ad6f80ba49",
+    "CurlingNumberPartial/R69/M021.lean": "004e70f5dbed20bef6934faf290b58d6348aa5ae11a19a964369b6124db6cb09",
+    "CurlingNumberPartial/R69/M023.lean": "deb2a3eba7c6e8a8795248fdc69af7be137fdee7867f7e477b6f1f20105c858f",
+    "CurlingNumberPartial/R69/M024.lean": "7e88942a11ad53a4c9903fae0fe0afdcfb3c2efb16cc635cecb0d670bb177cfb",
+    "CurlingNumberPartial/R69/M025.lean": "5e641dfc0f4645ecc356176c3064a042bf41b11342f45ce47c6f49bbb5d80d52",
+    "CurlingNumberPartial/R69/M026.lean": "aa1b098934686ae487240e53cf8d27199b06ad2d08319b2c001dc5334035f337",
+    "CurlingNumberPartial/Sanity.lean": "f595677f36651c584fc1ea9e55fb24d5b78accfce4eb6f760c1661a64b213942",
+    "CurlingNumberPartial/Verify.lean": "3bcebc22ebcbb0e8e38ae044c4ab07dc6a640c7bec8954a90269f013cfb292f5",
+    "CurlingNumberPartial/Vocab.lean": "38aff3978ec5d40ed13ff8347b65a803ad65a512c9a89a2b46b9c404de5ce11a"
+  },
+  "inputs_sha256": {
+    "CurlingNumberPartial/Verify.lean": "3bcebc22ebcbb0e8e38ae044c4ab07dc6a640c7bec8954a90269f013cfb292f5",
+    "CurlingNumberPartial.lean": "1df62c4afc2390f44fe65677e7942d13ab4e7901cd70d0c1725afd5f6d7d39f3",
+    "CurlingNumberPartial/Bank/BinaryRunHasCrossingCube.lean": "8f47727b346f081badd2d9858c7acf1cd48df023e9095173f57c38b6044aed3a",
+    "CurlingNumberPartial/Bank/CurlingNumberConjectureOfNoConsecutiveLargeValues.lean": "989902f518530cf9d93e7af61c242d661493a5633c2b9c7cda9c9358064eb209",
+    "CurlingNumberPartial/Bank/FourthPowerRootLeEightyFive.lean": "8daf7563d44d959a4e67ed55e1c38e8a019d31b3f3897d2dca30958695a38cc9",
+    "CurlingNumberPartial/Bank/HighExcursionsAgree.lean": "fa9fc14cc85ea3e1ddf11e726fb12251200d8890f996e46a9b20a1c9777635f7",
+    "CurlingNumberPartial/Bank/ReachesOneAfterCubeRecordIff.lean": "1caf413af815bfc5a963a7f2127432b25ff74959a0ea5135f9d0fdb1209093c8",
+    "CurlingNumberPartial/Bank/ReachesOneFromRecordRoot.lean": "6fcf43a59a728492f27392f7defa7cf4c4531db0b85b29a096f6848b7bab5b9b",
+    "CurlingNumberPartial/Bank/ReachesOneOfBoundedExactThreePeriods.lean": "e8240354883d4b62c3de80f1d5eceb00004bb189ed22cf60de46558cdd7bc67d",
+    "CurlingNumberPartial/Bank/ReachesOneOfEventualSquaresThirteen.lean": "a9b2ed13bace374970cb61c487077d1fc161ce0e01e204c18c1c7e3ca36b3914",
+    "CurlingNumberPartial/Bank/ReachesOneOfMissing232223Int.lean": "45b5904e6912e77c10403c6d377645977aaf2a07c9d623f277704debf21a4417",
+    "CurlingNumberPartial/Bank/ReachesOneOfMissing32223.lean": "ab8172c3da375d90863bc69c490c0948468428cc91bd69fcd28075bba579aa1c",
+    "CurlingNumberPartial/Bank/ReachesOneOfMissingThreeTwosThenThree.lean": "1db3bf9d90315a6d0d3bffd621069477f34ae609a96042da79b444e032b2a05d",
+    "CurlingNumberPartial/Bank/ReachesOneOfNoAdjacentTwoThree.lean": "d58fb9efe740037eb2f3169343bae7a0b43e68bd928487c33f18e880ef370baf",
+    "CurlingNumberPartial/Bank/Recurrent2223222.lean": "ed4a4074340b6454cfc13dfc1d633b3794d78a8ac83b2dc6902dabca607e2345",
+    "CurlingNumberPartial/Bank/Recurrent222322232.lean": "6afef5eba7dafef743b0d056913862b488e7b7da317b8e7ed399bb9a5880230d",
+    "CurlingNumberPartial/Bridge.lean": "0b5eadd966048ac812fd8d02be9e6e04c36bc6aff22bae57140874e74f11c30e",
+    "CurlingNumberPartial/Defs.lean": "c7cd7a3e09af2469524c29bddad589de14850a94189ea608895a25bea54a1729",
+    "CurlingNumberPartial/Main.lean": "abf01ee6eb4744c1167ac65f95d6382027fee1088451eaa690a836b1c1fe7490",
+    "CurlingNumberPartial/Orbit.lean": "a73124cae2601f5e8952b9578162972857e12845d61861b8f0cc3aace4f54a78",
+    "CurlingNumberPartial/R64/M001.lean": "32c5b6e9bc184b03a3bc9e621e9410ec8ea615e5a32c89de3de55d44dd6918ee",
+    "CurlingNumberPartial/R64/M002.lean": "49f0d5d72c4684072c7b70fce4c81099965cd008f10b363dc8ab328a8dbb44d8",
+    "CurlingNumberPartial/R64/M004.lean": "7c8a0207dcac5779dcb876e3262a85c25a56d9684dbcdb3b596b57bf351267b4",
+    "CurlingNumberPartial/R64/M006.lean": "0de860e1dd26b8621c97f8bd8e6832714ec21286152135d9b9efc3fb66dd5d87",
+    "CurlingNumberPartial/R64/M007.lean": "ede3e598cb7034993293bedaa0876fe1ecf0930d6b6918d5a20def5e2280ea9e",
+    "CurlingNumberPartial/R64/M008.lean": "d2ff112edcee86b8e52d50fe2ba8ae279e9044d69a05a4bed78045b30600252b",
+    "CurlingNumberPartial/R64/M010.lean": "9b38f7e7562675055f0b18d688bbb70d23297fef74d9c03a0f7e59b38b11a0e1",
+    "CurlingNumberPartial/R64/M014.lean": "c7382f4336a1d7702cd7d8bf38db1bb74b8098487ae2b6ff333c9989a7e1432c",
+    "CurlingNumberPartial/R64/M016.lean": "f563d27b9a89abd0f1fc339e33b1426d3498973d7abe81e1f2698893679cc560",
+    "CurlingNumberPartial/R64/M017.lean": "46b34e858057db214679e614c2ec40bba1f9e28329cec380758c7e591dcdb87c",
+    "CurlingNumberPartial/R64/M019.lean": "63a72cc1a93fc45329f0cf7b7f9c475c1ede8d712e25ecb86e5be32415eb7b16",
+    "CurlingNumberPartial/R64/M022.lean": "fc53e54d4c3f0f425d416a1942c886c610428a0e09a8ad44e4444a7e7141e3ec",
+    "CurlingNumberPartial/R64/M027.lean": "8c3dff816cc078b96e8adfc1ca2455c2387d3c97c303eb80def4dccc64e20974",
+    "CurlingNumberPartial/R64/M030.lean": "cd1366fbf2c544dce8c207d923aa7bb3ba503c8158ee263dd01086975426bdf1",
+    "CurlingNumberPartial/R64/M031.lean": "cb2b673918dd52f1b3c81038d755eacfb1faedb2ba0b2a4ac730c83c79aa75fc",
+    "CurlingNumberPartial/R64/M032.lean": "690cc10897e5b5b25880ea10c7aa29dbc1144c133b80e60c7864598da0626383",
+    "CurlingNumberPartial/R64/M034.lean": "e15ed3c1f75496c8f4b91ca20cdd82d772c1905818b36185e2163070bad7f1a9",
+    "CurlingNumberPartial/R64/M036.lean": "2a9549ff47dd73feaca0e29c3807d72e41f3682206cad3d98c308f0183d9c3eb",
+    "CurlingNumberPartial/R64/M041.lean": "192fd82b94c6f2a48b01dae3752d6f833d3cbf9f2b1a807bbff67e34224032e5",
+    "CurlingNumberPartial/R64/M065.lean": "750d0e867802b98915849407f04078aeb423d3233282d3ada5c80cc936e3b580",
+    "CurlingNumberPartial/R64/M081.lean": "2614f69f6483950fbe7225a783f3af26ac410ee5a14cf5688c71965f73ddcbae",
+    "CurlingNumberPartial/R64/M083.lean": "b0e0c5fe3f68a93f4a92caea2eab4ac9524b92da165e816c919912e346ab598e",
+    "CurlingNumberPartial/R64/M085.lean": "237d27812de05cbf2f2cf86bcaf1338c5a75f5741066ca8d090112bff1e05a1e",
+    "CurlingNumberPartial/R64/M097.lean": "b6ec2ae024eca969657bd1cad8db69b38e1c837b31324f990d58d35987496463",
+    "CurlingNumberPartial/R64/M098.lean": "748f40a329a31672306769ea543a725d118bc7e6a6bfb0f735cb415f62a1d1f6",
+    "CurlingNumberPartial/R64/M103.lean": "86e0e66cd7a56b74f3c5518ee15c6366dd9c63ea0c737d8fcd661b689d628b7f",
+    "CurlingNumberPartial/R69/M001.lean": "0d8021a30a23c92153eec324ac5fd4892922702af6092c6ce4512ed08c0bf4d5",
+    "CurlingNumberPartial/R69/M002.lean": "8272103f71b1160825f8e0b3f3ed587bca560409b1fa3a8b7a652fb08c0d3243",
+    "CurlingNumberPartial/R69/M003.lean": "d45af76010e94eb178e0c49acb78c5643bb60a433a7d06cf09d3e25fbf3c4753",
+    "CurlingNumberPartial/R69/M004.lean": "899a93570ebb59bcde2bc148be4fd50173deec73f2c7f169d6b37c41889177b1",
+    "CurlingNumberPartial/R69/M005.lean": "796d2c978b8151e0cd3413a41552b79525a425f4c2361a2ce395080801ff1ad7",
+    "CurlingNumberPartial/R69/M007.lean": "7407cab398b77dda47ec7b77446592c2909d443f28250c25d8e02bd7f7bcb6b2",
+    "CurlingNumberPartial/R69/M008.lean": "e76001ba7f7a90f811f42b643d357d9c82aad6c53681663b38383d109f4d3dd4",
+    "CurlingNumberPartial/R69/M009.lean": "d3427635e3e13f2a5665b5ee81a38ba1f0600a7db036c184a9ea3c9da561ba4a",
+    "CurlingNumberPartial/R69/M010.lean": "a00fa377fbe600d9bceba2dbaabdd8b2e8f448bedf781f65475572dcae8c91fe",
+    "CurlingNumberPartial/R69/M011.lean": "555b1e44a665e4c1fc0a059e72434a657f23a8aa67551d259ed3a11ad03ef279",
+    "CurlingNumberPartial/R69/M013.lean": "181d35f2d6b7ec4a030811d9b32e293aaa1016f32c337249cc8227b2c1f4e8bc",
+    "CurlingNumberPartial/R69/M014.lean": "eda895d91cd72028604180eba4f3f6cf29b7dccc9621a755084063d59dddff2e",
+    "CurlingNumberPartial/R69/M017.lean": "5ef6c0981b73599d2f17bd824d9a98fbae93a4e7ca6aa5af0b877e6deab52aaa",
+    "CurlingNumberPartial/R69/M018.lean": "bb4381921c815b7b92b4fc15529248d8b8a1cee6b3c51ae2134937ad6f80ba49",
+    "CurlingNumberPartial/R69/M021.lean": "004e70f5dbed20bef6934faf290b58d6348aa5ae11a19a964369b6124db6cb09",
+    "CurlingNumberPartial/R69/M023.lean": "deb2a3eba7c6e8a8795248fdc69af7be137fdee7867f7e477b6f1f20105c858f",
+    "CurlingNumberPartial/R69/M024.lean": "7e88942a11ad53a4c9903fae0fe0afdcfb3c2efb16cc635cecb0d670bb177cfb",
+    "CurlingNumberPartial/R69/M025.lean": "5e641dfc0f4645ecc356176c3064a042bf41b11342f45ce47c6f49bbb5d80d52",
+    "CurlingNumberPartial/R69/M026.lean": "aa1b098934686ae487240e53cf8d27199b06ad2d08319b2c001dc5334035f337",
+    "CurlingNumberPartial/Sanity.lean": "f595677f36651c584fc1ea9e55fb24d5b78accfce4eb6f760c1661a64b213942",
+    "CurlingNumberPartial/Vocab.lean": "38aff3978ec5d40ed13ff8347b65a803ad65a512c9a89a2b46b9c404de5ce11a",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "15478ce9fba597a36f88594295a27b5b764c54ab437ae1e019bd57f203fbc2a6"
+  },
+  "per_file_code_signatures": {
+    "CurlingNumberPartial.lean": {
+      "code_sha256": "b13d8167bb2f07b90b69ed9fb35ad85c454e1db2cdf27d543bf5d9447b4b0ffb",
+      "code_lines": 4,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/Bank/BinaryRunHasCrossingCube.lean": {
+      "code_sha256": "82dcb4b328b8de95ef675bbca7ec5013a0949e14ecb95096d8cf1b5a0aa0d409",
+      "code_lines": 58,
+      "doc_slots": [
+        [
+          43,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/Bank/CurlingNumberConjectureOfNoConsecutiveLargeValues.lean": {
+      "code_sha256": "5a43364730c9832c5ff03e1aaeaec8daedaf2ab5f5caf7d504ca1f86dfbd1930",
+      "code_lines": 106,
+      "doc_slots": [
+        [
+          27,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/Bank/FourthPowerRootLeEightyFive.lean": {
+      "code_sha256": "49044d90d0e4b9069c0e4400c9bf299c9452847fe0b3d0c94e7d3d806a8df009",
+      "code_lines": 54,
+      "doc_slots": [
+        [
+          43,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/Bank/HighExcursionsAgree.lean": {
+      "code_sha256": "8c94b84929ec7f50bb7c4300157adf0ee185cdf376be084c80274690154b2f83",
+      "code_lines": 92,
+      "doc_slots": [
+        [
+          38,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/Bank/ReachesOneAfterCubeRecordIff.lean": {
+      "code_sha256": "fdfb0526d9423d3fa7fbfcbe3ffe0e1f7c2ae4b8b4175defd5c0fb1bb5a3ff02",
+      "code_lines": 48,
+      "doc_slots": [
+        [
+          35,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/Bank/ReachesOneFromRecordRoot.lean": {
+      "code_sha256": "840a58f96fa779d0f42373b733e962341d46c20ab40c2568d5d6a6711cf9cee6",
+      "code_lines": 47,
+      "doc_slots": [
+        [
+          36,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/Bank/ReachesOneOfBoundedExactThreePeriods.lean": {
+      "code_sha256": "d5528aaa9d7d893023875f7a5573b17f2cdfbbc7d1cb59051cc27613687adde2",
+      "code_lines": 65,
+      "doc_slots": [
+        [
+          36,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/Bank/ReachesOneOfEventualSquaresThirteen.lean": {
+      "code_sha256": "ae0519a0240d3a11a1f32ba320f2e07c513542417df297c021f924d27d44a890",
+      "code_lines": 461,
+      "doc_slots": [
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ],
+        [
+          440,
+          false,
+          "decl_doc"
+        ],
+        [
+          449,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/Bank/ReachesOneOfMissing232223Int.lean": {
+      "code_sha256": "689b0fd9345ea208b3d30349ff85ee7b1b6d5bd24f3025a0e103de850a33a060",
+      "code_lines": 418,
+      "doc_slots": [
+        [
+          146,
+          false,
+          "decl_doc"
+        ],
+        [
+          214,
+          false,
+          "decl_doc"
+        ],
+        [
+          263,
+          false,
+          "decl_doc"
+        ],
+        [
+          292,
+          false,
+          "decl_doc"
+        ],
+        [
+          294,
+          false,
+          "decl_doc"
+        ],
+        [
+          334,
+          false,
+          "decl_doc"
+        ],
+        [
+          356,
+          false,
+          "decl_doc"
+        ],
+        [
+          391,
+          false,
+          "decl_doc"
+        ],
+        [
+          399,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/Bank/ReachesOneOfMissing32223.lean": {
+      "code_sha256": "34bb8300ad30860d06d6d340c85c47334ec4338e935c0519a67dc261fb220f8a",
+      "code_lines": 326,
+      "doc_slots": [
+        [
+          150,
+          false,
+          "decl_doc"
+        ],
+        [
+          218,
+          false,
+          "decl_doc"
+        ],
+        [
+          267,
+          false,
+          "decl_doc"
+        ],
+        [
+          296,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/Bank/ReachesOneOfMissingThreeTwosThenThree.lean": {
+      "code_sha256": "367c417448f8122248017a7d764f0de2cc108a56c4ce18144dbd7b77016634fa",
+      "code_lines": 353,
+      "doc_slots": [
+        [
+          175,
+          false,
+          "decl_doc"
+        ],
+        [
+          243,
+          false,
+          "decl_doc"
+        ],
+        [
+          292,
+          false,
+          "decl_doc"
+        ],
+        [
+          317,
+          false,
+          "decl_doc"
+        ],
+        [
+          346,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/Bank/ReachesOneOfNoAdjacentTwoThree.lean": {
+      "code_sha256": "e1f20bd037584fc67829fec7fb59f5acc9ce7c41ff7c5087e8a11d9b2fd04547",
+      "code_lines": 267,
+      "doc_slots": [
+        [
+          170,
+          false,
+          "decl_doc"
+        ],
+        [
+          208,
+          false,
+          "decl_doc"
+        ],
+        [
+          235,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/Bank/Recurrent2223222.lean": {
+      "code_sha256": "5d432eb8be8523a12367132921f78a11e6921b22fd53369ca6f25675030f35d6",
+      "code_lines": 363,
+      "doc_slots": [
+        [
+          146,
+          false,
+          "decl_doc"
+        ],
+        [
+          214,
+          false,
+          "decl_doc"
+        ],
+        [
+          263,
+          false,
+          "decl_doc"
+        ],
+        [
+          292,
+          false,
+          "decl_doc"
+        ],
+        [
+          294,
+          false,
+          "decl_doc"
+        ],
+        [
+          334,
+          false,
+          "decl_doc"
+        ],
+        [
+          356,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/Bank/Recurrent222322232.lean": {
+      "code_sha256": "7a79dd9308ce34a5c5ae9467618d422efa5fff60a3fb64300f287c57969732a3",
+      "code_lines": 397,
+      "doc_slots": [
+        [
+          146,
+          false,
+          "decl_doc"
+        ],
+        [
+          214,
+          false,
+          "decl_doc"
+        ],
+        [
+          263,
+          false,
+          "decl_doc"
+        ],
+        [
+          292,
+          false,
+          "decl_doc"
+        ],
+        [
+          294,
+          false,
+          "decl_doc"
+        ],
+        [
+          334,
+          false,
+          "decl_doc"
+        ],
+        [
+          356,
+          false,
+          "decl_doc"
+        ],
+        [
+          391,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/Bridge.lean": {
+      "code_sha256": "f0872b7e9d013588254770a2e9b649976b66d80b58530d94e8472f9d35040511",
+      "code_lines": 83,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ],
+        [
+          74,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/Defs.lean": {
+      "code_sha256": "b45b72e43ce8753e714bcff13f18458c7db2132abe43266fb8d39546b8f5bbd0",
+      "code_lines": 60,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "decl_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          55,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/Main.lean": {
+      "code_sha256": "eb57dde84b0f16dd9bcc9fa016ae165606b8ac1d4624acd0955f81f0e1568aa6",
+      "code_lines": 333,
+      "doc_slots": [
+        [
+          17,
+          false,
+          "mod_doc"
+        ],
+        [
+          19,
+          false,
+          "mod_doc"
+        ],
+        [
+          19,
+          false,
+          "mod_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "mod_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "mod_doc"
+        ],
+        [
+          99,
+          false,
+          "decl_doc"
+        ],
+        [
+          189,
+          false,
+          "decl_doc"
+        ],
+        [
+          218,
+          false,
+          "mod_doc"
+        ],
+        [
+          218,
+          false,
+          "decl_doc"
+        ],
+        [
+          224,
+          false,
+          "decl_doc"
+        ],
+        [
+          230,
+          false,
+          "decl_doc"
+        ],
+        [
+          279,
+          false,
+          "decl_doc"
+        ],
+        [
+          289,
+          false,
+          "decl_doc"
+        ],
+        [
+          308,
+          false,
+          "decl_doc"
+        ],
+        [
+          320,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/Orbit.lean": {
+      "code_sha256": "fe43c28556f59eedb309e92762e5e4aff8a47f38976af55ab9f05c2f740dbe7d",
+      "code_lines": 49,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/R64/M001.lean": {
+      "code_sha256": "92e6841db71bf77046b96bb4a3402a68f780d38da2b43aa4fcf09451196f4b5f",
+      "code_lines": 114,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/R64/M002.lean": {
+      "code_sha256": "6cce2086e71afc4c27f36313a4797b12ed8dab43195c776b2597c97a87a59df0",
+      "code_lines": 63,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/R64/M004.lean": {
+      "code_sha256": "14ed478b5b50c18fe349dd7f7c9b8228a9b29d1ddecc9bc2affa47a66c163af4",
+      "code_lines": 67,
+      "doc_slots": [
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/R64/M006.lean": {
+      "code_sha256": "af9d14c6882c9921e9e015c4046b132603e1b99b2a7a3d6d8986fa4eec492c3e",
+      "code_lines": 212,
+      "doc_slots": [
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          194,
+          false,
+          "decl_doc"
+        ],
+        [
+          202,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/R64/M007.lean": {
+      "code_sha256": "d847c29408183e840885c9e1834501cb311462966a855a3908b859a463992b70",
+      "code_lines": 46,
+      "doc_slots": [
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/R64/M008.lean": {
+      "code_sha256": "9a48cf42c45b4eab5651d5d0231e604f632a727de51441a156239d8ebeb9eb79",
+      "code_lines": 73,
+      "doc_slots": [
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/R64/M010.lean": {
+      "code_sha256": "95331bbd448875f2bc17ba6b372d6a5cbb8695515f88750af64e04fba6c22673",
+      "code_lines": 135,
+      "doc_slots": [
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          92,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/R64/M014.lean": {
+      "code_sha256": "12a704f6ba70d8745e8aa21bd47290e130bba73ba907319ffff08f8360b2d363",
+      "code_lines": 115,
+      "doc_slots": [
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/R64/M016.lean": {
+      "code_sha256": "9f030b5d28d8292f8cb0a63158d50c8879d9600f5f7050387873ae3122ecde35",
+      "code_lines": 41,
+      "doc_slots": [
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/R64/M017.lean": {
+      "code_sha256": "5eb13b9f858ba70d7b274c0f2ba80b9fa179ecdd098ca60d8ee194cfb78b33e1",
+      "code_lines": 82,
+      "doc_slots": [
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ],
+        [
+          64,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/R64/M019.lean": {
+      "code_sha256": "69bf9ce5f8eed4c7caf1bc4bb009760829ad8f4ecc67620ecde1d91fdcb31f38",
+      "code_lines": 94,
+      "doc_slots": [
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/R64/M022.lean": {
+      "code_sha256": "2257f8f87689a667e4e8f7586598d063696b9512dd9c110dfff41e2bb165516e",
+      "code_lines": 150,
+      "doc_slots": [
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ],
+        [
+          74,
+          false,
+          "decl_doc"
+        ],
+        [
+          121,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/R64/M027.lean": {
+      "code_sha256": "74138a73389e83e38062d09c5a0e5c6cb2ec3bf31c2e26da8f763d67dae31629",
+      "code_lines": 162,
+      "doc_slots": [
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          90,
+          false,
+          "decl_doc"
+        ],
+        [
+          119,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/R64/M030.lean": {
+      "code_sha256": "9576cb5ed0f5e0c09103fbef323f87939d68d17d0a1f11d576d407bcdb680a70",
+      "code_lines": 863,
+      "doc_slots": [
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          117,
+          false,
+          "decl_doc"
+        ],
+        [
+          155,
+          false,
+          "decl_doc"
+        ],
+        [
+          177,
+          false,
+          "decl_doc"
+        ],
+        [
+          299,
+          false,
+          "decl_doc"
+        ],
+        [
+          571,
+          false,
+          "decl_doc"
+        ],
+        [
+          647,
+          false,
+          "decl_doc"
+        ],
+        [
+          694,
+          false,
+          "decl_doc"
+        ],
+        [
+          759,
+          false,
+          "decl_doc"
+        ],
+        [
+          837,
+          false,
+          "decl_doc"
+        ],
+        [
+          852,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/R64/M031.lean": {
+      "code_sha256": "ce21db757d97a409760aceab9113ff8ef284ba9ae1627a7b255ebce396dcb6ee",
+      "code_lines": 68,
+      "doc_slots": [
+        [
+          42,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/R64/M032.lean": {
+      "code_sha256": "49c474c745ce4007d1e27bc05ac104e6949d5fa6d76ee415f1b0b788117e3172",
+      "code_lines": 131,
+      "doc_slots": [
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ],
+        [
+          73,
+          false,
+          "decl_doc"
+        ],
+        [
+          85,
+          false,
+          "decl_doc"
+        ],
+        [
+          103,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/R64/M034.lean": {
+      "code_sha256": "9336b4cad454d579e5fc69981a7e6f79d4389eeb79d1f24f428d7abcf3f70004",
+      "code_lines": 34,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/R64/M036.lean": {
+      "code_sha256": "944479a27178440984c5a7a613ea5f149bd8eb4851dc530567a6fb23f55722ac",
+      "code_lines": 397,
+      "doc_slots": [
+        [
+          138,
+          false,
+          "decl_doc"
+        ],
+        [
+          206,
+          false,
+          "decl_doc"
+        ],
+        [
+          255,
+          false,
+          "decl_doc"
+        ],
+        [
+          288,
+          false,
+          "decl_doc"
+        ],
+        [
+          290,
+          false,
+          "decl_doc"
+        ],
+        [
+          330,
+          false,
+          "decl_doc"
+        ],
+        [
+          352,
+          false,
+          "decl_doc"
+        ],
+        [
+          387,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/R64/M041.lean": {
+      "code_sha256": "4db258a5b4a28f3e6045399761a80da0650839f210dbc332abcef4ac85e500da",
+      "code_lines": 73,
+      "doc_slots": [
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/R64/M065.lean": {
+      "code_sha256": "7aa0913e6f04c490db4c1ddb3b15461684aed29567f2c15e9aba02246537289c",
+      "code_lines": 31,
+      "doc_slots": [
+        [
+          26,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/R64/M081.lean": {
+      "code_sha256": "72f1d56634d400bd0517807af212f6cd51aa8d6644ae2dd08dcce9384130b300",
+      "code_lines": 119,
+      "doc_slots": [
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          105,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/R64/M083.lean": {
+      "code_sha256": "0a4822afa22df5280a410de4b4a6301f4af8594326d7b809230e5643bb921789",
+      "code_lines": 84,
+      "doc_slots": [
+        [
+          30,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/R64/M085.lean": {
+      "code_sha256": "3c337150b28ca7f6067245fc14b95f59d74a29effd7c56b207613f001b365eea",
+      "code_lines": 55,
+      "doc_slots": [
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/R64/M097.lean": {
+      "code_sha256": "cda07a08a31faa20f01eaff51c2eb28093b24355426e3ef99a19ae4ccb873d22",
+      "code_lines": 90,
+      "doc_slots": [
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          61,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/R64/M098.lean": {
+      "code_sha256": "d5fba5b9310d9d6bb121fbbe680caccfedb76f9962b030b94532f0852da7ddaf",
+      "code_lines": 57,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/R64/M103.lean": {
+      "code_sha256": "6ec7fbe70b75e4002b183b6517be4d0e80426a68d422e21c0c645f3bd179ef21",
+      "code_lines": 148,
+      "doc_slots": [
+        [
+          101,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/R69/M001.lean": {
+      "code_sha256": "d134640eec428a01e17266bb709002e6f7ce3959d462fe4ca74d96f53f0105dc",
+      "code_lines": 50,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/R69/M002.lean": {
+      "code_sha256": "5d53a0a168239e9f19d8ef813afe973066952e87034ad572b63263f89ef828bd",
+      "code_lines": 77,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/R69/M003.lean": {
+      "code_sha256": "c041aaaff3b8505a4257a29ec9c6d43cd1c85fb13a0f1b4d41766f1ed97da48c",
+      "code_lines": 31,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/R69/M004.lean": {
+      "code_sha256": "9edae012ab78d5373bbc3ff111fa807dc41cf1e4f76bb2d9c1ee60a9291c9bb2",
+      "code_lines": 62,
+      "doc_slots": [
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          55,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/R69/M005.lean": {
+      "code_sha256": "ea61621ec4e1bb47dce7edfaaa0d2d0aaaa1c9bd20590ba9e5404b214c295be6",
+      "code_lines": 50,
+      "doc_slots": [
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/R69/M007.lean": {
+      "code_sha256": "7c8633e8e00a5e260bdfca9df643806a4414cee3c22c62fb78c28b34e3bda5b4",
+      "code_lines": 46,
+      "doc_slots": [
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/R69/M008.lean": {
+      "code_sha256": "2ade7f4977e6259a3168e804b2f78a9ea5ee6281080281d813fc99e2b6ca84fd",
+      "code_lines": 60,
+      "doc_slots": [
+        [
+          15,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/R69/M009.lean": {
+      "code_sha256": "e8edf5b5d1357ea5af34f746c1e24abcfa6f984077114e8dcd80fd45dd9f10fa",
+      "code_lines": 55,
+      "doc_slots": [
+        [
+          14,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/R69/M010.lean": {
+      "code_sha256": "df7912a04153021e5ebbda796e80d244cb2ed21976739eb3f897ba3979c92b97",
+      "code_lines": 134,
+      "doc_slots": [
+        [
+          81,
+          false,
+          "decl_doc"
+        ],
+        [
+          90,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/R69/M011.lean": {
+      "code_sha256": "691b2238934cef573b315eeb64f2fc133e50a940038f42067b3bdcd055419ceb",
+      "code_lines": 52,
+      "doc_slots": [
+        [
+          16,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/R69/M013.lean": {
+      "code_sha256": "92d94a89b8dab33784b1ee61e6383671f42f47573151772838596515d6da2427",
+      "code_lines": 55,
+      "doc_slots": [
+        [
+          18,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/R69/M014.lean": {
+      "code_sha256": "55b3dff469bc6ef316a835185a2cdd2633198d4e8bbbf92802011633dce2c532",
+      "code_lines": 67,
+      "doc_slots": [
+        [
+          21,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/R69/M017.lean": {
+      "code_sha256": "fd85013dedb6b00c33c9b8860d608e1def1aa325e0576e6b56df58a0bdefd599",
+      "code_lines": 29,
+      "doc_slots": [
+        [
+          21,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/R69/M018.lean": {
+      "code_sha256": "f76cf2a4f916fe6795404a19b1a822857965d5b53f036bbbade1eeee35a1c6d5",
+      "code_lines": 100,
+      "doc_slots": [
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/R69/M021.lean": {
+      "code_sha256": "409bd57c9946acd6ccca1d13fc7a391c09cc970540f953bbcfa3d129c723f64b",
+      "code_lines": 36,
+      "doc_slots": [
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/R69/M023.lean": {
+      "code_sha256": "f6cdf16be6ef873f0deb1b671cd55f8deafe593645d2c51c765c5edcdb44d66b",
+      "code_lines": 77,
+      "doc_slots": [
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/R69/M024.lean": {
+      "code_sha256": "55eae4eb5b0d20756ef9e48a3be43933873fc21e8b02aacdf04216e60600f9e4",
+      "code_lines": 69,
+      "doc_slots": [
+        [
+          39,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/R69/M025.lean": {
+      "code_sha256": "f5f23593a723d5dfef3fe1b0283de72a8ffe77125f3f21849a00772346ae82e9",
+      "code_lines": 68,
+      "doc_slots": [
+        [
+          28,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/R69/M026.lean": {
+      "code_sha256": "ad6562b95a7e5b4d5aef2ffe69e72e8ee67dc8d8a79bbecb759e9989087b19bf",
+      "code_lines": 211,
+      "doc_slots": [
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          72,
+          false,
+          "decl_doc"
+        ],
+        [
+          87,
+          false,
+          "decl_doc"
+        ],
+        [
+          124,
+          false,
+          "decl_doc"
+        ],
+        [
+          175,
+          false,
+          "decl_doc"
+        ],
+        [
+          191,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/Sanity.lean": {
+      "code_sha256": "f595677f36651c584fc1ea9e55fb24d5b78accfce4eb6f760c1661a64b213942",
+      "code_lines": 220,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "mod_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "mod_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ],
+        [
+          71,
+          false,
+          "decl_doc"
+        ],
+        [
+          203,
+          false,
+          "mod_doc"
+        ],
+        [
+          217,
+          false,
+          "mod_doc"
+        ],
+        [
+          217,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": true,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/Verify.lean": {
+      "code_sha256": "ca033cd334681bbcfff7479b2595087bc504e181b29f2589bca6565bc20ef320",
+      "code_lines": 426,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CurlingNumberPartial/Vocab.lean": {
+      "code_sha256": "d8c57b2e434c4ee10547b7cac939f5028fe35c1a6b5bcbcf5bf95a9e013d17e2",
+      "code_lines": 10,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "15478ce9fba597a36f88594295a27b5b764c54ab437ae1e019bd57f203fbc2a6",
+    "lakefile.toml": "23bbf48e0217474ceaf373058f29b3f6486729de77860d9fba8d8611921265d3"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "CurlingNumberPartial.gij_orbit",
+      "CurlingNumberPartial.bin_orbit",
+      "CurlingNumberPartial.gij_word",
+      "CurlingNumberPartial.gij_k",
+      "CurlingNumberPartial.gij_minimal",
+      "CurlingNumberPartial.gij_earlier",
+      "CurlingNumberPartial.recurrent_2223222_cond",
+      "CurlingNumberPartial.recurrent_222322232_cond",
+      "CurlingNumberPartial.orb89_orbit",
+      "CurlingNumberPartial.orb89_k",
+      "CurlingNumberPartial.orb89_S",
+      "CurlingNumberPartial.orb10_orbit",
+      "CurlingNumberPartial.orb10_k",
+      "CurlingNumberPartial.orb10_S",
+      "CurlingNumberPartial.orb12b_orbit",
+      "CurlingNumberPartial.orb12b_k",
+      "CurlingNumberPartial.reaches_one_of_missing_232223_int_nonvacuous",
+      "CurlingNumberPartial.reaches_one_of_missing_32223_nonvacuous",
+      "CurlingNumberPartial.reaches_one_of_missing_three_twos_then_three_nonvacuous",
+      "CurlingNumberPartial.reaches_one_of_no_adjacent_two_three_nonvacuous",
+      "CurlingNumberPartial.curling_number_conjecture_of_no_consecutive_large_values_nonvacuous",
+      "CurlingNumberPartial.reaches_one_of_eventual_squares_thirteen_nonvacuous",
+      "CurlingNumberPartial.reaches_one_of_bounded_exact_three_periods_nonvacuous",
+      "CurlingNumberPartial.fourth_power_root_le_eighty_five_nonvacuous",
+      "CurlingNumberPartial.binary_run_has_crossing_cube_nonvacuous",
+      "CurlingNumberPartial.high_excursions_agree_nonvacuous",
+      "CurlingNumberPartial.reaches_one_from_record_root_nonvacuous",
+      "CurlingNumberPartial.reaches_one_after_cube_record_iff_nonvacuous",
+      "CurlingNumberPartial.k_test_pos",
+      "CurlingNumberPartial.k_test_neg",
+      "CurlingNumberPartial.S_test_pos",
+      "CurlingNumberPartial.S_test_neg",
+      "CurlingNumberPartial.IsPow_test_pos",
+      "CurlingNumberPartial.IsPow_test_neg",
+      "CurlingNumberPartial.word_test_pos",
+      "CurlingNumberPartial.word_test_neg",
+      "CurlingNumberPartial.promotedWord_test_pos",
+      "CurlingNumberPartial.promotedWord_test_neg"
+    ],
+    "nonvacuous_witnesses": 12,
+    "positive_tests": 19,
+    "negative_tests": 7,
+    "errors": []
+  },
+  "conditional_on_open_problem": {
+    "class": "conditional-on-open-problem",
+    "claims": [
+      {
+        "claim_id": "recurrent_2223222",
+        "lean_theorem": "CurlingNumberPartial.recurrent_2223222",
+        "conditional_witness": "CurlingNumberPartial.recurrent_2223222_cond",
+        "open_problem": "CurlingNumberPartial.CurlingNumberConjecture",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "recurrent_222322232",
+        "lean_theorem": "CurlingNumberPartial.recurrent_222322232",
+        "conditional_witness": "CurlingNumberPartial.recurrent_222322232_cond",
+        "open_problem": "CurlingNumberPartial.CurlingNumberConjecture",
+        "kernel_bound": true
+      }
+    ],
+    "open_problems": [
+      {
+        "lean_def": "CurlingNumberPartial.CurlingNumberConjecture",
+        "statement": "∀ (S₀ : List ℤ), S₀ ≠ [] → ∃ (m : ℕ), CurlingNumberPartial.k (CurlingNumberPartial.S S₀ m) = 1",
+        "statement_sha256": "2d5ed7e08f5ce556b42c72e8dfc4a6334552da9cd1e78068962c1cf18aa27040"
+      }
+    ]
+  },
+  "declarations_verified": 212,
+  "axioms_stdout_sha256": "deae847d2724527d0708b0e5d87b4d3083f757a27d2fd5a2617c5babb6d43122",
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "CurlingNumberPartial.IsPow_test_neg": "Not (CurlingNumberPartial.IsPow (fun i => i.cast) 3 1 2)",
+      "CurlingNumberPartial.IsPow_test_pos": "CurlingNumberPartial.IsPow (fun x => 0) 3 1 3",
+      "CurlingPartialBank.BinaryRunHasCrossingCube.CurlingNumberPartial.binary_run_has_crossing_cube": "∀ {W : List Int} (j : Nat),   (∀ (i : Nat),       instLENat.le i 41 →         And (instLENat.le 2 (CurlingNumberPartial.k (CurlingNumberPartial.S W (instHAdd.hAdd j i))))           (instLENat.le (CurlingNumberPartial.k (CurlingNumberPartial.S W (instHAdd.hAdd j i))) 3)) →     Exists fun i =>       And (instLTNat.lt i 41)         (And           (Eq (CurlingNumberPartial.S W (instHAdd.hAdd j i))             (instHAppendOfAppend.hAppend (CurlingNumberPartial.S W j)               (CurlingPartialR69.M023.CurlingExcursion.promotedWord 2 i)))           (And             (Eq (Nat.instMax.max 2 (CurlingNumberPartial.k (CurlingPartialR69.M023.CurlingExcursion.promotedWord 2 i)))               2)             (And (Eq (CurlingNumberPartial.k (CurlingNumberPartial.S W (instHAdd.hAdd j i))) 3)               (∀ (X Y : List Int),                 Ne Y List.nil →                   Eq (CurlingNumberPartial.S W (instHAdd.hAdd j i))                       (instHAppendOfAppend.hAppend X (List.replicate 3 Y).flatten) →                     instLTNat.lt i (instHMul.hMul 3 Y.length)))))",
+      "CurlingPartialBank.CurlingNumberConjectureOfNoConsecutiveLargeValues.CurlingNumberPartial.curling_number_conjecture_of_no_consecutive_large_values": "∀ (S₀ : List Int),   Ne S₀ List.nil →     (∀ (x : Int),         List.instMembership.mem S₀ x → Int.instLEInt.le 2 x → Not (List.instMembership.mem S₀ (instHAdd.hAdd x 1))) →       Exists fun m => Eq (CurlingNumberPartial.k (CurlingNumberPartial.S S₀ m)) 1",
+      "CurlingPartialBank.FourthPowerRootLeEightyFive.CurlingNumberPartial.fourth_power_root_le_eighty_five": "∀ {W X Y : List Int} {n m : Nat},   instLENat.le W.length (instHAdd.hAdd n 1) →     instLTNat.lt (CurlingNumberPartial.k (CurlingNumberPartial.S W n)) 3 →       instLTNat.lt n m →         (∀ (j : Nat),             instLTNat.lt n j →               instLENat.le j m → instLENat.le (CurlingNumberPartial.k (CurlingNumberPartial.S W j)) 4) →           Eq (CurlingNumberPartial.S W m) (instHAppendOfAppend.hAppend X (List.replicate 4 Y).flatten) →             instLENat.le Y.length 85",
+      "CurlingPartialBank.HighExcursionsAgree.CurlingNumberPartial.high_excursions_agree": "∀ (A B : List Int) (n m a t : Nat),   instLENat.le 1 a →     instLENat.le A.length (instHAdd.hAdd n 1) →       instLENat.le B.length (instHAdd.hAdd m 1) →         instLTNat.lt (CurlingNumberPartial.k (CurlingNumberPartial.S A n)) a →           instLTNat.lt (CurlingNumberPartial.k (CurlingNumberPartial.S B m)) a →             (∀ (i : Nat),                 instLTNat.lt i t →                   instLENat.le a                     (CurlingNumberPartial.k (CurlingNumberPartial.S A (instHAdd.hAdd (instHAdd.hAdd n 1) i)))) →               (∀ (i : Nat),                   instLTNat.lt i t →                     instLENat.le a                       (CurlingNumberPartial.k (CurlingNumberPartial.S B (instHAdd.hAdd (instHAdd.hAdd m 1) i)))) →                 ∀ (i : Nat),                   instLTNat.lt i t →                     Eq (CurlingNumberPartial.k (CurlingNumberPartial.S A (instHAdd.hAdd (instHAdd.hAdd n 1) i)))                       (CurlingNumberPartial.k (CurlingNumberPartial.S B (instHAdd.hAdd (instHAdd.hAdd m 1) i)))",
+      "CurlingPartialBank.ReachesOneAfterCubeRecordIff.CurlingRecordTermination.reaches_one_after_cube_record_iff": "∀ {L : List Int} {m p B : Nat},   Ne L List.nil →     instLENat.le L.length B →       instLTNat.lt B p →         instLENat.le p m →           CurlingPartialR64.M001.CurlingNumberPartial.IsPow               (CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word L) (instHAdd.hAdd L.length m) p 3 →             (∀ (r : Nat),                 CurlingPartialR64.M001.CurlingNumberPartial.IsPow                     (CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word L) (instHAdd.hAdd L.length m) r 3 →                   instLENat.le p r) →               (∀ (j : Nat),                   instLTNat.lt j m →                     (Exists fun s =>                         CurlingPartialR64.M001.CurlingNumberPartial.IsPow                           (CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word L) (instHAdd.hAdd L.length j) s                           3) →                       Exists fun s =>                         And (instLENat.le s B)                           (CurlingPartialR64.M001.CurlingNumberPartial.IsPow                             (CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word L) (instHAdd.hAdd L.length j)                             s 3)) →                 Eq (CurlingNumberPartial.k (CurlingNumberPartial.S L m)) 3 →                   Eq (CurlingNumberPartial.k (CurlingNumberPartial.S L (instHSub.hSub m p))) 2 →                     have W := CurlingNumberPartial.S L (instHAdd.hAdd m 1);                     Iff (Eq (CurlingNumberPartial.k W) 1)                       (Eq (CurlingNumberPartial.k (List.drop (instHSub.hSub W.length (instHMul.hMul 2 p)) W)) 1)",
+      "CurlingPartialBank.ReachesOneFromRecordRoot.CurlingRecordEscape.reaches_one_from_record_root": "∀ {L A Y : List Int} {m p B t : Nat},   Ne L List.nil →     instLENat.le L.length B →       instLTNat.lt B p →         Eq (CurlingNumberPartial.k (CurlingNumberPartial.S L m)) 3 →           (∀ (r : Nat),               CurlingPartialR64.M001.CurlingNumberPartial.IsPow                   (CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word L) (instHAdd.hAdd L.length m) r 3 →                 instLENat.le p r) →             (∀ (j : Nat),                 instLTNat.lt j m →                   (Exists fun s =>                       CurlingPartialR64.M001.CurlingNumberPartial.IsPow                         (CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word L) (instHAdd.hAdd L.length j) s                         3) →                     Exists fun s =>                       And (instLENat.le s B)                         (CurlingPartialR64.M001.CurlingNumberPartial.IsPow                           (CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word L) (instHAdd.hAdd L.length j) s                           3)) →               Eq Y.length p →                 Eq (CurlingNumberPartial.S L m) (instHAppendOfAppend.hAppend A (List.replicate 3 Y).flatten) →                   instLENat.le (instHAdd.hAdd t (instHMul.hMul 6 B)) (instHAdd.hAdd (instHMul.hMul 3 p) 2) →                     Eq (CurlingNumberPartial.k (CurlingNumberPartial.S (List.replicate 3 Y).flatten t)) 1 →                       Eq (CurlingNumberPartial.k (CurlingNumberPartial.S L (instHAdd.hAdd m t))) 1",
+      "CurlingPartialBank.ReachesOneOfBoundedExactThreePeriods.CurlingNumberPartial.ExactThree.reaches_one_of_bounded_exact_three_periods": "∀ (L : List Int),   Ne L List.nil →     ∀ (N P : Nat),       (∀ (n : Nat),           GE.ge n N →             Eq (CurlingNumberPartial.k (CurlingNumberPartial.S L n)) 3 →               (∀ (t : Nat), instLTNat.lt t n → Ne (CurlingNumberPartial.k (CurlingNumberPartial.S L t)) 1) →                 Exists fun Y =>                   And (Ne Y List.nil)                     (And (instLENat.le Y.length P)                       ((instHAppendOfAppend.hAppend (instHAppendOfAppend.hAppend Y Y) Y).IsSuffix                         (CurlingNumberPartial.S L n)))) →         Exists fun n => Eq (CurlingNumberPartial.k (CurlingNumberPartial.S L n)) 1",
+      "CurlingPartialBank.ReachesOneOfEventualSquaresThirteen.ShortSquareOrbit.reaches_one_of_eventual_squares_thirteen": "∀ (L : List Int),   Ne L List.nil →     (Exists fun B =>         ∀ (t : Nat),           GE.ge t B →             (∀ (i : Nat), instLENat.le i t → Ne (CurlingNumberPartial.k (CurlingNumberPartial.S L i)) 1) →               Exists fun Q =>                 And (Ne Q List.nil)                   (And (instLENat.le Q.length 13)                     ((instHAppendOfAppend.hAppend Q Q).IsSuffix (CurlingNumberPartial.S L t)))) →       Exists fun t => Eq (CurlingNumberPartial.k (CurlingNumberPartial.S L t)) 1",
+      "CurlingPartialBank.ReachesOneOfMissing232223Int.CurlingMissingTransition.reaches_one_of_missing_232223_int": "∀ (L : List Int),   Ne L List.nil →     Not         (Exists fun j =>           CurlingPartialR64.M027.CurlingFirstFactors.AtEnd L             (List.cons 2 (List.cons 3 (List.cons 2 (List.cons 2 (List.cons 2 (List.cons 3 List.nil)))))) j) →       Exists fun n => Eq (CurlingNumberPartial.k (CurlingNumberPartial.S L n)) 1",
+      "CurlingPartialBank.ReachesOneOfMissing32223.CurlingMarkedCubes.high_power_at_mark": "∀ {α : Type u_1} (x : Nat → α) (mark : Nat → Prop) (N B : Nat),   (∀ (M : Nat), Exists fun n => And (GE.ge n M) (mark n)) →     (∀ (n : Nat), GE.ge n N → mark n → Exists fun p => CurlingPartialR64.M001.CurlingNumberPartial.IsPow x n p 3) →       (∀ (n p : Nat), mark n → CurlingPartialR64.M001.CurlingNumberPartial.IsPow x n p 3 → mark (instHSub.hSub n p)) →         Exists fun n =>           Exists fun p =>             And (instLENat.le N n)               (And (mark n) (CurlingPartialR64.M001.CurlingNumberPartial.IsPow x n p (instHAdd.hAdd B 3)))",
+      "CurlingPartialBank.ReachesOneOfMissing32223.CurlingMissingTransition.reaches_one_of_missing_32223": "∀ (L : List Int),   Ne L List.nil →     (∀ (x : Int), List.instMembership.mem L x → Or (Eq x 2) (Eq x 3)) →       Not           (Exists fun j =>             CurlingPartialR64.M027.CurlingFirstFactors.AtEnd L               (List.cons 3 (List.cons 2 (List.cons 2 (List.cons 2 (List.cons 3 List.nil))))) j) →         Exists fun n => Eq (CurlingNumberPartial.k (CurlingNumberPartial.S L n)) 1",
+      "CurlingPartialBank.ReachesOneOfMissing32223.CurlingMissingTransition.recurrent_three_twos_then_three": "∀ (L : List Int),   Ne L List.nil →     (∀ (n : Nat), Ne (CurlingNumberPartial.k (CurlingNumberPartial.S L n)) 1) →       ∀ (B : Nat),         Exists fun t =>           And (GE.ge t B)             (And               (∀ (j : Nat),                 instLTNat.lt j 3 → Eq (CurlingNumberPartial.k (CurlingNumberPartial.S L (instHAdd.hAdd t j))) 2)               (Eq (CurlingNumberPartial.k (CurlingNumberPartial.S L (instHAdd.hAdd t 3))) 3))",
+      "CurlingPartialBank.ReachesOneOfMissing32223.CurlingMissingTransition.two_at_mark": "∀ (L : List Int),   Ne L List.nil →     (∀ (n : Nat), Ne (CurlingNumberPartial.k (CurlingNumberPartial.S L n)) 1) →       ∀ (mark : Nat → Prop),         (∀ (M : Nat), Exists fun n => And (GE.ge n M) (mark n)) →           (∀ (n p : Nat),               mark n →                 CurlingPartialR64.M001.CurlingNumberPartial.IsPow                     (CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word L) n p 3 →                   mark (instHSub.hSub n p)) →             ∀ (B : Nat),               Exists fun t =>                 And (GE.ge t B)                   (And (mark (instHAdd.hAdd L.length t)) (Eq (CurlingNumberPartial.k (CurlingNumberPartial.S L t)) 2))",
+      "CurlingPartialBank.ReachesOneOfMissingThreeTwosThenThree.CurlingMarkedCubes.high_power_at_mark": "∀ {α : Type u_1} (x : Nat → α) (mark : Nat → Prop) (N B : Nat),   (∀ (M : Nat), Exists fun n => And (GE.ge n M) (mark n)) →     (∀ (n : Nat), GE.ge n N → mark n → Exists fun p => CurlingPartialR64.M001.CurlingNumberPartial.IsPow x n p 3) →       (∀ (n p : Nat), mark n → CurlingPartialR64.M001.CurlingNumberPartial.IsPow x n p 3 → mark (instHSub.hSub n p)) →         Exists fun n =>           Exists fun p =>             And (instLENat.le N n)               (And (mark n) (CurlingPartialR64.M001.CurlingNumberPartial.IsPow x n p (instHAdd.hAdd B 3)))",
+      "CurlingPartialBank.ReachesOneOfMissingThreeTwosThenThree.CurlingMissingTransition.reaches_one_of_missing_three_twos_then_three": "∀ (L : List Int),   Ne L List.nil →     Not         (Exists fun a =>           And (instLTNat.lt (instHAdd.hAdd a 3) L.length)             (And               (∀ (j : Nat),                 instLTNat.lt j 3 → Eq (List.instGetElem?NatLtLength.getElem? L (instHAdd.hAdd a j)) (Option.some 2))               (Eq (List.instGetElem?NatLtLength.getElem? L (instHAdd.hAdd a 3)) (Option.some 3)))) →       Exists fun t => Eq (CurlingNumberPartial.k (CurlingNumberPartial.S L t)) 1",
+      "CurlingPartialBank.ReachesOneOfMissingThreeTwosThenThree.CurlingMissingTransition.recurrent_three_twos_then_three": "∀ (L : List Int),   Ne L List.nil →     (∀ (n : Nat), Ne (CurlingNumberPartial.k (CurlingNumberPartial.S L n)) 1) →       ∀ (B : Nat),         Exists fun t =>           And (GE.ge t B)             (And               (∀ (j : Nat),                 instLTNat.lt j 3 → Eq (CurlingNumberPartial.k (CurlingNumberPartial.S L (instHAdd.hAdd t j))) 2)               (Eq (CurlingNumberPartial.k (CurlingNumberPartial.S L (instHAdd.hAdd t 3))) 3))",
+      "CurlingPartialBank.ReachesOneOfMissingThreeTwosThenThree.CurlingMissingTransition.seed_contains_three_twos_then_three": "∀ (L : List Int),   Ne L List.nil →     (∀ (n : Nat), Ne (CurlingNumberPartial.k (CurlingNumberPartial.S L n)) 1) →       Exists fun a =>         And (instLTNat.lt (instHAdd.hAdd a 3) L.length)           (And             (∀ (j : Nat),               instLTNat.lt j 3 → Eq (List.instGetElem?NatLtLength.getElem? L (instHAdd.hAdd a j)) (Option.some 2))             (Eq (List.instGetElem?NatLtLength.getElem? L (instHAdd.hAdd a 3)) (Option.some 3)))",
+      "CurlingPartialBank.ReachesOneOfMissingThreeTwosThenThree.CurlingMissingTransition.two_at_mark": "∀ (L : List Int),   Ne L List.nil →     (∀ (n : Nat), Ne (CurlingNumberPartial.k (CurlingNumberPartial.S L n)) 1) →       ∀ (mark : Nat → Prop),         (∀ (M : Nat), Exists fun n => And (GE.ge n M) (mark n)) →           (∀ (n p : Nat),               mark n →                 CurlingPartialR64.M001.CurlingNumberPartial.IsPow                     (CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word L) n p 3 →                   mark (instHSub.hSub n p)) →             ∀ (B : Nat),               Exists fun t =>                 And (GE.ge t B)                   (And (mark (instHAdd.hAdd L.length t)) (Eq (CurlingNumberPartial.k (CurlingNumberPartial.S L t)) 2))",
+      "CurlingPartialBank.ReachesOneOfNoAdjacentTwoThree.CurlingMissingTransition.reaches_one_of_no_adjacent_two_three": "∀ (L : List Int),   Ne L List.nil →     (∀ (j : Nat),         Eq (List.instGetElem?NatLtLength.getElem? L j) (Option.some 2) →           Ne (List.instGetElem?NatLtLength.getElem? L (instHAdd.hAdd j 1)) (Option.some 3)) →       Exists fun n => Eq (CurlingNumberPartial.k (CurlingNumberPartial.S L n)) 1",
+      "CurlingPartialBank.Recurrent2223222.CurlingMissingTransition.recurrent_2223222": "∀ (L : List Int),   Ne L List.nil →     (∀ (n : Nat), Ne (CurlingNumberPartial.k (CurlingNumberPartial.S L n)) 1) →       CurlingPartialBank.Recurrent2223222.CurlingMissingTransition.OftenEnds L         (List.cons 2 (List.cons 2 (List.cons 2 (List.cons 3 (List.cons 2 (List.cons 2 (List.cons 2 List.nil)))))))",
+      "CurlingPartialBank.Recurrent222322232.CurlingMissingTransition.recurrent_222322232": "∀ (L : List Int),   Ne L List.nil →     (∀ (n : Nat), Ne (CurlingNumberPartial.k (CurlingNumberPartial.S L n)) 1) →       CurlingPartialBank.Recurrent222322232.CurlingMissingTransition.OftenEnds L         (List.cons 2           (List.cons 3             (List.cons 2 (List.cons 2 (List.cons 2 (List.cons 3 (List.cons 2 (List.cons 2 (List.cons 2 List.nil)))))))))",
+      "CurlingNumberPartial.S_getElem?_word": "∀ (L : List Int) (m i : Nat),   instLTNat.lt i (CurlingNumberPartial.S L m).length →     Eq (List.instGetElem?NatLtLength.getElem? (CurlingNumberPartial.S L m) i)       (Option.some (CurlingNumberPartial.word L i))",
+      "CurlingNumberPartial.chain_promotedWord_eq": "∀ (a n : Nat), Eq (CurlingPartialR69.M023.CurlingExcursion.promotedWord a n) (CurlingNumberPartial.promotedWord a n)",
+      "CurlingNumberPartial.chain_word_eq": "∀ (L : List Int), Eq (CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word L) (CurlingNumberPartial.word L)",
+      "CurlingNumberPartial.infix_of_atEnd": "∀ {W M : List Int} {j : Nat}, CurlingPartialR64.M027.CurlingFirstFactors.AtEnd W M j → M.IsInfix W",
+      "CurlingNumberPartial.infix_of_getElem?": "∀ {L M : List Int} (a : Nat),   (∀ (c : Nat),       instLTNat.lt c M.length →         Eq (List.instGetElem?NatLtLength.getElem? L (instHAdd.hAdd a c)) (List.instGetElem?NatLtLength.getElem? M c)) →     M.IsInfix L",
+      "CurlingNumberPartial.suffix_of_ends": "∀ (L R : List Int) (n : Nat),   instLENat.le L.length n →     instLENat.le R.length n →       (∀ (b : Nat),           instLTNat.lt b R.length →             Eq (Option.some (CurlingNumberPartial.word L (instHSub.hSub (instHSub.hSub n 1) b)))               (List.instGetElem?NatLtLength.getElem? R b)) →         R.reverse.IsSuffix (CurlingNumberPartial.S L (instHSub.hSub n L.length))",
+      "CurlingNumberPartial.suffix_often": "∀ (L R : List Int),   (∀ (B : Nat),       Exists fun n =>         And (GE.ge n B)           (And (instLENat.le R.length n)             (∀ (b : Nat),               instLTNat.lt b R.length →                 Eq                   (Option.some                     (CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word L                       (instHSub.hSub (instHSub.hSub n 1) b)))                   (List.instGetElem?NatLtLength.getElem? R b)))) →     ∀ (B : Nat), Exists fun t => And (GE.ge t B) (R.reverse.IsSuffix (CurlingNumberPartial.S L t))",
+      "CurlingNumberPartial.S_length": "∀ (L : List Int) (n : Nat), Eq (CurlingNumberPartial.S L n).length (instHAdd.hAdd L.length n)",
+      "CurlingNumberPartial.S_ne_nil": "∀ {L : List Int}, Ne L List.nil → ∀ (n : Nat), Ne (CurlingNumberPartial.S L n) List.nil",
+      "CurlingNumberPartial.bddAbove_exponents": "∀ (L : List Int),   BddAbove     (Set.ofPred fun r =>       Exists fun X =>         Exists fun Y => And (Ne Y List.nil) (Eq L (instHAppendOfAppend.hAppend X (List.replicate r Y).flatten)))",
+      "CurlingNumberPartial.curling_number_conjecture_singleton": "∀ (a : Int), Exists fun m => Eq (CurlingNumberPartial.k (CurlingNumberPartial.S (List.cons a List.nil) m)) 1",
+      "CurlingNumberPartial.exponent_le_length": "∀ {L X Y : List Int} {r : Nat},   Ne Y List.nil → Eq L (instHAppendOfAppend.hAppend X (List.replicate r Y).flatten) → instLENat.le r L.length",
+      "CurlingNumberPartial.k_attained": "∀ {L : List Int},   Ne L List.nil →     Exists fun X =>       Exists fun Y =>         And (Ne Y List.nil) (Eq L (instHAppendOfAppend.hAppend X (List.replicate (CurlingNumberPartial.k L) Y).flatten))",
+      "CurlingNumberPartial.k_le_length": "∀ (L : List Int), instLENat.le (CurlingNumberPartial.k L) L.length",
+      "CurlingNumberPartial.k_singleton": "∀ (a : Int), Eq (CurlingNumberPartial.k (List.cons a List.nil)) 1",
+      "CurlingNumberPartial.one_le_k": "∀ {L : List Int}, Ne L List.nil → instLENat.le 1 (CurlingNumberPartial.k L)",
+      "CurlingNumberPartial.binary_run_has_crossing_cube": "∀ {W : List Int} (j : Nat),   (∀ (i : Nat),       instLENat.le i 41 →         And (instLENat.le 2 (CurlingNumberPartial.k (CurlingNumberPartial.S W (instHAdd.hAdd j i))))           (instLENat.le (CurlingNumberPartial.k (CurlingNumberPartial.S W (instHAdd.hAdd j i))) 3)) →     Exists fun i =>       And (instLTNat.lt i 41)         (And           (Eq (CurlingNumberPartial.S W (instHAdd.hAdd j i))             (instHAppendOfAppend.hAppend (CurlingNumberPartial.S W j) (CurlingNumberPartial.promotedWord 2 i)))           (And (Eq (Nat.instMax.max 2 (CurlingNumberPartial.k (CurlingNumberPartial.promotedWord 2 i))) 2)             (And (Eq (CurlingNumberPartial.k (CurlingNumberPartial.S W (instHAdd.hAdd j i))) 3)               (∀ (X Y : List Int),                 Ne Y List.nil →                   Eq (CurlingNumberPartial.S W (instHAdd.hAdd j i))                       (instHAppendOfAppend.hAppend X (List.replicate 3 Y).flatten) →                     instLTNat.lt i (instHMul.hMul 3 Y.length)))))",
+      "CurlingNumberPartial.curling_number_conjecture_of_no_consecutive_large_values": "∀ (S₀ : List Int),   Ne S₀ List.nil →     (∀ (x : Int),         List.instMembership.mem S₀ x → Int.instLEInt.le 2 x → Not (List.instMembership.mem S₀ (instHAdd.hAdd x 1))) →       Exists fun m => Eq (CurlingNumberPartial.k (CurlingNumberPartial.S S₀ m)) 1",
+      "CurlingNumberPartial.fourth_power_root_le_eighty_five": "∀ {W X Y : List Int} {n m : Nat},   instLTNat.lt (CurlingNumberPartial.k (CurlingNumberPartial.S W n)) 3 →     instLTNat.lt n m →       (∀ (j : Nat),           instLTNat.lt n j → instLENat.le j m → instLENat.le (CurlingNumberPartial.k (CurlingNumberPartial.S W j)) 4) →         Eq (CurlingNumberPartial.S W m) (instHAppendOfAppend.hAppend X (List.replicate 4 Y).flatten) →           instLENat.le Y.length 85",
+      "CurlingNumberPartial.high_excursions_agree": "∀ (A B : List Int) (n m a t : Nat),   instLENat.le 1 a →     instLTNat.lt (CurlingNumberPartial.k (CurlingNumberPartial.S A n)) a →       instLTNat.lt (CurlingNumberPartial.k (CurlingNumberPartial.S B m)) a →         (∀ (i : Nat),             instLTNat.lt i t →               instLENat.le a                 (CurlingNumberPartial.k (CurlingNumberPartial.S A (instHAdd.hAdd (instHAdd.hAdd n 1) i)))) →           (∀ (i : Nat),               instLTNat.lt i t →                 instLENat.le a                   (CurlingNumberPartial.k (CurlingNumberPartial.S B (instHAdd.hAdd (instHAdd.hAdd m 1) i)))) →             ∀ (i : Nat),               instLTNat.lt i t →                 Eq (CurlingNumberPartial.k (CurlingNumberPartial.S A (instHAdd.hAdd (instHAdd.hAdd n 1) i)))                   (CurlingNumberPartial.k (CurlingNumberPartial.S B (instHAdd.hAdd (instHAdd.hAdd m 1) i)))",
+      "CurlingNumberPartial.reaches_one_after_cube_record_iff": "∀ {L : List Int} {m p B : Nat},   Ne L List.nil →     instLENat.le L.length B →       instLTNat.lt B p →         instLENat.le p m →           CurlingNumberPartial.IsPow (CurlingNumberPartial.word L) (instHAdd.hAdd L.length m) p 3 →             (∀ (r : Nat),                 CurlingNumberPartial.IsPow (CurlingNumberPartial.word L) (instHAdd.hAdd L.length m) r 3 →                   instLENat.le p r) →               (∀ (j : Nat),                   instLTNat.lt j m →                     (Exists fun s =>                         CurlingNumberPartial.IsPow (CurlingNumberPartial.word L) (instHAdd.hAdd L.length j) s 3) →                       Exists fun s =>                         And (instLENat.le s B)                           (CurlingNumberPartial.IsPow (CurlingNumberPartial.word L) (instHAdd.hAdd L.length j) s 3)) →                 Eq (CurlingNumberPartial.k (CurlingNumberPartial.S L m)) 3 →                   Eq (CurlingNumberPartial.k (CurlingNumberPartial.S L (instHSub.hSub m p))) 2 →                     Iff (Eq (CurlingNumberPartial.k (CurlingNumberPartial.S L (instHAdd.hAdd m 1))) 1)                       (Eq                         (CurlingNumberPartial.k                           (List.drop                             (instHSub.hSub (CurlingNumberPartial.S L (instHAdd.hAdd m 1)).length (instHMul.hMul 2 p))                             (CurlingNumberPartial.S L (instHAdd.hAdd m 1))))                         1)",
+      "CurlingNumberPartial.reaches_one_from_record_root": "∀ {L A Y : List Int} {m p B t : Nat},   Ne L List.nil →     instLENat.le L.length B →       instLTNat.lt B p →         Eq (CurlingNumberPartial.k (CurlingNumberPartial.S L m)) 3 →           (∀ (r : Nat),               CurlingNumberPartial.IsPow (CurlingNumberPartial.word L) (instHAdd.hAdd L.length m) r 3 →                 instLENat.le p r) →             (∀ (j : Nat),                 instLTNat.lt j m →                   (Exists fun s =>                       CurlingNumberPartial.IsPow (CurlingNumberPartial.word L) (instHAdd.hAdd L.length j) s 3) →                     Exists fun s =>                       And (instLENat.le s B)                         (CurlingNumberPartial.IsPow (CurlingNumberPartial.word L) (instHAdd.hAdd L.length j) s 3)) →               Eq Y.length p →                 Eq (CurlingNumberPartial.S L m) (instHAppendOfAppend.hAppend A (List.replicate 3 Y).flatten) →                   instLENat.le (instHAdd.hAdd t (instHMul.hMul 6 B)) (instHAdd.hAdd (instHMul.hMul 3 p) 2) →                     Eq (CurlingNumberPartial.k (CurlingNumberPartial.S (List.replicate 3 Y).flatten t)) 1 →                       Eq (CurlingNumberPartial.k (CurlingNumberPartial.S L (instHAdd.hAdd m t))) 1",
+      "CurlingNumberPartial.reaches_one_of_bounded_exact_three_periods": "∀ (L : List Int),   Ne L List.nil →     ∀ (N P : Nat),       (∀ (n : Nat),           GE.ge n N →             Eq (CurlingNumberPartial.k (CurlingNumberPartial.S L n)) 3 →               (∀ (t : Nat), instLTNat.lt t n → Ne (CurlingNumberPartial.k (CurlingNumberPartial.S L t)) 1) →                 Exists fun Y =>                   And (Ne Y List.nil)                     (And (instLENat.le Y.length P)                       ((instHAppendOfAppend.hAppend (instHAppendOfAppend.hAppend Y Y) Y).IsSuffix                         (CurlingNumberPartial.S L n)))) →         Exists fun n => Eq (CurlingNumberPartial.k (CurlingNumberPartial.S L n)) 1",
+      "CurlingNumberPartial.reaches_one_of_eventual_squares_thirteen": "∀ (L : List Int),   Ne L List.nil →     (Exists fun B =>         ∀ (t : Nat),           GE.ge t B →             (∀ (i : Nat), instLENat.le i t → Ne (CurlingNumberPartial.k (CurlingNumberPartial.S L i)) 1) →               Exists fun Q =>                 And (Ne Q List.nil)                   (And (instLENat.le Q.length 13)                     ((instHAppendOfAppend.hAppend Q Q).IsSuffix (CurlingNumberPartial.S L t)))) →       Exists fun t => Eq (CurlingNumberPartial.k (CurlingNumberPartial.S L t)) 1",
+      "CurlingNumberPartial.reaches_one_of_missing_232223_int": "∀ (L : List Int),   Ne L List.nil →     Not ((List.cons 2 (List.cons 3 (List.cons 2 (List.cons 2 (List.cons 2 (List.cons 3 List.nil)))))).IsInfix L) →       Exists fun n => Eq (CurlingNumberPartial.k (CurlingNumberPartial.S L n)) 1",
+      "CurlingNumberPartial.reaches_one_of_missing_32223": "∀ (L : List Int),   Ne L List.nil →     (∀ (x : Int), List.instMembership.mem L x → Or (Eq x 2) (Eq x 3)) →       Not ((List.cons 3 (List.cons 2 (List.cons 2 (List.cons 2 (List.cons 3 List.nil))))).IsInfix L) →         Exists fun n => Eq (CurlingNumberPartial.k (CurlingNumberPartial.S L n)) 1",
+      "CurlingNumberPartial.reaches_one_of_missing_three_twos_then_three": "∀ (L : List Int),   Ne L List.nil →     Not ((List.cons 2 (List.cons 2 (List.cons 2 (List.cons 3 List.nil)))).IsInfix L) →       Exists fun t => Eq (CurlingNumberPartial.k (CurlingNumberPartial.S L t)) 1",
+      "CurlingNumberPartial.reaches_one_of_no_adjacent_two_three": "∀ (L : List Int),   Ne L List.nil →     Not ((List.cons 2 (List.cons 3 List.nil)).IsInfix L) →       Exists fun n => Eq (CurlingNumberPartial.k (CurlingNumberPartial.S L n)) 1",
+      "CurlingNumberPartial.recurrent_2223222": "∀ (L : List Int),   Ne L List.nil →     (∀ (n : Nat), Ne (CurlingNumberPartial.k (CurlingNumberPartial.S L n)) 1) →       ∀ (B : Nat),         Exists fun t =>           And (GE.ge t B)             ((List.cons 2                   (List.cons 2 (List.cons 2 (List.cons 3 (List.cons 2 (List.cons 2 (List.cons 2 List.nil))))))).IsSuffix               (CurlingNumberPartial.S L t))",
+      "CurlingNumberPartial.recurrent_222322232": "∀ (L : List Int),   Ne L List.nil →     (∀ (n : Nat), Ne (CurlingNumberPartial.k (CurlingNumberPartial.S L n)) 1) →       ∀ (B : Nat),         Exists fun t =>           And (GE.ge t B)             ((List.cons 2                   (List.cons 2                     (List.cons 2                       (List.cons 3                         (List.cons 2 (List.cons 2 (List.cons 2 (List.cons 3 (List.cons 2 List.nil))))))))).IsSuffix               (CurlingNumberPartial.S L t))",
+      "CurlingNumberPartial.IsPow.le": "∀ {α : Type u_1} {x : Nat → α} {n p m : Nat}, instLENat.le 1 m → CurlingNumberPartial.IsPow x n p m → instLENat.le p n",
+      "CurlingNumberPartial.S_eq_take_of_orbit": "∀ (L T : List Int) (N : Nat),   Eq (List.take L.length T) L →     instLENat.le (instHAdd.hAdd L.length N) T.length →       (∀ (i : Nat),           instLTNat.lt i N →             Eq (CurlingNumberPartial.k (List.take (instHAdd.hAdd L.length i) T)).cast               (T.getD (instHAdd.hAdd L.length i) 0)) →         ∀ (i : Nat), instLENat.le i N → Eq (CurlingNumberPartial.S L i) (List.take (instHAdd.hAdd L.length i) T)",
+      "CurlingNumberPartial.isPow_congr": "∀ {α : Type u_1} {x y : Nat → α} {n p m : Nat},   (∀ (i : Nat), instLTNat.lt i n → Eq (x i) (y i)) →     Iff (CurlingNumberPartial.IsPow x n p m) (CurlingNumberPartial.IsPow y n p m)",
+      "CurlingNumberPartial.k_S_of_orbit": "∀ (L T : List Int) (N : Nat),   Eq (List.take L.length T) L →     instLENat.le (instHAdd.hAdd L.length N) T.length →       (∀ (i : Nat),           instLTNat.lt i N →             Eq (CurlingNumberPartial.k (List.take (instHAdd.hAdd L.length i) T)).cast               (T.getD (instHAdd.hAdd L.length i) 0)) →         ∀ (i : Nat),           instLTNat.lt i N →             Eq (CurlingNumberPartial.k (CurlingNumberPartial.S L i)).cast (T.getD (instHAdd.hAdd L.length i) 0)",
+      "CurlingNumberPartial.word_of_orbit": "∀ (L T : List Int) (N : Nat),   Eq (List.take L.length T) L →     instLENat.le (instHAdd.hAdd L.length N) T.length →       (∀ (i : Nat),           instLTNat.lt i N →             Eq (CurlingNumberPartial.k (List.take (instHAdd.hAdd L.length i) T)).cast               (T.getD (instHAdd.hAdd L.length i) 0)) →         ∀ (i : Nat), instLENat.le (instHAdd.hAdd i 1) N → Eq (CurlingNumberPartial.word L i) (T.getD i 0)",
+      "CurlingPartialR64.M001.CurlingNumberPartial.cube_step": "∀ {α : Type u_1} {x : Nat → α} {n q r : Nat},   CurlingPartialR64.M001.CurlingNumberPartial.IsPow x n q 3 →     (∀ (s : Nat), CurlingPartialR64.M001.CurlingNumberPartial.IsPow x n s 3 → instLENat.le q s) →       CurlingPartialR64.M001.CurlingNumberPartial.IsPow x (instHSub.hSub n q) r 3 → instLENat.le q r",
+      "CurlingPartialR64.M001.CurlingNumberPartial.exists_high_pow": "∀ {α : Type u_1} {x : Nat → α} {N : Nat},   (∀ (n : Nat), instLENat.le N n → Exists fun p => CurlingPartialR64.M001.CurlingNumberPartial.IsPow x n p 3) →     ∀ (B : Nat),       Exists fun n =>         Exists fun p =>           And (instLENat.le N n) (CurlingPartialR64.M001.CurlingNumberPartial.IsPow x n p (instHAdd.hAdd B 3))",
+      "CurlingPartialR64.M001.CurlingNumberPartial.pow_of_chain": "∀ {α : Type u_1} {x : Nat → α} {q : Nat} (m n : Nat),   (∀ (i : Nat),       instLENat.le i m →         CurlingPartialR64.M001.CurlingNumberPartial.IsPow x (instHSub.hSub n (instHMul.hMul i q)) q 3) →     instLENat.le (instHMul.hMul (instHAdd.hAdd m 3) q) n →       CurlingPartialR64.M001.CurlingNumberPartial.IsPow x n q (instHAdd.hAdd m 3)",
+      "CurlingPartialR64.M002.CurlingNumberPartial.bounded_of_never_one": "∀ (L : List Int),   Ne L List.nil →     (∀ (n : Nat), Ne (CurlingNumberPartial.k (CurlingNumberPartial.S L n)) 1) →       Exists fun M => ∀ (n : Nat), instLENat.le (CurlingNumberPartial.k (CurlingNumberPartial.S L n)) M",
+      "CurlingPartialR64.M002.CurlingNumberPartial.k_one_after_absent_in_half": "∀ (P T : List Int) (a : Int),   instLENat.le P.length T.length →     Not (List.instMembership.mem T a) →       Eq (CurlingNumberPartial.k (instHAppendOfAppend.hAppend (instHAppendOfAppend.hAppend P T) (List.cons a List.nil)))         1",
+      "CurlingPartialR64.M002.CurlingNumberPartial.output_in_seed_of_never_one": "∀ (L : List Int),   (∀ (n : Nat), Ne (CurlingNumberPartial.k (CurlingNumberPartial.S L n)) 1) →     ∀ (n : Nat), List.instMembership.mem L (Int.ofNat (CurlingNumberPartial.k (CurlingNumberPartial.S L n)))",
+      "CurlingPartialR64.M002.CurlingNumberPartial.previous_letter_of_repetition": "∀ (W : List Int) (a : Int),   instLENat.le 2 (CurlingNumberPartial.k (instHAppendOfAppend.hAppend W (List.cons a List.nil))) →     Exists fun E =>       Exists fun Z =>         And (Eq W (instHAppendOfAppend.hAppend E (List.cons a Z)))           (instLENat.le             (instHMul.hMul (CurlingNumberPartial.k (instHAppendOfAppend.hAppend W (List.cons a List.nil)))               (instHAdd.hAdd Z.length 1))             (instHAdd.hAdd W.length 1))",
+      "CurlingPartialR64.M004.CurlingNumberPartial.generated_power_letter_bound": "∀ {L X Y : List Int} {n r : Nat},   Eq (CurlingNumberPartial.S L n) (instHAppendOfAppend.hAppend X (List.replicate (instHAdd.hAdd r 1) Y).flatten) →     instLENat.le Y.length n → ∀ (a : Int), List.instMembership.mem Y a → Int.instLEInt.le r.cast a",
+      "CurlingPartialR64.M004.CurlingNumberPartial.late_power_letter_bound": "∀ {L X Y : List Int} {n r : Nat},   instLENat.le L.length n →     instLENat.le 1 r →       Eq (CurlingNumberPartial.S L n) (instHAppendOfAppend.hAppend X (List.replicate (instHAdd.hAdd r 1) Y).flatten) →         ∀ (a : Int), List.instMembership.mem Y a → Int.instLEInt.le r.cast a",
+      "CurlingPartialR64.M006.CurlingNumberPartial.CubePeriods.late_unbounded_ge_three_periods": "∀ (S₀ : List Int) (N M : Nat),   (∀ (n : Nat), GE.ge n N → instLENat.le 2 (CurlingNumberPartial.k (CurlingNumberPartial.S S₀ n))) →     (∀ (n : Nat), GE.ge n N → instLENat.le (CurlingNumberPartial.k (CurlingNumberPartial.S S₀ n)) M) →       ∀ (P : Nat),         Exists fun n =>           And (GE.ge n N)             (And (instLENat.le 3 (CurlingNumberPartial.k (CurlingNumberPartial.S S₀ n)))               (∀ (X Y : List Int),                 Ne Y List.nil →                   Eq (CurlingNumberPartial.S S₀ n)                       (instHAppendOfAppend.hAppend X                         (List.replicate (CurlingNumberPartial.k (CurlingNumberPartial.S S₀ n)) Y).flatten) →                     instLTNat.lt P Y.length))",
+      "CurlingPartialR64.M006.CurlingNumberPartial.CubePeriods.long_ge_three_period_in_finite_run": "∀ (S₀ : List Int) (M P : Nat),   instLENat.le 2 M →     (∀ (n : Nat),         instLTNat.lt n             (instHAdd.hAdd               (instHAdd.hAdd (instHMul.hMul M P)                 (instHMul.hMul (instHAdd.hAdd M 1) (instHPow.hPow (instHSub.hSub M 1) (instHMul.hMul M P))))               1) →           And (instLENat.le 2 (CurlingNumberPartial.k (CurlingNumberPartial.S S₀ n)))             (instLENat.le (CurlingNumberPartial.k (CurlingNumberPartial.S S₀ n)) M)) →       Exists fun n =>         And           (instLTNat.lt n             (instHAdd.hAdd               (instHAdd.hAdd (instHMul.hMul M P)                 (instHMul.hMul (instHAdd.hAdd M 1) (instHPow.hPow (instHSub.hSub M 1) (instHMul.hMul M P))))               1))           (And (instLENat.le 3 (CurlingNumberPartial.k (CurlingNumberPartial.S S₀ n)))             (∀ (X Y : List Int),               Ne Y List.nil →                 Eq (CurlingNumberPartial.S S₀ n)                     (instHAppendOfAppend.hAppend X                       (List.replicate (CurlingNumberPartial.k (CurlingNumberPartial.S S₀ n)) Y).flatten) →                   instLTNat.lt P Y.length))",
+      "CurlingPartialR64.M006.CurlingNumberPartial.CubePeriods.unbounded_ge_three_periods": "∀ (S₀ : List Int) (M : Nat),   (∀ (n : Nat), instLENat.le 2 (CurlingNumberPartial.k (CurlingNumberPartial.S S₀ n))) →     (∀ (n : Nat), instLENat.le (CurlingNumberPartial.k (CurlingNumberPartial.S S₀ n)) M) →       ∀ (P : Nat),         Exists fun n =>           And (instLENat.le 3 (CurlingNumberPartial.k (CurlingNumberPartial.S S₀ n)))             (∀ (X Y : List Int),               Ne Y List.nil →                 Eq (CurlingNumberPartial.S S₀ n)                     (instHAppendOfAppend.hAppend X                       (List.replicate (CurlingNumberPartial.k (CurlingNumberPartial.S S₀ n)) Y).flatten) →                   instLTNat.lt P Y.length)",
+      "CurlingPartialR64.M007.CurlingNumberPartial.S_getElem?_generated": "∀ (L : List Int) {n t : Nat},   instLTNat.lt t n →     Eq (List.instGetElem?NatLtLength.getElem? (CurlingNumberPartial.S L n) (instHAdd.hAdd L.length t))       (Option.some (Int.ofNat (CurlingNumberPartial.k (CurlingNumberPartial.S L t))))",
+      "CurlingPartialR64.M007.CurlingNumberPartial.rotate_power_append": "∀ (U V : List Int) (r : Nat),   Eq (instHAppendOfAppend.hAppend (List.replicate r (instHAppendOfAppend.hAppend U V)).flatten U)     (instHAppendOfAppend.hAppend U (List.replicate r (instHAppendOfAppend.hAppend V U)).flatten)",
+      "CurlingPartialR64.M007.CurlingNumberPartial.two_three_rise_after_three_twos": "∀ {T₀ : List Int},   (∀ (n : Nat),       Or (Eq (CurlingNumberPartial.k (CurlingNumberPartial.S T₀ n)) 2)         (Eq (CurlingNumberPartial.k (CurlingNumberPartial.S T₀ n)) 3)) →     ∀ {n : Nat},       Eq (CurlingNumberPartial.k (CurlingNumberPartial.S T₀ n)) 2 →         Eq (CurlingNumberPartial.k (CurlingNumberPartial.S T₀ (instHAdd.hAdd n 1))) 2 →           Eq (CurlingNumberPartial.k (CurlingNumberPartial.S T₀ (instHAdd.hAdd n 2))) 2 →             Eq (CurlingNumberPartial.k (CurlingNumberPartial.S T₀ (instHAdd.hAdd n 3))) 3",
+      "CurlingPartialR64.M008.CurlingNumberPartial.RecordBreak.mismatch_period_gap": "∀ {α : Type u_1} {x : Nat → α} {n p q a b : Nat},   CurlingPartialR64.M001.CurlingNumberPartial.IsPow x n p (instHAdd.hAdd a 1) →     CurlingPartialR64.M001.CurlingNumberPartial.IsPow x (instHAdd.hAdd n 1) q (instHAdd.hAdd b 1) →       Ne (x n) (x (instHSub.hSub n p)) →         instLTNat.lt 0 b → Or (instLENat.le (instHMul.hMul b q) p) (instLTNat.lt (instHMul.hMul a p) q)",
+      "CurlingPartialR64.M008.CurlingNumberPartial.RecordBreak.record_forces_smaller_square": "∀ {α : Type u_1} {x : Nat → α} {n p q seed : Nat},   instLENat.le seed p →     CurlingPartialR64.M001.CurlingNumberPartial.IsPow x n p 3 →       (∀ (r : Nat), CurlingPartialR64.M001.CurlingNumberPartial.IsPow x n r 3 → instLENat.le p r) →         (∀ (j : Nat),             instLENat.le seed j →               instLTNat.lt j n →                 Eq (x j) (x n) →                   Exists fun r => And (instLTNat.lt r p) (CurlingPartialR64.M001.CurlingNumberPartial.IsPow x j r 3)) →           Ne (x n) (x (instHSub.hSub n p)) →             CurlingPartialR64.M001.CurlingNumberPartial.IsPow x (instHAdd.hAdd n 1) q 2 → instLTNat.lt q p",
+      "CurlingPartialR64.M008.CurlingNumberPartial.RecordBreak.square_period_after_broken_cube": "∀ {α : Type u_1} {x : Nat → α} {n p q : Nat},   CurlingPartialR64.M001.CurlingNumberPartial.IsPow x n p 3 →     CurlingPartialR64.M001.CurlingNumberPartial.IsPow x (instHAdd.hAdd n 1) q 2 →       Ne (x n) (x (instHSub.hSub n p)) → Or (instLTNat.lt q p) (instLTNat.lt (instHMul.hMul 2 p) q)",
+      "CurlingPartialR64.M008.CurlingNumberPartial.RecordBreak.transfer_earlier_cube": "∀ {α : Type u_1} {x : Nat → α} {n p q r : Nat},   CurlingPartialR64.M001.CurlingNumberPartial.IsPow x n p 3 →     CurlingPartialR64.M001.CurlingNumberPartial.IsPow x (instHAdd.hAdd n 1) q 2 →       instLTNat.lt (instHMul.hMul 2 p) q →         instLENat.le r p →           CurlingPartialR64.M001.CurlingNumberPartial.IsPow x (instHSub.hSub n q) r 3 →             CurlingPartialR64.M001.CurlingNumberPartial.IsPow x n r 3",
+      "CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.binary_record_next_window": "∀ {L : List Int} {m p B : Nat},   Ne L List.nil →     instLENat.le L.length B →       instLTNat.lt B p →         instLENat.le p m →           CurlingPartialR64.M001.CurlingNumberPartial.IsPow               (CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word L) (instHAdd.hAdd L.length m) p 3 →             (∀ (r : Nat),                 CurlingPartialR64.M001.CurlingNumberPartial.IsPow                     (CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word L) (instHAdd.hAdd L.length m) r 3 →                   instLENat.le p r) →               (∀ (j : Nat),                   instLTNat.lt j m →                     (Exists fun s =>                         CurlingPartialR64.M001.CurlingNumberPartial.IsPow                           (CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word L) (instHAdd.hAdd L.length j) s                           3) →                       Exists fun s =>                         And (instLENat.le s B)                           (CurlingPartialR64.M001.CurlingNumberPartial.IsPow                             (CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word L) (instHAdd.hAdd L.length j)                             s 3)) →                 Eq (CurlingNumberPartial.k (CurlingNumberPartial.S L m)) 3 →                   Eq (CurlingNumberPartial.k (CurlingNumberPartial.S L (instHSub.hSub m p))) 2 →                     have W := CurlingNumberPartial.S L (instHAdd.hAdd m 1);                     Eq (CurlingNumberPartial.k W)                       (CurlingNumberPartial.k (List.drop (instHSub.hSub W.length (instHMul.hMul 2 p)) W))",
+      "CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.orbit_power_of_suffix": "∀ {L X Y : List Int} {m r : Nat},   Ne Y List.nil →     Eq (CurlingNumberPartial.S L m) (instHAppendOfAppend.hAppend X (List.replicate r Y).flatten) →       instLTNat.lt 0 r →         CurlingPartialR64.M001.CurlingNumberPartial.IsPow           (CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word L) (instHAdd.hAdd L.length m) Y.length r",
+      "CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word_generated": "∀ (L : List Int) (j : Nat),   Eq (CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word L (instHAdd.hAdd L.length j))     (Int.ofNat (CurlingNumberPartial.k (CurlingNumberPartial.S L j)))",
+      "CurlingPartialR64.M014.CurlingNumberPartial.RecordFuture.future_period_span": "∀ {α : Type u_1} {x : Nat → α} {seed n p B q b t : Nat},   instLENat.le seed B →     instLTNat.lt B p →       instLTNat.lt 0 t →         (∀ (r : Nat), CurlingPartialR64.M001.CurlingNumberPartial.IsPow x n r 3 → instLENat.le p r) →           (∀ (i : Nat),               instLENat.le seed i →                 instLTNat.lt i n →                   Eq (x i) (x n) →                     Exists fun r =>                       And (instLENat.le r B) (CurlingPartialR64.M001.CurlingNumberPartial.IsPow x i r 3)) →             CurlingPartialR64.M001.CurlingNumberPartial.IsPow x (instHAdd.hAdd n t) q (instHAdd.hAdd b 1) →               instLTNat.lt (instHMul.hMul b q) (instHAdd.hAdd t (instHMul.hMul 3 B))",
+      "CurlingPartialR64.M014.CurlingNumberPartial.RecordFuture.record_agrees_with_bare_cube": "∀ {L A Y : List Int} {m p B t : Nat},   Ne L List.nil →     instLENat.le L.length B →       instLTNat.lt B p →         Eq (CurlingNumberPartial.k (CurlingNumberPartial.S L m)) 3 →           (∀ (r : Nat),               CurlingPartialR64.M001.CurlingNumberPartial.IsPow                   (CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word L) (instHAdd.hAdd L.length m) r 3 →                 instLENat.le p r) →             (∀ (j : Nat),                 instLTNat.lt j m →                   (Exists fun s =>                       CurlingPartialR64.M001.CurlingNumberPartial.IsPow                         (CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word L) (instHAdd.hAdd L.length j) s                         3) →                     Exists fun s =>                       And (instLENat.le s B)                         (CurlingPartialR64.M001.CurlingNumberPartial.IsPow                           (CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word L) (instHAdd.hAdd L.length j) s                           3)) →               Eq Y.length p →                 Eq (CurlingNumberPartial.S L m) (instHAppendOfAppend.hAppend A (List.replicate 3 Y).flatten) →                   instLENat.le (instHAdd.hAdd t (instHMul.hMul 6 B)) (instHAdd.hAdd (instHMul.hMul 3 p) 2) →                     have C := (List.replicate 3 Y).flatten;                     And                       (Eq (CurlingNumberPartial.S L (instHAdd.hAdd m t))                         (instHAppendOfAppend.hAppend A (CurlingNumberPartial.S C t)))                       (Eq (CurlingNumberPartial.k (CurlingNumberPartial.S L (instHAdd.hAdd m t)))                         (CurlingNumberPartial.k (CurlingNumberPartial.S C t)))",
+      "CurlingPartialR64.M014.CurlingNumberPartial.RecordFuture.record_future_suffix_bound": "∀ {L X Y : List Int} {m p B b t : Nat},   Ne L List.nil →     instLENat.le L.length B →       instLTNat.lt B p →         instLTNat.lt 0 t →           Eq (CurlingNumberPartial.k (CurlingNumberPartial.S L m)) 3 →             (∀ (r : Nat),                 CurlingPartialR64.M001.CurlingNumberPartial.IsPow                     (CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word L) (instHAdd.hAdd L.length m) r 3 →                   instLENat.le p r) →               (∀ (j : Nat),                   instLTNat.lt j m →                     (Exists fun s =>                         CurlingPartialR64.M001.CurlingNumberPartial.IsPow                           (CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word L) (instHAdd.hAdd L.length j) s                           3) →                       Exists fun s =>                         And (instLENat.le s B)                           (CurlingPartialR64.M001.CurlingNumberPartial.IsPow                             (CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word L) (instHAdd.hAdd L.length j)                             s 3)) →                 Ne Y List.nil →                   Eq (CurlingNumberPartial.S L (instHAdd.hAdd m t))                       (instHAppendOfAppend.hAppend X (List.replicate (instHAdd.hAdd b 1) Y).flatten) →                     instLTNat.lt (instHMul.hMul b Y.length) (instHAdd.hAdd t (instHMul.hMul 3 B))",
+      "CurlingPartialR64.M016.CurlingNumberPartial.HighChain.last_mem_of_suffix": "∀ {A Y P : List Int} {c : Int},   Ne Y List.nil →     Eq (instHAppendOfAppend.hAppend P (List.cons c List.nil)) (instHAppendOfAppend.hAppend A Y) →       List.instMembership.mem Y c",
+      "CurlingPartialR64.M016.CurlingNumberPartial.HighChain.late_output_pred_ge": "∀ (L : List Int),   Ne L List.nil →     ∀ {n r : Nat},       instLENat.le L.length (instHAdd.hAdd n 1) →         instLENat.le 1 r →           instLENat.le (instHAdd.hAdd r 1) (CurlingNumberPartial.k (CurlingNumberPartial.S L (instHAdd.hAdd n 1))) →             instLENat.le r (CurlingNumberPartial.k (CurlingNumberPartial.S L n))",
+      "CurlingPartialR64.M017.CurlingNumberPartial.Computable.flatten_replicate_length": "∀ (Y : List Int) (r : Nat), Eq (List.replicate r Y).flatten.length (instHMul.hMul r Y.length)",
+      "CurlingPartialR64.M017.CurlingNumberPartial.Computable.flatten_replicate_succ": "∀ (Y : List Int) (s : Nat),   Eq (List.replicate (instHAdd.hAdd s 1) Y).flatten (instHAppendOfAppend.hAppend (List.replicate s Y).flatten Y)",
+      "CurlingPartialR64.M017.CurlingNumberPartial.Computable.k_eq_kc": "∀ (L : List Int), Eq (CurlingNumberPartial.k L) (CurlingPartialR64.M017.CurlingNumberPartial.Computable.kc L)",
+      "CurlingPartialR64.M017.CurlingNumberPartial.Computable.repOK_of_witness": "∀ {L X Y : List Int} {r : Nat},   Ne Y List.nil →     Eq L (instHAppendOfAppend.hAppend X (List.replicate r Y).flatten) →       CurlingPartialR64.M017.CurlingNumberPartial.Computable.RepOK L r",
+      "CurlingPartialR64.M017.CurlingNumberPartial.Computable.witness_of_repOK": "∀ {L : List Int} {r : Nat},   CurlingPartialR64.M017.CurlingNumberPartial.Computable.RepOK L r →     Exists fun X =>       Exists fun Y => And (Ne Y List.nil) (Eq L (instHAppendOfAppend.hAppend X (List.replicate r Y).flatten))",
+      "CurlingPartialR64.M019.CurlingFreshSuffix.span_of_fresh_tail": "∀ {W X Y : List Int} {d b t : Nat},   CurlingPartialR64.M019.CurlingFreshSuffix.FreshTail W d →     Ne Y List.nil →       Eq (CurlingNumberPartial.S W t) (instHAppendOfAppend.hAppend X (List.replicate (instHAdd.hAdd b 1) Y).flatten) →         instLENat.le (instHMul.hMul b Y.length) (instHAdd.hAdd t d)",
+      "CurlingPartialR64.M019.CurlingFreshSuffix.truncate_at_fresh_tail": "∀ {A T : List Int} {d t : Nat},   CurlingPartialR64.M019.CurlingFreshSuffix.FreshTail (instHAppendOfAppend.hAppend A T) d →     Ne T List.nil →       instLENat.le (instHAdd.hAdd t (instHMul.hMul 2 d)) T.length →         And           (Eq (CurlingNumberPartial.S (instHAppendOfAppend.hAppend A T) t)             (instHAppendOfAppend.hAppend A (CurlingNumberPartial.S T t)))           (Eq (CurlingNumberPartial.k (CurlingNumberPartial.S (instHAppendOfAppend.hAppend A T) t))             (CurlingNumberPartial.k (CurlingNumberPartial.S T t)))",
+      "CurlingPartialR64.M022.CurlingNumberPartial.FastCurl.S_succ_reverse": "∀ (L : List Int) (n : Nat),   Eq (CurlingNumberPartial.S L (instHAdd.hAdd n 1)).reverse     (List.cons (Int.ofNat (CurlingNumberPartial.k (CurlingNumberPartial.S L n))) (CurlingNumberPartial.S L n).reverse)",
+      "CurlingPartialR64.M022.CurlingNumberPartial.FastCurl.exists_one_of_reachR": "∀ (L : List Int) (fuel n : Nat),   Eq (CurlingPartialR64.M022.CurlingNumberPartial.FastCurl.reachR (CurlingNumberPartial.S L n).reverse fuel) Bool.true →     Exists fun m => Eq (CurlingNumberPartial.k (CurlingNumberPartial.S L m)) 1",
+      "CurlingPartialR64.M022.CurlingNumberPartial.FastCurl.isRepR_of_witness": "∀ {L X Y : List Int} {r : Nat},   Ne Y List.nil →     instLENat.le 1 r →       Eq L (instHAppendOfAppend.hAppend X (List.replicate r Y).flatten) →         Eq (CurlingPartialR64.M022.CurlingNumberPartial.FastCurl.isRepR L.reverse Y.length r) Bool.true",
+      "CurlingPartialR64.M022.CurlingNumberPartial.FastCurl.kR_eq": "∀ (R : List Int), Eq (CurlingPartialR64.M022.CurlingNumberPartial.FastCurl.kR R) (CurlingNumberPartial.k R.reverse)",
+      "CurlingPartialR64.M022.CurlingNumberPartial.FastCurl.k_eq_of_certOK": "∀ {L : List Int} {c p : Nat},   Eq (CurlingPartialR64.M022.CurlingNumberPartial.FastCurl.certOK L.reverse c p) Bool.true →     Eq (CurlingNumberPartial.k L) c",
+      "CurlingPartialR64.M022.CurlingNumberPartial.FastCurl.reverse_flatten_replicate": "∀ (Z : List Int) (r : Nat), Eq (List.replicate r Z).flatten.reverse (List.replicate r Z.reverse).flatten",
+      "CurlingPartialR64.M022.CurlingNumberPartial.FastCurl.witness_of_isRepR": "∀ {R : List Int} {p r : Nat},   Eq (CurlingPartialR64.M022.CurlingNumberPartial.FastCurl.isRepR R p r) Bool.true →     Exists fun X =>       Exists fun Y => And (Ne Y List.nil) (Eq R.reverse (instHAppendOfAppend.hAppend X (List.replicate r Y).flatten))",
+      "CurlingPartialR64.M027.CurlingFirstFactors.factor_in_binary_seed": "∀ (L M : List Int) (depth : Nat),   Ne M List.nil →     Eq (CurlingPartialR64.M027.CurlingFirstFactors.forced depth (instHSub.hSub M.length 1) M) Bool.true →       (∀ (x : Int), List.instMembership.mem L x → Or (Eq x 2) (Eq x 3)) →         (∀ (n : Nat), Ne (CurlingNumberPartial.k (CurlingNumberPartial.S L n)) 1) →           ∀ (n : Nat),             (Exists fun j => CurlingPartialR64.M027.CurlingFirstFactors.AtEnd (CurlingNumberPartial.S L n) M j) →               Exists fun j => CurlingPartialR64.M027.CurlingFirstFactors.AtEnd L M j",
+      "CurlingPartialR64.M027.CurlingFirstFactors.forced_32223": "Eq   (CurlingPartialR64.M027.CurlingFirstFactors.forced 9 4     (List.cons 3 (List.cons 2 (List.cons 2 (List.cons 2 (List.cons 3 List.nil))))))   Bool.true",
+      "CurlingPartialR64.M027.CurlingFirstFactors.forced_sound": "∀ (depth d : Nat) (A T : List Int),   instLTNat.lt d T.length →     CurlingPartialR64.M019.CurlingFreshSuffix.FreshTail (instHAppendOfAppend.hAppend A T) d →       (∀ (x : Int), List.instMembership.mem A x → Or (Eq x 2) (Eq x 3)) →         Eq (CurlingPartialR64.M027.CurlingFirstFactors.forced depth d T) Bool.true →           Exists fun n => Eq (CurlingNumberPartial.k (CurlingNumberPartial.S (instHAppendOfAppend.hAppend A T) n)) 1",
+      "CurlingPartialR64.M030.CurlingNumberPartial.base_floorBlock": "∀ {m : Nat},   instLENat.le 2 m →     CurlingPartialR64.M030.CurlingNumberPartial.IsFloorBlock m       (CurlingPartialR64.M030.CurlingNumberPartial.floorSeq m (instHAdd.hAdd m 2))       (CurlingPartialR64.M030.CurlingNumberPartial.floorSeq (instHAdd.hAdd m 1) 1)",
+      "CurlingPartialR64.M030.CurlingNumberPartial.floorBlock_repeat": "∀ {m : Nat} {B G : List Int},   instLENat.le 2 m →     CurlingPartialR64.M030.CurlingNumberPartial.IsFloorBlock m B G →       Eq (CurlingPartialR64.M030.CurlingNumberPartial.floorSeq m (instHMul.hMul (instHAdd.hAdd m 1) B.length))         (List.replicate (instHAdd.hAdd m 1) B).flatten",
+      "CurlingPartialR64.M030.CurlingNumberPartial.floorSeq_embeds_next": "∀ {m : Nat},   instLENat.le 2 m →     ∀ (J : Nat),       Exists fun n =>         Exists fun A =>           Eq (CurlingPartialR64.M030.CurlingNumberPartial.floorSeq m n)             (instHAppendOfAppend.hAppend A (CurlingPartialR64.M030.CurlingNumberPartial.floorSeq (instHAdd.hAdd m 1) J))",
+      "CurlingPartialR64.M030.CurlingNumberPartial.floorSeq_getElem?": "∀ {m j n : Nat},   instLTNat.lt j n →     Eq (List.instGetElem?NatLtLength.getElem? (CurlingPartialR64.M030.CurlingNumberPartial.floorSeq m n) j)       (Option.some         (Int.ofNat           (Nat.instMax.max m (CurlingNumberPartial.k (CurlingPartialR64.M030.CurlingNumberPartial.floorSeq m j)))))",
+      "CurlingPartialR64.M030.CurlingNumberPartial.floorSeq_length": "∀ (m n : Nat), Eq (CurlingPartialR64.M030.CurlingNumberPartial.floorSeq m n).length n",
+      "CurlingPartialR64.M030.CurlingNumberPartial.floorSeq_power_letter_bound": "∀ {m n r : Nat} {X Y : List Int},   instLENat.le 1 r →     Ne Y List.nil →       Eq (CurlingPartialR64.M030.CurlingNumberPartial.floorSeq m n)           (instHAppendOfAppend.hAppend X (List.replicate (instHAdd.hAdd r 1) Y).flatten) →         ∀ (a : Int), List.instMembership.mem Y a → Int.instLEInt.le (Int.ofNat r) a",
+      "CurlingPartialR64.M030.CurlingNumberPartial.floorSeq_prefix": "∀ {m i j : Nat},   instLENat.le i j →     Exists fun T =>       Eq (CurlingPartialR64.M030.CurlingNumberPartial.floorSeq m j)         (instHAppendOfAppend.hAppend (CurlingPartialR64.M030.CurlingNumberPartial.floorSeq m i) T)",
+      "CurlingPartialR64.M030.CurlingNumberPartial.floorSeq_take": "∀ {m i j : Nat},   instLENat.le i j →     Eq (List.take i (CurlingPartialR64.M030.CurlingNumberPartial.floorSeq m j))       (CurlingPartialR64.M030.CurlingNumberPartial.floorSeq m i)",
+      "CurlingPartialR64.M030.CurlingNumberPartial.floorSeq_unbounded": "∀ {m : Nat},   instLENat.le 2 m →     ∀ (K : Nat),       Exists fun j =>         instLTNat.lt K           (Nat.instMax.max m (CurlingNumberPartial.k (CurlingPartialR64.M030.CurlingNumberPartial.floorSeq m j)))",
+      "CurlingPartialR64.M030.CurlingNumberPartial.floorSeq_unbounded_mem": "∀ (d m : Nat),   GE.ge m 2 →     Exists fun n =>       Exists fun x =>         And (List.instMembership.mem (CurlingPartialR64.M030.CurlingNumberPartial.floorSeq m n) x)           (Int.instLEInt.le (Int.ofNat (instHAdd.hAdd m d)) x)",
+      "CurlingPartialR64.M030.CurlingNumberPartial.floorSeq_zero_getElem?": "∀ (m : Nat) {n : Nat},   instLTNat.lt 0 n →     Eq (List.instGetElem?NatLtLength.getElem? (CurlingPartialR64.M030.CurlingNumberPartial.floorSeq m n) 0)       (Option.some (Int.ofNat m))",
+      "CurlingPartialR64.M030.CurlingNumberPartial.k_nil_eq_zero": "Eq (CurlingNumberPartial.k List.nil) 0",
+      "CurlingPartialR64.M031.CurlingTwoPositions.max_k_cut_after_letter": "∀ {L P T : List Int} {a n : Nat},   instLENat.le L.length n →     Eq (CurlingNumberPartial.S L n)         (instHAppendOfAppend.hAppend (instHAppendOfAppend.hAppend P (List.cons (Int.ofNat a) List.nil)) T) →       Eq (Nat.instMax.max (instHAdd.hAdd a 1) (CurlingNumberPartial.k (CurlingNumberPartial.S L n)))         (Nat.instMax.max (instHAdd.hAdd a 1) (CurlingNumberPartial.k T))",
+      "CurlingPartialR64.M032.CurlingNumberPartial.FloorRun.S_eq_append_runBlock": "∀ (L : List Int) (i t : Nat),   Eq (CurlingNumberPartial.S L (instHAdd.hAdd i t))     (instHAppendOfAppend.hAppend (CurlingNumberPartial.S L i)       (CurlingPartialR64.M032.CurlingNumberPartial.FloorRun.runBlock L i t))",
+      "CurlingPartialR64.M032.CurlingNumberPartial.FloorRun.late_high_run_eq_floorSeq": "∀ {L : List Int} {i a g : Nat},   instLENat.le L.length (instHAdd.hAdd i 1) →     Eq (CurlingNumberPartial.k (CurlingNumberPartial.S L i)) a →       (∀ (u : Nat),           instLTNat.lt u g →             instLENat.le (instHAdd.hAdd a 1)               (CurlingNumberPartial.k (CurlingNumberPartial.S L (instHAdd.hAdd (instHAdd.hAdd i 1) u)))) →         Eq (CurlingPartialR64.M032.CurlingNumberPartial.FloorRun.runBlock L (instHAdd.hAdd i 1) g)           (CurlingPartialR64.M030.CurlingNumberPartial.floorSeq (instHAdd.hAdd a 1) g)",
+      "CurlingPartialR64.M032.CurlingNumberPartial.FloorRun.late_high_run_output_eq": "∀ {L : List Int} {i a g : Nat},   instLENat.le L.length (instHAdd.hAdd i 1) →     Eq (CurlingNumberPartial.k (CurlingNumberPartial.S L i)) a →       (∀ (u : Nat),           instLENat.le u g →             instLENat.le (instHAdd.hAdd a 1)               (CurlingNumberPartial.k (CurlingNumberPartial.S L (instHAdd.hAdd (instHAdd.hAdd i 1) u)))) →         Eq (CurlingNumberPartial.k (CurlingNumberPartial.S L (instHAdd.hAdd (instHAdd.hAdd i 1) g)))           (Nat.instMax.max (instHAdd.hAdd a 1)             (CurlingNumberPartial.k (CurlingPartialR64.M030.CurlingNumberPartial.floorSeq (instHAdd.hAdd a 1) g)))",
+      "CurlingPartialR64.M032.CurlingNumberPartial.FloorRun.late_high_run_return_k_le": "∀ {L : List Int} {i a g : Nat},   instLENat.le L.length (instHAdd.hAdd i 1) →     Eq (CurlingNumberPartial.k (CurlingNumberPartial.S L i)) a →       (∀ (u : Nat),           instLTNat.lt u g →             instLENat.le (instHAdd.hAdd a 1)               (CurlingNumberPartial.k (CurlingNumberPartial.S L (instHAdd.hAdd (instHAdd.hAdd i 1) u)))) →         instLENat.le (CurlingNumberPartial.k (CurlingNumberPartial.S L (instHAdd.hAdd (instHAdd.hAdd i 1) g))) a →           instLENat.le             (CurlingNumberPartial.k (CurlingPartialR64.M030.CurlingNumberPartial.floorSeq (instHAdd.hAdd a 1) g)) a",
+      "CurlingPartialR64.M032.CurlingNumberPartial.FloorRun.late_return_uniform_bound": "∀ (a K : Nat),   instLENat.le 1 a →     Exists fun G =>       ∀ (L : List Int) (i : Nat),         instLENat.le L.length (instHAdd.hAdd i 1) →           Eq (CurlingNumberPartial.k (CurlingNumberPartial.S L i)) a →             (∀ (u : Nat),                 instLENat.le u G →                   instLENat.le (CurlingNumberPartial.k (CurlingNumberPartial.S L (instHAdd.hAdd (instHAdd.hAdd i 1) u)))                     K) →               Exists fun u =>                 And (instLTNat.lt u G)                   (instLENat.le                     (CurlingNumberPartial.k (CurlingNumberPartial.S L (instHAdd.hAdd (instHAdd.hAdd i 1) u))) a)",
+      "CurlingPartialR64.M032.CurlingNumberPartial.FloorRun.late_two_gap_structure": "∀ (K : Nat),   Exists fun G =>     ∀ (L : List Int) (i : Nat),       instLENat.le L.length (instHAdd.hAdd i 1) →         Eq (CurlingNumberPartial.k (CurlingNumberPartial.S L i)) 2 →           (∀ (u : Nat),               instLENat.le u G →                 And                   (instLENat.le 2                     (CurlingNumberPartial.k (CurlingNumberPartial.S L (instHAdd.hAdd (instHAdd.hAdd i 1) u))))                   (instLENat.le                     (CurlingNumberPartial.k (CurlingNumberPartial.S L (instHAdd.hAdd (instHAdd.hAdd i 1) u))) K)) →             Exists fun g =>               And (instLTNat.lt g G)                 (And (Eq (CurlingNumberPartial.k (CurlingNumberPartial.S L (instHAdd.hAdd (instHAdd.hAdd i 1) g))) 2)                   (And                     (Eq (CurlingPartialR64.M032.CurlingNumberPartial.FloorRun.runBlock L (instHAdd.hAdd i 1) g)                       (CurlingPartialR64.M030.CurlingNumberPartial.floorSeq 3 g))                     (instLENat.le (CurlingNumberPartial.k (CurlingPartialR64.M030.CurlingNumberPartial.floorSeq 3 g))                       2)))",
+      "CurlingPartialR64.M032.CurlingNumberPartial.FloorRun.runBlock_length": "∀ (L : List Int) (i t : Nat), Eq (CurlingPartialR64.M032.CurlingNumberPartial.FloorRun.runBlock L i t).length t",
+      "CurlingPartialR64.M034.CurlingNumberPartial.GlueReplay.suffix_k_le": "∀ (A T : List Int), instLENat.le (CurlingNumberPartial.k T) (CurlingNumberPartial.k (instHAppendOfAppend.hAppend A T))",
+      "CurlingPartialR64.M036.CurlingRecurrence.CurlingMarkedCubes.high_power_at_mark": "∀ {α : Type u_1} (x : Nat → α) (mark : Nat → Prop) (N B : Nat),   (∀ (M : Nat), Exists fun n => And (GE.ge n M) (mark n)) →     (∀ (n : Nat), GE.ge n N → mark n → Exists fun p => CurlingPartialR64.M001.CurlingNumberPartial.IsPow x n p 3) →       (∀ (n p : Nat), mark n → CurlingPartialR64.M001.CurlingNumberPartial.IsPow x n p 3 → mark (instHSub.hSub n p)) →         Exists fun n =>           Exists fun p =>             And (instLENat.le N n)               (And (mark n) (CurlingPartialR64.M001.CurlingNumberPartial.IsPow x n p (instHAdd.hAdd B 3)))",
+      "CurlingPartialR64.M036.CurlingRecurrence.CurlingMissingTransition.recurrent_2223222": "∀ (L : List Int),   Ne L List.nil →     (∀ (n : Nat), Ne (CurlingNumberPartial.k (CurlingNumberPartial.S L n)) 1) →       CurlingPartialR64.M036.CurlingRecurrence.CurlingMissingTransition.OftenEnds L         (List.cons 2 (List.cons 2 (List.cons 2 (List.cons 3 (List.cons 2 (List.cons 2 (List.cons 2 List.nil)))))))",
+      "CurlingPartialR64.M036.CurlingRecurrence.CurlingMissingTransition.recurrent_222322232": "∀ (L : List Int),   Ne L List.nil →     (∀ (n : Nat), Ne (CurlingNumberPartial.k (CurlingNumberPartial.S L n)) 1) →       CurlingPartialR64.M036.CurlingRecurrence.CurlingMissingTransition.OftenEnds L         (List.cons 2           (List.cons 3             (List.cons 2 (List.cons 2 (List.cons 2 (List.cons 3 (List.cons 2 (List.cons 2 (List.cons 2 List.nil)))))))))",
+      "CurlingPartialR64.M036.CurlingRecurrence.CurlingMissingTransition.recurrent_three_twos_then_three": "∀ (L : List Int),   Ne L List.nil →     (∀ (n : Nat), Ne (CurlingNumberPartial.k (CurlingNumberPartial.S L n)) 1) →       ∀ (B : Nat),         Exists fun t =>           And (GE.ge t B)             (And               (∀ (j : Nat),                 instLTNat.lt j 3 → Eq (CurlingNumberPartial.k (CurlingNumberPartial.S L (instHAdd.hAdd t j))) 2)               (Eq (CurlingNumberPartial.k (CurlingNumberPartial.S L (instHAdd.hAdd t 3))) 3))",
+      "CurlingPartialR64.M036.CurlingRecurrence.CurlingMissingTransition.recurrent_two_extension": "∀ (L R : List Int),   Ne L List.nil →     (∀ (n : Nat), Ne (CurlingNumberPartial.k (CurlingNumberPartial.S L n)) 1) →       CurlingPartialR64.M036.CurlingRecurrence.CurlingMissingTransition.OftenEnds L R →         Eq (CurlingPartialR64.M036.CurlingRecurrence.CurlingRecurrentFactors.transfers R) Bool.true →           CurlingPartialR64.M036.CurlingRecurrence.CurlingMissingTransition.OftenEnds L (List.cons 2 R)",
+      "CurlingPartialR64.M036.CurlingRecurrence.CurlingMissingTransition.two_at_mark": "∀ (L : List Int),   Ne L List.nil →     (∀ (n : Nat), Ne (CurlingNumberPartial.k (CurlingNumberPartial.S L n)) 1) →       ∀ (mark : Nat → Prop),         (∀ (M : Nat), Exists fun n => And (GE.ge n M) (mark n)) →           (∀ (n p : Nat),               mark n →                 CurlingPartialR64.M001.CurlingNumberPartial.IsPow                     (CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word L) n p 3 →                   mark (instHSub.hSub n p)) →             ∀ (B : Nat),               Exists fun t =>                 And (GE.ge t B)                   (And (mark (instHAdd.hAdd L.length t)) (Eq (CurlingNumberPartial.k (CurlingNumberPartial.S L t)) 2))",
+      "CurlingPartialR64.M036.CurlingRecurrence.CurlingRecurrentFactors.ends_back": "∀ {x : Nat → Int} {R : List Int} {n p : Nat},   Eq (CurlingPartialR64.M036.CurlingRecurrence.CurlingRecurrentFactors.transfers R) Bool.true →     CurlingPartialR64.M036.CurlingRecurrence.CurlingRecurrentFactors.Ends x R n →       CurlingPartialR64.M001.CurlingNumberPartial.IsPow x n p 3 →         CurlingPartialR64.M036.CurlingRecurrence.CurlingRecurrentFactors.Ends x R (instHSub.hSub n p)",
+      "CurlingPartialR64.M036.CurlingRecurrence.CurlingRecurrentFactors.ends_cons": "∀ {x : Nat → Int} {R : List Int} {n : Nat},   CurlingPartialR64.M036.CurlingRecurrence.CurlingRecurrentFactors.Ends x R n →     CurlingPartialR64.M036.CurlingRecurrence.CurlingRecurrentFactors.Ends x (List.cons (x n) R) (instHAdd.hAdd n 1)",
+      "CurlingPartialR64.M041.CurlingNumberPartial.HighSuffix.bounded_high_power_span": "∀ (K : Nat),   Exists fun G =>     ∀ {L X Y : List Int} {b n e : Nat},       instLENat.le L.length (instHAdd.hAdd b 1) →         instLTNat.lt b n →           Eq (CurlingNumberPartial.k (CurlingNumberPartial.S L b)) 2 →             (∀ (t : Nat),                 instLTNat.lt b t →                   instLENat.le t n →                     And (instLENat.le 2 (CurlingNumberPartial.k (CurlingNumberPartial.S L t)))                       (instLENat.le (CurlingNumberPartial.k (CurlingNumberPartial.S L t)) K)) →               instLENat.le 4 e →                 Eq (CurlingNumberPartial.S L n) (instHAppendOfAppend.hAppend X (List.replicate e Y).flatten) →                   instLTNat.lt (instHMul.hMul e Y.length) G",
+      "CurlingPartialR64.M041.CurlingNumberPartial.HighSuffix.high_power_after_two": "∀ {L X Y : List Int} {a n e : Nat},   instLENat.le L.length n →     instLTNat.lt a n →       Eq (CurlingNumberPartial.k (CurlingNumberPartial.S L a)) 2 →         instLENat.le 4 e →           Eq (CurlingNumberPartial.S L n) (instHAppendOfAppend.hAppend X (List.replicate e Y).flatten) →             instLTNat.lt (instHMul.hMul e Y.length) (instHSub.hSub n a)",
+      "CurlingPartialR64.M065.CurlingNumberPartial.SuffixLength.suffix_eq_of_length_eq": "∀ {A B T : List Int}, A.IsSuffix T → B.IsSuffix T → Eq A.length B.length → Eq A B",
+      "CurlingPartialR64.M081.CurlingNumberPartial.FreshPower.first_232223_test": "Eq   (CurlingPartialR64.M081.CurlingNumberPartial.FreshPower.possible 7 5     (List.cons 2 (List.cons 3 (List.cons 2 (List.cons 2 (List.cons 2 (List.cons 3 List.nil)))))))   Bool.false",
+      "CurlingPartialR64.M081.CurlingNumberPartial.FreshPower.hit_of_failed_power_test": "∀ {W H : List Int} {d fuel : Nat},   CurlingPartialR64.M019.CurlingFreshSuffix.FreshTail W d →     H.IsSuffix W →       instLTNat.lt d H.length →         Eq (CurlingPartialR64.M081.CurlingNumberPartial.FreshPower.possible fuel d H) Bool.false →           Exists fun i => And (instLTNat.lt i fuel) (Eq (CurlingNumberPartial.k (CurlingNumberPartial.S W i)) 1)",
+      "CurlingPartialR64.M081.CurlingNumberPartial.FreshPower.possible_of_avoids": "∀ {W H : List Int} {d t fuel : Nat},   CurlingPartialR64.M019.CurlingFreshSuffix.FreshTail W d →     H.IsSuffix (CurlingNumberPartial.S W t) →       instLTNat.lt (instHAdd.hAdd d t) H.length →         (∀ (i : Nat),             instLTNat.lt i fuel →               instLENat.le 2 (CurlingNumberPartial.k (CurlingNumberPartial.S W (instHAdd.hAdd t i)))) →           Eq (CurlingPartialR64.M081.CurlingNumberPartial.FreshPower.possible fuel (instHAdd.hAdd d t) H) Bool.true",
+      "CurlingPartialR64.M083.CurlingNumberPartial.FirstPowerFactor.initial_factor_or_hit": "∀ {L M : List Int} {fuel : Nat},   Ne M List.nil →     Eq (CurlingPartialR64.M081.CurlingNumberPartial.FreshPower.possible fuel (instHSub.hSub M.length 1) M) Bool.false →       ∀ (t : Nat),         (Exists fun j => CurlingPartialR64.M027.CurlingFirstFactors.AtEnd (CurlingNumberPartial.S L t) M j) →           Or (Exists fun j => CurlingPartialR64.M027.CurlingFirstFactors.AtEnd L M j)             (Exists fun i =>               And (instLTNat.lt i (instHAdd.hAdd t fuel)) (Eq (CurlingNumberPartial.k (CurlingNumberPartial.S L i)) 1))",
+      "CurlingPartialR64.M085.OrbitPrefix.stage_getElem_eq_word": "∀ (L : List Int) (m i : Nat) (hi : instLTNat.lt i (CurlingNumberPartial.S L m).length),   Eq (List.instGetElemNatLtLength.getElem (CurlingNumberPartial.S L m) i hi)     (CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word L i)",
+      "CurlingPartialR64.M085.OrbitPrefix.stage_prefix": "∀ (L : List Int) {m m' : Nat},   instLENat.le m m' →     Exists fun t => Eq (CurlingNumberPartial.S L m') (instHAppendOfAppend.hAppend (CurlingNumberPartial.S L m) t)",
+      "CurlingPartialR64.M097.CoveredAlphabet.five_after_two": "∀ {L : List Int} {a j : Nat},   instLENat.le L.length (instHAdd.hAdd a 1) →     Eq (CurlingNumberPartial.k (CurlingNumberPartial.S L a)) 2 →       instLTNat.lt j 5 →         (∀ (i : Nat),             instLENat.le i j → instLENat.le 2 (CurlingNumberPartial.k (CurlingNumberPartial.S L (instHAdd.hAdd a i)))) →           instLENat.le (CurlingNumberPartial.k (CurlingNumberPartial.S L (instHAdd.hAdd a j))) 3",
+      "CurlingPartialR64.M097.CoveredAlphabet.propagate": "∀ {Y : List Int} {s p : Nat} {A : Int → Prop},   (∀ (j : Nat),       instLTNat.lt j p →         ∀ (x : Int), Eq (List.instGetElem?NatLtLength.getElem? Y (instHAdd.hAdd s j)) (Option.some x) → A x) →     (∀ (i : Nat),         instLENat.le (instHAdd.hAdd s p) i →           instLTNat.lt i Y.length →             Exists fun Q =>               And (Ne Q List.nil)                 (And (instLENat.le Q.length p)                   ((instHAppendOfAppend.hAppend Q Q).IsSuffix (List.take (instHAdd.hAdd i 1) Y)))) →       ∀ (j : Nat),         instLTNat.lt (instHAdd.hAdd s j) Y.length →           ∀ (x : Int), Eq (List.instGetElem?NatLtLength.getElem? Y (instHAdd.hAdd s j)) (Option.some x) → A x",
+      "CurlingPartialR64.M098.GeneratedCover.block_letter": "∀ {L : List Int} {a N i : Nat},   instLTNat.lt i N →     Eq (List.instGetElem?NatLtLength.getElem? (CurlingPartialR64.M032.CurlingNumberPartial.FloorRun.runBlock L a N) i)       (Option.some (Int.ofNat (CurlingNumberPartial.k (CurlingNumberPartial.S L (instHAdd.hAdd a i)))))",
+      "CurlingPartialR64.M098.GeneratedCover.square_in_block": "∀ {L Q : List Int} {a N i : Nat},   instLENat.le i N →     instLENat.le (instHMul.hMul 2 Q.length) i →       (instHAppendOfAppend.hAppend Q Q).IsSuffix (CurlingNumberPartial.S L (instHAdd.hAdd a i)) →         (instHAppendOfAppend.hAppend Q Q).IsSuffix           (List.take i (CurlingPartialR64.M032.CurlingNumberPartial.FloorRun.runBlock L a N))",
+      "CurlingPartialR64.M098.GeneratedCover.take_block": "∀ {L : List Int} {a N i : Nat},   instLENat.le i N →     Eq (List.take i (CurlingPartialR64.M032.CurlingNumberPartial.FloorRun.runBlock L a N))       (CurlingPartialR64.M032.CurlingNumberPartial.FloorRun.runBlock L a i)",
+      "CurlingPartialR64.M103.RecurrentCover.excludes": "∀ {L : List Int} {q N B : Nat},   Ne L List.nil →     (∀ (n : Nat), Ne (CurlingNumberPartial.k (CurlingNumberPartial.S L n)) 1) →       (∀ (t : Nat),           GE.ge t N →             Or (Eq (CurlingNumberPartial.k (CurlingNumberPartial.S L t)) 2)               (Eq (CurlingNumberPartial.k (CurlingNumberPartial.S L t)) 3)) →         (∀ (t : Nat),             GE.ge t B →               Exists fun U =>                 And (Ne U List.nil)                   (And (instLENat.le U.length q)                     ((instHAppendOfAppend.hAppend U U).IsSuffix (CurlingNumberPartial.S L t)))) →           ∀ (c : CurlingPartialR64.M103.RecurrentCover.Tree) (R : List Int),             Eq (CurlingPartialR64.M103.RecurrentCover.check q c R) Bool.true →               Not (CurlingPartialR64.M036.CurlingRecurrence.CurlingMissingTransition.OftenEnds L R)",
+      "CurlingPartialR69.M001.CurlingNumberPartial.S_succ": "∀ (S₀ : List Int) (n : Nat),   Eq (CurlingNumberPartial.S S₀ (instHAdd.hAdd n 1))     (instHAppendOfAppend.hAppend (CurlingNumberPartial.S S₀ n)       (List.cons (CurlingNumberPartial.k (CurlingNumberPartial.S S₀ n)).cast List.nil))",
+      "CurlingPartialR69.M001.CurlingNumberPartial.k_S_succ_eq_one_of_fresh": "∀ (S₀ : List Int) (n : Nat),   Not       (List.instMembership.mem (CurlingNumberPartial.S S₀ n)         (CurlingNumberPartial.k (CurlingNumberPartial.S S₀ n)).cast) →     Eq (CurlingNumberPartial.k (CurlingNumberPartial.S S₀ (instHAdd.hAdd n 1))) 1",
+      "CurlingPartialR69.M001.CurlingNumberPartial.k_append_singleton_eq_one": "∀ {L : List Int} {a : Int},   Not (List.instMembership.mem L a) →     Eq (CurlingNumberPartial.k (instHAppendOfAppend.hAppend L (List.cons a List.nil))) 1",
+      "CurlingPartialR69.M001.CurlingNumberPartial.le_k_of_rep": "∀ {L X Y : List Int} {r : Nat},   Ne Y List.nil →     Eq L (instHAppendOfAppend.hAppend X (List.replicate r Y).flatten) → instLENat.le r (CurlingNumberPartial.k L)",
+      "CurlingPartialR69.M001.CurlingNumberPartial.mem_of_rep_two_le": "∀ {L X Y : List Int} {a : Int} {r : Nat},   Ne Y List.nil →     instLENat.le 2 r →       Eq (instHAppendOfAppend.hAppend L (List.cons a List.nil))           (instHAppendOfAppend.hAppend X (List.replicate r Y).flatten) →         List.instMembership.mem L a",
+      "CurlingPartialR69.M002.CurlingNumberPartial.S_add": "∀ (S₀ : List Int) (n i : Nat),   Eq (CurlingNumberPartial.S S₀ (instHAdd.hAdd n i))     (instHAppendOfAppend.hAppend (CurlingNumberPartial.S S₀ n)       (List.map (fun t => (CurlingNumberPartial.k (CurlingNumberPartial.S S₀ (instHAdd.hAdd n t))).cast)         (List.range i)))",
+      "CurlingPartialR69.M002.CurlingNumberPartial.curling_tail_not_eventually_periodic": "∀ (S₀ : List Int),   Not     (Exists fun N =>       Exists fun p =>         And (instLTNat.lt 0 p)           (∀ (m : Nat),             instLENat.le N m →               Eq (CurlingNumberPartial.k (CurlingNumberPartial.S S₀ (instHAdd.hAdd m p)))                 (CurlingNumberPartial.k (CurlingNumberPartial.S S₀ m))))",
+      "CurlingPartialR69.M002.CurlingNumberPartial.k_S_mem_of_ne_one": "∀ {S₀ : List Int} (n : Nat),   (∀ (j : Nat), instLENat.le j (instHAdd.hAdd n 1) → Ne (CurlingNumberPartial.k (CurlingNumberPartial.S S₀ j)) 1) →     List.instMembership.mem S₀ (CurlingNumberPartial.k (CurlingNumberPartial.S S₀ n)).cast",
+      "CurlingPartialR69.M002.CurlingNumberPartial.mem_S": "∀ {S₀ : List Int} {n : Nat} {x : Int},   List.instMembership.mem (CurlingNumberPartial.S S₀ n) x →     Or (List.instMembership.mem S₀ x)       (Exists fun j => And (instLTNat.lt j n) (Eq x (CurlingNumberPartial.k (CurlingNumberPartial.S S₀ j)).cast))",
+      "CurlingPartialR69.M002.CurlingNumberPartial.tail_mem_of_never_one": "∀ (S₀ : List Int),   (∀ (m : Nat), instLENat.le 2 (CurlingNumberPartial.k (CurlingNumberPartial.S S₀ m))) →     ∀ (m : Nat), List.instMembership.mem S₀ (CurlingNumberPartial.k (CurlingNumberPartial.S S₀ m)).cast",
+      "CurlingPartialR69.M002.CurlingNumberPartial.tail_periodic_iter": "∀ {S₀ : List Int} {N p : Nat},   (∀ (m : Nat),       instLENat.le N m →         Eq (CurlingNumberPartial.k (CurlingNumberPartial.S S₀ (instHAdd.hAdd m p)))           (CurlingNumberPartial.k (CurlingNumberPartial.S S₀ m))) →     ∀ (j t : Nat),       Eq (CurlingNumberPartial.k (CurlingNumberPartial.S S₀ (instHAdd.hAdd (instHAdd.hAdd N (instHMul.hMul j p)) t)))         (CurlingNumberPartial.k (CurlingNumberPartial.S S₀ (instHAdd.hAdd N t)))",
+      "CurlingPartialR69.M003.CurlingNumberPartial.map_range_mul_of_periodic": "∀ (c : Nat → Int) (N p j : Nat),   (∀ (m : Nat), instLENat.le N m → Eq (c (instHAdd.hAdd m p)) (c m)) →     Eq (List.map (fun i => c (instHAdd.hAdd N i)) (List.range (instHMul.hMul j p)))       (List.replicate j (List.map (fun i => c (instHAdd.hAdd N i)) (List.range p))).flatten",
+      "CurlingPartialR69.M003.CurlingNumberPartial.periodic_iter_add": "∀ (c : Nat → Int) {N p : Nat},   (∀ (m : Nat), instLENat.le N m → Eq (c (instHAdd.hAdd m p)) (c m)) →     ∀ (j i : Nat), Eq (c (instHAdd.hAdd N (instHAdd.hAdd (instHMul.hMul j p) i))) (c (instHAdd.hAdd N i))",
+      "CurlingPartialR69.M004.CurlingNumberPartial.exists_cross_up": "∀ (t : Nat → Nat) (w a : Nat),   instLTNat.lt (t a) w →     ∀ (b : Nat),       instLENat.le a b →         instLENat.le w (t b) →           Exists fun j =>             And (instLENat.le a j)               (And (instLTNat.lt j b) (And (instLTNat.lt (t j) w) (instLENat.le w (t (instHAdd.hAdd j 1)))))",
+      "CurlingPartialR69.M004.CurlingNumberPartial.flatten_replicate_succ_snoc": "∀ (Z' : List Int) (b : Int) (n : Nat),   Eq (List.replicate (instHAdd.hAdd n 1) (instHAppendOfAppend.hAppend Z' (List.cons b List.nil))).flatten     (instHAppendOfAppend.hAppend (instHAppendOfAppend.hAppend Z' (List.replicate n (List.cons b Z')).flatten)       (List.cons b List.nil))",
+      "CurlingPartialR69.M004.CurlingNumberPartial.k_S_succ_le": "∀ (S₀ : List Int) (m : Nat),   instLENat.le (CurlingNumberPartial.k (CurlingNumberPartial.S S₀ (instHAdd.hAdd m 1)))     (instHAdd.hAdd (CurlingNumberPartial.k (CurlingNumberPartial.S S₀ m)) 1)",
+      "CurlingPartialR69.M004.CurlingNumberPartial.k_append_singleton_le": "∀ (L : List Int) (a : Int),   instLENat.le (CurlingNumberPartial.k (instHAppendOfAppend.hAppend L (List.cons a List.nil)))     (instHAdd.hAdd (CurlingNumberPartial.k L) 1)",
+      "CurlingPartialR69.M004.CurlingNumberPartial.tail_le_toNat_sum_of_never_one": "∀ (S₀ : List Int),   (∀ (m : Nat), instLENat.le 2 (CurlingNumberPartial.k (CurlingNumberPartial.S S₀ m))) →     ∀ (m : Nat), instLENat.le (CurlingNumberPartial.k (CurlingNumberPartial.S S₀ m)) (List.map Int.toNat S₀).sum",
+      "CurlingPartialR69.M004.CurlingNumberPartial.tail_not_eventually_const": "∀ (S₀ : List Int) (N v : Nat),   Not (∀ (m : Nat), instLENat.le N m → Eq (CurlingNumberPartial.k (CurlingNumberPartial.S S₀ m)) v)",
+      "CurlingPartialR69.M005.CurlingNumberPartial.generated_letter_ge_of_power": "∀ (W X A B : List Int) (a : Int) (n r : Nat),   Eq (CurlingNumberPartial.S W (instHAdd.hAdd n (instHAdd.hAdd B.length 1)))       (instHAppendOfAppend.hAppend X         (List.replicate (instHAdd.hAdd r 1) (instHAppendOfAppend.hAppend A (List.cons a B))).flatten) →     Int.instLEInt.le r.cast a",
+      "CurlingPartialR69.M005.CurlingNumberPartial.letters_ge_of_generated_power": "∀ (W X Y : List Int) (m r : Nat),   instLENat.le Y.length m →     Eq (CurlingNumberPartial.S W m) (instHAppendOfAppend.hAppend X (List.replicate (instHAdd.hAdd r 1) Y).flatten) →       ∀ (a : Int), List.instMembership.mem Y a → Int.instLEInt.le r.cast a",
+      "CurlingPartialR69.M007.CurlingNumberPartial.late_power_after_low_letter": "∀ (W U V X Y : List Int) (a : Int) (m r : Nat),   instLENat.le W.length m →     instLENat.le 1 r →       Int.instLTInt.lt a r.cast →         Eq (CurlingNumberPartial.S W m) (instHAppendOfAppend.hAppend U (List.cons a V)) →           Eq (CurlingNumberPartial.S W m)               (instHAppendOfAppend.hAppend X (List.replicate (instHAdd.hAdd r 1) Y).flatten) →             (List.replicate (instHAdd.hAdd r 1) Y).flatten.IsSuffix V",
+      "CurlingPartialR69.M007.CurlingNumberPartial.letters_ge_of_late_power": "∀ (W X Y : List Int) (m r : Nat),   instLENat.le W.length m →     instLENat.le 1 r →       Eq (CurlingNumberPartial.S W m) (instHAppendOfAppend.hAppend X (List.replicate (instHAdd.hAdd r 1) Y).flatten) →         ∀ (a : Int),           List.instMembership.mem (List.replicate (instHAdd.hAdd r 1) Y).flatten a → Int.instLEInt.le r.cast a",
+      "CurlingPartialR69.M008.CurlingNumberPartial.finite_predictor_mismatch": "∀ {Q : Type u_1} [inst : Fintype Q] (F : Q → Q) (g : Q → Nat) (q : Q) (W : List Int) (M N : Nat),   (∀ (m : Nat), instLENat.le (CurlingNumberPartial.k (CurlingNumberPartial.S W m)) M) →     Exists fun i =>       And (instLTNat.lt i (instHMul.hMul (instHAdd.hAdd M 1) (Fintype.card Q)))         (Ne (CurlingNumberPartial.k (CurlingNumberPartial.S W (instHAdd.hAdd N i))) (g (Nat.iterate F i q)))",
+      "CurlingPartialR69.M009.CurlingNumberPartial.window_mismatch_in_interval": "∀ (W : List Int) (M N w : Nat),   (∀ (m : Nat), instLENat.le (CurlingNumberPartial.k (CurlingNumberPartial.S W m)) M) →     Exists fun j =>       And (instLTNat.lt j (instHPow.hPow (instHAdd.hAdd M 1) (instHAdd.hAdd w 1)))         (Ne (CurlingNumberPartial.k (CurlingNumberPartial.S W (instHAdd.hAdd (instHAdd.hAdd N j) w)))           (CurlingNumberPartial.k             (List.map               (fun i => (CurlingNumberPartial.k (CurlingNumberPartial.S W (instHAdd.hAdd (instHAdd.hAdd N j) i))).cast)               (List.range w))))",
+      "CurlingPartialR69.M010.CurlingNumberPartial.jump_boundary_alternative": "∀ (W X Y : List Int) (n r B : Nat),   Ne Y List.nil →     instLTNat.lt B Y.length →       instLENat.le 2 r →         instLENat.le 2 (CurlingNumberPartial.k (CurlingNumberPartial.S W n)) →           Eq (CurlingNumberPartial.S W (instHAdd.hAdd n Y.length))               (instHAppendOfAppend.hAppend X (List.replicate r Y).flatten) →             (Exists fun U =>                 Exists fun Z =>                   And (Ne Z List.nil)                     (And                       (Eq (CurlingNumberPartial.S W n)                         (instHAppendOfAppend.hAppend U                           (List.replicate (CurlingNumberPartial.k (CurlingNumberPartial.S W n)) Z).flatten))                       (instLENat.le Z.length B))) →               (∀ (U Z : List Int),                   Ne Z List.nil →                     Eq (CurlingNumberPartial.S W (instHAdd.hAdd n Y.length))                         (instHAppendOfAppend.hAppend U (List.replicate r Z).flatten) →                       instLTNat.lt B Z.length) →                 Or (And (Eq r 2) (instLTNat.lt Y.length (instHMul.hMul 2 B)))                   (And (instLENat.le 3 r)                     (Eq (instHAdd.hAdd (CurlingNumberPartial.k (CurlingNumberPartial.S W n)) 1) r))",
+      "CurlingPartialR69.M010.CurlingNumberPartial.short_power_lifts_at_previous_boundary": "∀ (X Y Z : List Int) (r : Nat),   Or (instLENat.le 3 r) (instLENat.le (instHMul.hMul r Z.length) (instHMul.hMul (instHSub.hSub r 1) Y.length)) →     Ne Z List.nil →       instLENat.le Z.length Y.length →         (List.replicate r Z).flatten.IsSuffix             (instHAppendOfAppend.hAppend X (List.replicate (instHSub.hSub r 1) Y).flatten) →           (List.replicate r Z).flatten.IsSuffix (List.replicate r Y).flatten",
+      "CurlingPartialR69.M011.CurlingNumberPartial.square_jump_border": "∀ (X Y Z : List Int),   Ne Z List.nil →     instLTNat.lt Z.length Y.length →       (instHAppendOfAppend.hAppend Z Z).IsSuffix (instHAppendOfAppend.hAppend X Y) →         Not ((instHAppendOfAppend.hAppend Z Z).IsSuffix (instHAppendOfAppend.hAppend Y Y)) →           Exists fun A =>             Exists fun D =>               And (Ne A List.nil)                 (And (Ne D List.nil)                   (And (Eq Z (instHAppendOfAppend.hAppend D A))                     (And (Eq Y (instHAppendOfAppend.hAppend (instHAppendOfAppend.hAppend A D) A))                       (And (D.IsSuffix X) (Not (D.IsSuffix Y))))))",
+      "CurlingPartialR69.M013.CurlingNumberPartial.generated_square_jump_context": "∀ (W X Y : List Int) (N B m : Nat),   instLENat.le (instHAdd.hAdd N Y.length) m →     instLTNat.lt B Y.length →       (∀ (j : Nat), instLENat.le 2 (CurlingNumberPartial.k (CurlingNumberPartial.S W j))) →         Eq (CurlingNumberPartial.S W m) (instHAppendOfAppend.hAppend X (instHAppendOfAppend.hAppend Y Y)) →           (∀ (j : Nat),               instLENat.le N j →                 instLTNat.lt j m →                   Exists fun U =>                     Exists fun Z =>                       And (Ne Z List.nil)                         (And                           (Eq (CurlingNumberPartial.S W j)                             (instHAppendOfAppend.hAppend U                               (List.replicate (CurlingNumberPartial.k (CurlingNumberPartial.S W j)) Z).flatten))                           (instLENat.le Z.length B))) →             (∀ (U Z : List Int),                 Ne Z List.nil →                   Eq (CurlingNumberPartial.S W m) (instHAppendOfAppend.hAppend U (instHAppendOfAppend.hAppend Z Z)) →                     instLTNat.lt B Z.length) →               Exists fun A =>                 Exists fun D =>                   And (Ne A List.nil)                     (And (Ne D List.nil)                       (And (Eq Y (instHAppendOfAppend.hAppend (instHAppendOfAppend.hAppend A D) A))                         (And (D.IsSuffix X)                           (And (Not (D.IsSuffix Y))                             (instLENat.le (instHAdd.hAdd D.length Y.length) (instHMul.hMul 2 B))))))",
+      "CurlingPartialR69.M014.CurlingNumberPartial.short_power_within_first_phases": "∀ (W X Y : List Int) (n r B : Nat),   instLENat.le 3 r →     instLTNat.lt r Y.length →       Eq (instHAdd.hAdd (CurlingNumberPartial.k (CurlingNumberPartial.S W n)) 1) r →         Eq (CurlingNumberPartial.S W (instHAdd.hAdd n Y.length))             (instHAppendOfAppend.hAppend X (List.replicate r Y).flatten) →           (∀ (j : Nat),               instLTNat.lt j Y.length →                 Exists fun U =>                   Exists fun Z =>                     And (Ne Z List.nil)                       (And                         (Eq (CurlingNumberPartial.S W (instHAdd.hAdd n j))                           (instHAppendOfAppend.hAppend U                             (List.replicate (CurlingNumberPartial.k (CurlingNumberPartial.S W (instHAdd.hAdd n j)))                                 Z).flatten))                         (instLENat.le Z.length B))) →             Exists fun i =>               And (instLTNat.lt 0 i)                 (And (instLENat.le i r)                   (And (Eq (CurlingNumberPartial.k (CurlingNumberPartial.S W (instHAdd.hAdd n i))) r)                     (Exists fun U =>                       Exists fun Z =>                         And (Ne Z List.nil)                           (And                             (Eq (CurlingNumberPartial.S W (instHAdd.hAdd n i))                               (instHAppendOfAppend.hAppend U (List.replicate r Z).flatten))                             (instLENat.le Z.length B)))))",
+      "CurlingPartialR69.M017.CurlingNumberPartial.reverse_flatten_replicate'": "∀ (Y : List Int) (r : Nat), Eq (List.replicate r Y).flatten.reverse (List.replicate r Y.reverse).flatten",
+      "CurlingPartialR69.M018.CurlingNumberPartial.low_value_or_long_higher_power": "∀ (W : List Int) (M a B N : Nat),   (∀ (m : Nat), instLENat.le (CurlingNumberPartial.k (CurlingNumberPartial.S W m)) M) →     Exists fun j =>       And (instLTNat.lt j (instHPow.hPow (instHAdd.hAdd M 1) (instHAdd.hAdd (instHMul.hMul M B) 1)))         (have m := instHAdd.hAdd (instHAdd.hAdd N j) (instHMul.hMul M B);         Or (instLTNat.lt (CurlingNumberPartial.k (CurlingNumberPartial.S W m)) a)           (And (instLTNat.lt a (CurlingNumberPartial.k (CurlingNumberPartial.S W m)))             (∀ (X Y : List Int),               Ne Y List.nil →                 Eq (CurlingNumberPartial.S W m)                     (instHAppendOfAppend.hAppend X                       (List.replicate (CurlingNumberPartial.k (CurlingNumberPartial.S W m)) Y).flatten) →                   instLTNat.lt B Y.length)))",
+      "CurlingPartialR69.M018.CurlingNumberPartial.window_predictor_mismatch": "∀ (W : List Int) (M N w : Nat) (g : List Int → Nat),   (∀ (m : Nat), instLENat.le (CurlingNumberPartial.k (CurlingNumberPartial.S W m)) M) →     Exists fun j =>       And (instLTNat.lt j (instHPow.hPow (instHAdd.hAdd M 1) (instHAdd.hAdd w 1)))         (Ne (CurlingNumberPartial.k (CurlingNumberPartial.S W (instHAdd.hAdd (instHAdd.hAdd N j) w)))           (g             (List.map               (fun i => (CurlingNumberPartial.k (CurlingNumberPartial.S W (instHAdd.hAdd (instHAdd.hAdd N j) i))).cast)               (List.range w))))",
+      "CurlingPartialR69.M021.SuffixPower.le_k_of_suffix_power": "∀ {w Y : List Int} {r : Nat},   Ne Y List.nil → (List.replicate r Y).flatten.IsSuffix w → instLENat.le r (CurlingNumberPartial.k w)",
+      "CurlingPartialR69.M021.SuffixPower.suffix_power_of_le_k": "∀ {w : List Int},   Ne w List.nil →     ∀ {r : Nat},       instLENat.le r (CurlingNumberPartial.k w) →         Exists fun Y => And (Ne Y List.nil) ((List.replicate r Y).flatten.IsSuffix w)",
+      "CurlingPartialR69.M023.CurlingExcursion.clip_after_low": "∀ {W P V : List Int} {a j : Nat} {c : Int},   instLENat.le 1 a →     instLENat.le W.length j →       Int.instLTInt.lt c a.cast →         Eq (CurlingNumberPartial.S W j) (instHAppendOfAppend.hAppend P (List.cons c V)) →           Eq (Nat.instMax.max a (CurlingNumberPartial.k (CurlingNumberPartial.S W j)))             (Nat.instMax.max a (CurlingNumberPartial.k V))",
+      "CurlingPartialR69.M023.CurlingExcursion.excursion_prefix": "∀ {W : List Int} {a n t : Nat},   instLENat.le 1 a →     instLENat.le W.length (instHAdd.hAdd n 1) →       instLTNat.lt (CurlingNumberPartial.k (CurlingNumberPartial.S W n)) a →         (∀ (i : Nat),             instLTNat.lt i t →               instLENat.le a                 (CurlingNumberPartial.k (CurlingNumberPartial.S W (instHAdd.hAdd (instHAdd.hAdd n 1) i)))) →           And             (Eq (CurlingNumberPartial.S W (instHAdd.hAdd (instHAdd.hAdd n 1) t))               (instHAppendOfAppend.hAppend (CurlingNumberPartial.S W (instHAdd.hAdd n 1))                 (CurlingPartialR69.M023.CurlingExcursion.promotedWord a t)))             (Eq               (Nat.instMax.max a                 (CurlingNumberPartial.k (CurlingNumberPartial.S W (instHAdd.hAdd (instHAdd.hAdd n 1) t))))               (Nat.instMax.max a (CurlingNumberPartial.k (CurlingPartialR69.M023.CurlingExcursion.promotedWord a t))))",
+      "CurlingPartialR69.M024.CurlingRestart.crossing_before_overshoot": "∀ {W : List Int} {a M t : Nat} (j : Nat),   (∀ (i : Nat),       instLENat.le i t →         And (instLENat.le a (CurlingNumberPartial.k (CurlingNumberPartial.S W (instHAdd.hAdd j i))))           (instLENat.le (CurlingNumberPartial.k (CurlingNumberPartial.S W (instHAdd.hAdd j i))) M)) →     instLTNat.lt M (CurlingNumberPartial.k (CurlingPartialR69.M023.CurlingExcursion.promotedWord a t)) →       Exists fun i =>         And (instLTNat.lt i t)           (And             (Eq (CurlingNumberPartial.S W (instHAdd.hAdd j i))               (instHAppendOfAppend.hAppend (CurlingNumberPartial.S W j)                 (CurlingPartialR69.M023.CurlingExcursion.promotedWord a i)))             (And               (instLTNat.lt                 (Nat.instMax.max a (CurlingNumberPartial.k (CurlingPartialR69.M023.CurlingExcursion.promotedWord a i)))                 (CurlingNumberPartial.k (CurlingNumberPartial.S W (instHAdd.hAdd j i))))               (∀ (X Y : List Int),                 Ne Y List.nil →                   Eq (CurlingNumberPartial.S W (instHAdd.hAdd j i))                       (instHAppendOfAppend.hAppend X                         (List.replicate (CurlingNumberPartial.k (CurlingNumberPartial.S W (instHAdd.hAdd j i)))                             Y).flatten) →                     instLTNat.lt i                       (instHMul.hMul (CurlingNumberPartial.k (CurlingNumberPartial.S W (instHAdd.hAdd j i)))                         Y.length))))",
+      "CurlingPartialR69.M025.CurlingPowerBound.power_length_after_promoted_overshoot": "∀ {W X Y : List Int} {a M n m e t : Nat},   instLENat.le 1 a →     instLENat.le a M →       instLENat.le W.length (instHAdd.hAdd n 1) →         instLTNat.lt (CurlingNumberPartial.k (CurlingNumberPartial.S W n)) a →           (∀ (j : Nat),               instLTNat.lt n j →                 instLENat.le j m → instLENat.le (CurlingNumberPartial.k (CurlingNumberPartial.S W j)) M) →             instLTNat.lt M (CurlingNumberPartial.k (CurlingPartialR69.M023.CurlingExcursion.promotedWord a t)) →               instLTNat.lt n m →                 instLENat.le a e →                   Eq (CurlingNumberPartial.S W m)                       (instHAppendOfAppend.hAppend X (List.replicate (instHAdd.hAdd e 1) Y).flatten) →                     instLTNat.lt (instHMul.hMul (instHAdd.hAdd e 1) Y.length) t",
+      "CurlingPartialR69.M026.CurlingCertificate.floor_three_exceeds_four": "∀ (f : Nat → List Int),   Eq (f 0) List.nil →     (∀ (j : Nat),         Eq (f (instHAdd.hAdd j 1))           (instHAppendOfAppend.hAppend (f j)             (List.cons (Nat.instMax.max 3 (CurlingNumberPartial.k (f j))).cast List.nil))) →       instLTNat.lt 4 (CurlingNumberPartial.k (f 342))",
+      "CurlingPartialR69.M026.CurlingCertificate.floor_two_exceeds_three": "∀ (f : Nat → List Int),   Eq (f 0) List.nil →     (∀ (j : Nat),         Eq (f (instHAdd.hAdd j 1))           (instHAppendOfAppend.hAppend (f j)             (List.cons (Nat.instMax.max 2 (CurlingNumberPartial.k (f j))).cast List.nil))) →       instLTNat.lt 3 (CurlingNumberPartial.k (f 41))",
+      "CurlingPartialR69.M026.CurlingCertificate.hasPower_iff": "∀ (v : List Int) {r : Nat},   instLTNat.lt 0 r →     Iff (Eq (CurlingPartialR69.M026.CurlingCertificate.hasPower v r) Bool.true)       (instLENat.le r (CurlingNumberPartial.k v.reverse))",
+      "CurlingPartialR69.M026.CurlingCertificate.trace_end": "∀ {a : Nat},   instLTNat.lt 0 a →     ∀ (f : Nat → List Int),       (∀ (j : Nat),           Eq (f (instHAdd.hAdd j 1))             (instHAppendOfAppend.hAppend (f j)               (List.cons (Nat.instMax.max a (CurlingNumberPartial.k (f j))).cast List.nil))) →         ∀ (xs : List Nat) (j : Nat) (v : List Int),           Eq (f j) v.reverse →             Eq (CurlingPartialR69.M026.CurlingCertificate.traceOK a v xs) Bool.true →               Eq (f (instHAdd.hAdd j xs.length))                 (instHAppendOfAppend.hAppend v.reverse                   (List.map (fun x => x) do                     let a ← xs                     List.instMonad.pure a.cast))",
+      "CurlingPartialR69.M026.CurlingCertificate.trace_step": "∀ {a x : Nat} {v : List Int} {xs : List Nat},   instLTNat.lt 0 a →     Eq (CurlingPartialR69.M026.CurlingCertificate.traceOK a v (List.cons x xs)) Bool.true →       And (Eq (Nat.instMax.max a (CurlingNumberPartial.k v.reverse)) x)         (Eq (CurlingPartialR69.M026.CurlingCertificate.traceOK a (List.cons x.cast v) xs) Bool.true)",
+      "CurlingNumberPartial.S_test_neg": "Ne (CurlingNumberPartial.S (List.cons 1 List.nil) 2) (List.cons 1 (List.cons 1 (List.cons 1 List.nil)))",
+      "CurlingNumberPartial.S_test_pos": "Eq (CurlingNumberPartial.S (List.cons 1 List.nil) 2) (List.cons 1 (List.cons 1 (List.cons 2 List.nil)))",
+      "CurlingNumberPartial.binary_run_has_crossing_cube_nonvacuous": "Exists fun W => Exists fun j => Exists fun x => True",
+      "CurlingNumberPartial.curling_number_conjecture_of_no_consecutive_large_values_nonvacuous": "Exists fun S₀ => Exists fun x => Exists fun x => True",
+      "CurlingNumberPartial.fourth_power_root_le_eighty_five_nonvacuous": "Exists fun W =>   Exists fun X =>     Exists fun Y => Exists fun n => Exists fun m => Exists fun x => Exists fun x => Exists fun x => Exists fun x => True",
+      "CurlingNumberPartial.high_excursions_agree_nonvacuous": "Exists fun A =>   Exists fun B =>     Exists fun n =>       Exists fun m =>         Exists fun a =>           Exists fun t =>             Exists fun x =>               Exists fun x => Exists fun x => Exists fun x => Exists fun x => Exists fun i => Exists fun x => True",
+      "CurlingNumberPartial.k_test_neg": "Ne (CurlingNumberPartial.k (List.cons 1 (List.cons 2 List.nil))) 2",
+      "CurlingNumberPartial.k_test_pos": "Eq (CurlingNumberPartial.k (List.cons 1 (List.cons 1 List.nil))) 2",
+      "CurlingNumberPartial.promotedWord_test_neg": "Ne (CurlingNumberPartial.promotedWord 2 4) (List.cons 2 (List.cons 2 (List.cons 2 (List.cons 2 List.nil))))",
+      "CurlingNumberPartial.promotedWord_test_pos": "Eq (CurlingNumberPartial.promotedWord 2 4) (List.cons 2 (List.cons 2 (List.cons 2 (List.cons 3 List.nil))))",
+      "CurlingNumberPartial.reaches_one_after_cube_record_iff_nonvacuous": "Exists fun L =>   Exists fun m =>     Exists fun p =>       Exists fun B =>         Exists fun x =>           Exists fun x =>             Exists fun x =>               Exists fun x => Exists fun x => Exists fun x => Exists fun x => Exists fun x => Exists fun x => True",
+      "CurlingNumberPartial.reaches_one_from_record_root_nonvacuous": "Exists fun L =>   Exists fun A =>     Exists fun Y =>       Exists fun m =>         Exists fun p =>           Exists fun B =>             Exists fun t =>               Exists fun x =>                 Exists fun x =>                   Exists fun x =>                     Exists fun x =>                       Exists fun x =>                         Exists fun x => Exists fun x => Exists fun x => Exists fun x => Exists fun x => True",
+      "CurlingNumberPartial.reaches_one_of_bounded_exact_three_periods_nonvacuous": "Exists fun L => Exists fun x => Exists fun N => Exists fun P => Exists fun x => True",
+      "CurlingNumberPartial.reaches_one_of_eventual_squares_thirteen_nonvacuous": "Exists fun L => Exists fun x => Exists fun x => True",
+      "CurlingNumberPartial.reaches_one_of_missing_232223_int_nonvacuous": "Exists fun L => Exists fun x => Exists fun x => True",
+      "CurlingNumberPartial.reaches_one_of_missing_32223_nonvacuous": "Exists fun L => Exists fun x => Exists fun x => Exists fun x => True",
+      "CurlingNumberPartial.reaches_one_of_missing_three_twos_then_three_nonvacuous": "Exists fun L => Exists fun x => Exists fun x => True",
+      "CurlingNumberPartial.reaches_one_of_no_adjacent_two_three_nonvacuous": "Exists fun L => Exists fun x => Exists fun x => True",
+      "CurlingNumberPartial.recurrent_222322232_cond": "Iff (Exists fun L => Exists fun x => Exists fun x => Exists fun x => True)   (Not CurlingNumberPartial.CurlingNumberConjecture)",
+      "CurlingNumberPartial.recurrent_2223222_cond": "Iff (Exists fun L => Exists fun x => Exists fun x => Exists fun x => True)   (Not CurlingNumberPartial.CurlingNumberConjecture)",
+      "CurlingNumberPartial.word_test_neg": "Ne (CurlingNumberPartial.word (List.cons 1 List.nil) 2) 1",
+      "CurlingNumberPartial.word_test_pos": "Eq (CurlingNumberPartial.word (List.cons 1 List.nil) 2) 2"
+    },
+    "trusted_definition_surface": [
+      "CurlingNumberPartial.CurlingNumberConjecture (CurlingNumberPartial.Defs)",
+      "CurlingNumberPartial.IsPow (CurlingNumberPartial.Vocab)",
+      "CurlingNumberPartial.S (CurlingNumberPartial.Defs)",
+      "CurlingNumberPartial.S._f (CurlingNumberPartial.Defs)",
+      "CurlingNumberPartial.S.match_1 (CurlingNumberPartial.Defs)",
+      "CurlingNumberPartial.k (CurlingNumberPartial.Defs)",
+      "CurlingNumberPartial.promotedWord (CurlingNumberPartial.Defs)",
+      "CurlingNumberPartial.promotedWord._f (CurlingNumberPartial.Defs)",
+      "CurlingNumberPartial.word (CurlingNumberPartial.Vocab)",
+      "CurlingPartialBank.Recurrent2223222.CurlingMissingTransition.OftenEnds (CurlingNumberPartial.Bank.Recurrent2223222)",
+      "CurlingPartialBank.Recurrent2223222.CurlingRecurrentFactors.Ends (CurlingNumberPartial.Bank.Recurrent2223222)",
+      "CurlingPartialBank.Recurrent222322232.CurlingMissingTransition.OftenEnds (CurlingNumberPartial.Bank.Recurrent222322232)",
+      "CurlingPartialBank.Recurrent222322232.CurlingRecurrentFactors.Ends (CurlingNumberPartial.Bank.Recurrent222322232)",
+      "CurlingPartialR64.M001.CurlingNumberPartial.IsPow (CurlingNumberPartial.R64.M001)",
+      "CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word (CurlingNumberPartial.R64.M010)",
+      "CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word._proof_2 (CurlingNumberPartial.R64.M010)",
+      "CurlingPartialR64.M017.CurlingNumberPartial.Computable.RepOK (CurlingNumberPartial.R64.M017)",
+      "CurlingPartialR64.M017.CurlingNumberPartial.Computable.instDecidablePredNatRepOK (CurlingNumberPartial.R64.M017)",
+      "CurlingPartialR64.M017.CurlingNumberPartial.Computable.kc (CurlingNumberPartial.R64.M017)",
+      "CurlingPartialR64.M019.CurlingFreshSuffix.FreshTail (CurlingNumberPartial.R64.M019)",
+      "CurlingPartialR64.M022.CurlingNumberPartial.FastCurl.bestAux (CurlingNumberPartial.R64.M022)",
+      "CurlingPartialR64.M022.CurlingNumberPartial.FastCurl.bestAux._f (CurlingNumberPartial.R64.M022)",
+      "CurlingPartialR64.M022.CurlingNumberPartial.FastCurl.bestAux.match_1 (CurlingNumberPartial.R64.M022)",
+      "CurlingPartialR64.M022.CurlingNumberPartial.FastCurl.certOK (CurlingNumberPartial.R64.M022)",
+      "CurlingPartialR64.M022.CurlingNumberPartial.FastCurl.isRepR (CurlingNumberPartial.R64.M022)",
+      "CurlingPartialR64.M022.CurlingNumberPartial.FastCurl.kR (CurlingNumberPartial.R64.M022)",
+      "CurlingPartialR64.M022.CurlingNumberPartial.FastCurl.kR.match_1 (CurlingNumberPartial.R64.M022)",
+      "CurlingPartialR64.M022.CurlingNumberPartial.FastCurl.lcp (CurlingNumberPartial.R64.M022)",
+      "CurlingPartialR64.M022.CurlingNumberPartial.FastCurl.lcp._f (CurlingNumberPartial.R64.M022)",
+      "CurlingPartialR64.M022.CurlingNumberPartial.FastCurl.lcp._sparseCasesOn_1 (CurlingNumberPartial.R64.M022)",
+      "CurlingPartialR64.M022.CurlingNumberPartial.FastCurl.lcp.match_1 (CurlingNumberPartial.R64.M022)",
+      "CurlingPartialR64.M022.CurlingNumberPartial.FastCurl.reachR (CurlingNumberPartial.R64.M022)",
+      "CurlingPartialR64.M022.CurlingNumberPartial.FastCurl.reachR._f (CurlingNumberPartial.R64.M022)",
+      "CurlingPartialR64.M022.CurlingNumberPartial.FastCurl.reachR.match_1 (CurlingNumberPartial.R64.M022)",
+      "CurlingPartialR64.M022.CurlingNumberPartial.FastCurl.reachR.match_3 (CurlingNumberPartial.R64.M022)",
+      "CurlingPartialR64.M027.CurlingFirstFactors.AtEnd (CurlingNumberPartial.R64.M027)",
+      "CurlingPartialR64.M027.CurlingFirstFactors.earlier (CurlingNumberPartial.R64.M027)",
+      "CurlingPartialR64.M027.CurlingFirstFactors.forced (CurlingNumberPartial.R64.M027)",
+      "CurlingPartialR64.M027.CurlingFirstFactors.forced._f (CurlingNumberPartial.R64.M027)",
+      "CurlingPartialR64.M027.CurlingFirstFactors.forced.match_1 (CurlingNumberPartial.R64.M027)",
+      "CurlingPartialR64.M027.CurlingFirstFactors.terminal (CurlingNumberPartial.R64.M027)",
+      "CurlingPartialR64.M030.CurlingNumberPartial.IsFloorBlock (CurlingNumberPartial.R64.M030)",
+      "CurlingPartialR64.M030.CurlingNumberPartial.floorSeq (CurlingNumberPartial.R64.M030)",
+      "CurlingPartialR64.M030.CurlingNumberPartial.floorSeq._f (CurlingNumberPartial.R64.M030)",
+      "CurlingPartialR64.M030.CurlingNumberPartial.floorSeq.match_1 (CurlingNumberPartial.R64.M030)",
+      "CurlingPartialR64.M032.CurlingNumberPartial.FloorRun.runBlock (CurlingNumberPartial.R64.M032)",
+      "CurlingPartialR64.M032.CurlingNumberPartial.FloorRun.runBlock._f (CurlingNumberPartial.R64.M032)",
+      "CurlingPartialR64.M032.CurlingNumberPartial.FloorRun.runBlock.match_1 (CurlingNumberPartial.R64.M032)",
+      "CurlingPartialR64.M036.CurlingRecurrence.CurlingMissingTransition.OftenEnds (CurlingNumberPartial.R64.M036)",
+      "CurlingPartialR64.M036.CurlingRecurrence.CurlingRecurrentFactors.Ends (CurlingNumberPartial.R64.M036)",
+      "CurlingPartialR64.M036.CurlingRecurrence.CurlingRecurrentFactors.transfers (CurlingNumberPartial.R64.M036)",
+      "CurlingPartialR64.M081.CurlingNumberPartial.FreshPower.possible (CurlingNumberPartial.R64.M081)",
+      "CurlingPartialR64.M081.CurlingNumberPartial.FreshPower.possible._f (CurlingNumberPartial.R64.M081)",
+      "CurlingPartialR64.M081.CurlingNumberPartial.FreshPower.possible.match_1 (CurlingNumberPartial.R64.M081)",
+      "CurlingPartialR64.M103.RecurrentCover.Tree (CurlingNumberPartial.R64.M103)",
+      "CurlingPartialR64.M103.RecurrentCover.Tree.below (CurlingNumberPartial.R64.M103)",
+      "CurlingPartialR64.M103.RecurrentCover.Tree.brecOn (CurlingNumberPartial.R64.M103)",
+      "CurlingPartialR64.M103.RecurrentCover.Tree.brecOn.go (CurlingNumberPartial.R64.M103)",
+      "CurlingPartialR64.M103.RecurrentCover.Tree.casesOn (CurlingNumberPartial.R64.M103)",
+      "CurlingPartialR64.M103.RecurrentCover.Tree.forced (CurlingNumberPartial.R64.M103)",
+      "CurlingPartialR64.M103.RecurrentCover.Tree.power (CurlingNumberPartial.R64.M103)",
+      "CurlingPartialR64.M103.RecurrentCover.Tree.rec (CurlingNumberPartial.R64.M103)",
+      "CurlingPartialR64.M103.RecurrentCover.Tree.split (CurlingNumberPartial.R64.M103)",
+      "CurlingPartialR64.M103.RecurrentCover.Tree.square (CurlingNumberPartial.R64.M103)",
+      "CurlingPartialR64.M103.RecurrentCover.check (CurlingNumberPartial.R64.M103)",
+      "CurlingPartialR64.M103.RecurrentCover.check._f (CurlingNumberPartial.R64.M103)",
+      "CurlingPartialR64.M103.RecurrentCover.check.match_1 (CurlingNumberPartial.R64.M103)",
+      "CurlingPartialR69.M023.CurlingExcursion.promotedWord (CurlingNumberPartial.R69.M023)",
+      "CurlingPartialR69.M023.CurlingExcursion.promotedWord._f (CurlingNumberPartial.R69.M023)",
+      "CurlingPartialR69.M023.CurlingExcursion.promotedWord.match_1 (CurlingNumberPartial.R69.M023)",
+      "CurlingPartialR69.M026.CurlingCertificate.hasPower (CurlingNumberPartial.R69.M026)",
+      "CurlingPartialR69.M026.CurlingCertificate.traceOK (CurlingNumberPartial.R69.M026)",
+      "CurlingPartialR69.M026.CurlingCertificate.traceOK._f (CurlingNumberPartial.R69.M026)",
+      "CurlingPartialR69.M026.CurlingCertificate.traceOK.match_1 (CurlingNumberPartial.R69.M026)"
+    ],
+    "custom_definition_count": 74,
+    "spec_comparator_checked": 23,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "CurlingNumberPartial.recurrent_2223222": "∀ (L : List ℤ), L ≠ [] → (∀ (n : ℕ), CurlingNumberPartial.k (CurlingNumberPartial.S L n) ≠ 1) → ∀ (B : ℕ), ∃ t ≥ B, [2, 2, 2, 3, 2, 2, 2] <:+ CurlingNumberPartial.S L t",
+      "CurlingNumberPartial.recurrent_222322232": "∀ (L : List ℤ), L ≠ [] → (∀ (n : ℕ), CurlingNumberPartial.k (CurlingNumberPartial.S L n) ≠ 1) → ∀ (B : ℕ), ∃ t ≥ B, [2, 2, 2, 3, 2, 2, 2, 3, 2] <:+ CurlingNumberPartial.S L t",
+      "CurlingNumberPartial.reaches_one_of_missing_232223_int": "∀ (L : List ℤ), L ≠ [] → ¬[2, 3, 2, 2, 2, 3] <:+: L → ∃ (n : ℕ), CurlingNumberPartial.k (CurlingNumberPartial.S L n) = 1",
+      "CurlingNumberPartial.reaches_one_of_missing_32223": "∀ (L : List ℤ), L ≠ [] → (∀ x ∈ L, x = 2 ∨ x = 3) → ¬[3, 2, 2, 2, 3] <:+: L → ∃ (n : ℕ), CurlingNumberPartial.k (CurlingNumberPartial.S L n) = 1",
+      "CurlingNumberPartial.reaches_one_of_missing_three_twos_then_three": "∀ (L : List ℤ), L ≠ [] → ¬[2, 2, 2, 3] <:+: L → ∃ (t : ℕ), CurlingNumberPartial.k (CurlingNumberPartial.S L t) = 1",
+      "CurlingNumberPartial.reaches_one_of_no_adjacent_two_three": "∀ (L : List ℤ), L ≠ [] → ¬[2, 3] <:+: L → ∃ (n : ℕ), CurlingNumberPartial.k (CurlingNumberPartial.S L n) = 1",
+      "CurlingNumberPartial.curling_number_conjecture_of_no_consecutive_large_values": "∀ (S₀ : List ℤ), S₀ ≠ [] → (∀ x ∈ S₀, 2 ≤ x → x + 1 ∉ S₀) → ∃ (m : ℕ), CurlingNumberPartial.k (CurlingNumberPartial.S S₀ m) = 1",
+      "CurlingNumberPartial.reaches_one_of_eventual_squares_thirteen": "∀ (L : List ℤ), L ≠ [] → (∃ (B : ℕ), ∀ t ≥ B, (∀ i ≤ t, CurlingNumberPartial.k (CurlingNumberPartial.S L i) ≠ 1) → ∃ (Q : List ℤ), Q ≠ [] ∧ Q.length ≤ 13 ∧ Q ++ Q <:+ CurlingNumberPartial.S L t) → ∃ (t : ℕ), CurlingNumberPartial.k (CurlingNumberPartial.S L t) = 1",
+      "CurlingNumberPartial.reaches_one_of_bounded_exact_three_periods": "∀ (L : List ℤ), L ≠ [] → ∀ (N P : ℕ), (∀ n ≥ N, CurlingNumberPartial.k (CurlingNumberPartial.S L n) = 3 → (∀ t < n, CurlingNumberPartial.k (CurlingNumberPartial.S L t) ≠ 1) → ∃ (Y : List ℤ), Y ≠ [] ∧ Y.length ≤ P ∧ Y ++ Y ++ Y <:+ CurlingNumberPartial.S L n) → ∃ (n : ℕ), CurlingNumberPartial.k (CurlingNumberPartial.S L n) = 1",
+      "CurlingNumberPartial.fourth_power_root_le_eighty_five": "∀ {W X Y : List ℤ} {n m : ℕ}, CurlingNumberPartial.k (CurlingNumberPartial.S W n) < 3 → n < m → (∀ (j : ℕ), n < j → j ≤ m → CurlingNumberPartial.k (CurlingNumberPartial.S W j) ≤ 4) → CurlingNumberPartial.S W m = X ++ (List.replicate 4 Y).flatten → Y.length ≤ 85",
+      "CurlingNumberPartial.binary_run_has_crossing_cube": "∀ {W : List ℤ} (j : ℕ), (∀ i ≤ 41, 2 ≤ CurlingNumberPartial.k (CurlingNumberPartial.S W (j + i)) ∧ CurlingNumberPartial.k (CurlingNumberPartial.S W (j + i)) ≤ 3) → ∃ i < 41, CurlingNumberPartial.S W (j + i) = CurlingNumberPartial.S W j ++ CurlingNumberPartial.promotedWord 2 i ∧ max 2 (CurlingNumberPartial.k (CurlingNumberPartial.promotedWord 2 i)) = 2 ∧ CurlingNumberPartial.k (CurlingNumberPartial.S W (j + i)) = 3 ∧ ∀ (X Y : List ℤ), Y ≠ [] → CurlingNumberPartial.S W (j + i) = X ++ (List.replicate 3 Y).flatten → i < 3 * Y.length",
+      "CurlingNumberPartial.high_excursions_agree": "∀ (A B : List ℤ) (n m a t : ℕ), 1 ≤ a → CurlingNumberPartial.k (CurlingNumberPartial.S A n) < a → CurlingNumberPartial.k (CurlingNumberPartial.S B m) < a → (∀ i < t, a ≤ CurlingNumberPartial.k (CurlingNumberPartial.S A (n + 1 + i))) → (∀ i < t, a ≤ CurlingNumberPartial.k (CurlingNumberPartial.S B (m + 1 + i))) → ∀ i < t, CurlingNumberPartial.k (CurlingNumberPartial.S A (n + 1 + i)) = CurlingNumberPartial.k (CurlingNumberPartial.S B (m + 1 + i))",
+      "CurlingNumberPartial.reaches_one_from_record_root": "∀ {L A Y : List ℤ} {m p B t : ℕ}, L ≠ [] → L.length ≤ B → B < p → CurlingNumberPartial.k (CurlingNumberPartial.S L m) = 3 → (∀ (r : ℕ), CurlingNumberPartial.IsPow (CurlingNumberPartial.word L) (L.length + m) r 3 → p ≤ r) → (∀ j < m, (∃ (s : ℕ), CurlingNumberPartial.IsPow (CurlingNumberPartial.word L) (L.length + j) s 3) → ∃ s ≤ B, CurlingNumberPartial.IsPow (CurlingNumberPartial.word L) (L.length + j) s 3) → Y.length = p → CurlingNumberPartial.S L m = A ++ (List.replicate 3 Y).flatten → t + 6 * B ≤ 3 * p + 2 → CurlingNumberPartial.k (CurlingNumberPartial.S (List.replicate 3 Y).flatten t) = 1 → CurlingNumberPartial.k (CurlingNumberPartial.S L (m + t)) = 1",
+      "CurlingNumberPartial.reaches_one_after_cube_record_iff": "∀ {L : List ℤ} {m p B : ℕ}, L ≠ [] → L.length ≤ B → B < p → p ≤ m → CurlingNumberPartial.IsPow (CurlingNumberPartial.word L) (L.length + m) p 3 → (∀ (r : ℕ), CurlingNumberPartial.IsPow (CurlingNumberPartial.word L) (L.length + m) r 3 → p ≤ r) → (∀ j < m, (∃ (s : ℕ), CurlingNumberPartial.IsPow (CurlingNumberPartial.word L) (L.length + j) s 3) → ∃ s ≤ B, CurlingNumberPartial.IsPow (CurlingNumberPartial.word L) (L.length + j) s 3) → CurlingNumberPartial.k (CurlingNumberPartial.S L m) = 3 → CurlingNumberPartial.k (CurlingNumberPartial.S L (m - p)) = 2 → (CurlingNumberPartial.k (CurlingNumberPartial.S L (m + 1)) = 1 ↔ CurlingNumberPartial.k (List.drop ((CurlingNumberPartial.S L (m + 1)).length - 2 * p) (CurlingNumberPartial.S L (m + 1))) = 1)"
+    },
+    "statement_sha256": {
+      "CurlingNumberPartial.recurrent_2223222": "f5ac6fc92ac4470fde291de17afa16bb9605949ba348166638c97453693a34d7",
+      "CurlingNumberPartial.recurrent_222322232": "555b35fddf371c70b898d715ce0541748a60d3c765a301c88ad20cfa5c6db806",
+      "CurlingNumberPartial.reaches_one_of_missing_232223_int": "e1c425d688db89ded9b5900146208e441480d8cc46b4d769a6ae61d995599837",
+      "CurlingNumberPartial.reaches_one_of_missing_32223": "e438b0ce2b95fc93b9714604750b651673a8b6a6a2162b0e3816c98d29ace41c",
+      "CurlingNumberPartial.reaches_one_of_missing_three_twos_then_three": "ed2e5de2338afc94d91fdbd48711c6c27b351e08c45b9ac0afd771d47cde8243",
+      "CurlingNumberPartial.reaches_one_of_no_adjacent_two_three": "f426000bbf4dfd18d9918c9947ab8c07b4219b9e5ebbb6038e9edc92581eea93",
+      "CurlingNumberPartial.curling_number_conjecture_of_no_consecutive_large_values": "1c172622915067ff1ddc4da7e5c4b32ae8c2f2608e6a902c25b236718172e127",
+      "CurlingNumberPartial.reaches_one_of_eventual_squares_thirteen": "bd2db4c939587db91462c555e15b5c68d8373954c0fcd6afb2397a801f13e89a",
+      "CurlingNumberPartial.reaches_one_of_bounded_exact_three_periods": "83ac9e64de79f5058e79d12ac7f01ea255fc4b4d8d9cbcb016b76c537debe4d0",
+      "CurlingNumberPartial.fourth_power_root_le_eighty_five": "befe3b79840d3db107256850222009228a2df67ea7414e0f022707d3afba0c43",
+      "CurlingNumberPartial.binary_run_has_crossing_cube": "bce4f2e70d2922ee92645a024dae066db8e9907c29fa7667f1429692bd2e8ded",
+      "CurlingNumberPartial.high_excursions_agree": "fd31b2748c21bc7f700f80ebe6834ad7f4c9166aa924462805fbeb4f855e9306",
+      "CurlingNumberPartial.reaches_one_from_record_root": "1bda61a8525d12d09eb447cc534b4e3b92bcb8f229815c8c0570ed467b33aa18",
+      "CurlingNumberPartial.reaches_one_after_cube_record_iff": "507c5d391e44c305712c167a01ac3dd646ba06ba928e2f9325a4b09d238904bd"
+    },
+    "binders": {
+      "CurlingNumberPartial.recurrent_2223222": 4,
+      "CurlingNumberPartial.recurrent_222322232": 4,
+      "CurlingNumberPartial.reaches_one_of_missing_232223_int": 3,
+      "CurlingNumberPartial.reaches_one_of_missing_32223": 4,
+      "CurlingNumberPartial.reaches_one_of_missing_three_twos_then_three": 3,
+      "CurlingNumberPartial.reaches_one_of_no_adjacent_two_three": 3,
+      "CurlingNumberPartial.curling_number_conjecture_of_no_consecutive_large_values": 3,
+      "CurlingNumberPartial.reaches_one_of_eventual_squares_thirteen": 3,
+      "CurlingNumberPartial.reaches_one_of_bounded_exact_three_periods": 5,
+      "CurlingNumberPartial.fourth_power_root_le_eighty_five": 9,
+      "CurlingNumberPartial.binary_run_has_crossing_cube": 3,
+      "CurlingNumberPartial.high_excursions_agree": 13,
+      "CurlingNumberPartial.reaches_one_from_record_root": 17,
+      "CurlingNumberPartial.reaches_one_after_cube_record_iff": 13
+    },
+    "nonvacuity": {
+      "CurlingNumberPartial.recurrent_2223222": "∃ (L : List ℤ) (_ : L ≠ []) (_ : ∀ (n : ℕ), CurlingNumberPartial.k (CurlingNumberPartial.S L n) ≠ 1) (B : ℕ), True",
+      "CurlingNumberPartial.recurrent_222322232": "∃ (L : List ℤ) (_ : L ≠ []) (_ : ∀ (n : ℕ), CurlingNumberPartial.k (CurlingNumberPartial.S L n) ≠ 1) (B : ℕ), True",
+      "CurlingNumberPartial.reaches_one_of_missing_232223_int": "∃ (L : List ℤ) (_ : L ≠ []) (_ : ¬[2, 3, 2, 2, 2, 3] <:+: L), True",
+      "CurlingNumberPartial.reaches_one_of_missing_32223": "∃ (L : List ℤ) (_ : L ≠ []) (_ : ∀ x ∈ L, x = 2 ∨ x = 3) (_ : ¬[3, 2, 2, 2, 3] <:+: L), True",
+      "CurlingNumberPartial.reaches_one_of_missing_three_twos_then_three": "∃ (L : List ℤ) (_ : L ≠ []) (_ : ¬[2, 2, 2, 3] <:+: L), True",
+      "CurlingNumberPartial.reaches_one_of_no_adjacent_two_three": "∃ (L : List ℤ) (_ : L ≠ []) (_ : ¬[2, 3] <:+: L), True",
+      "CurlingNumberPartial.curling_number_conjecture_of_no_consecutive_large_values": "∃ (S₀ : List ℤ) (_ : S₀ ≠ []) (_ : ∀ x ∈ S₀, 2 ≤ x → x + 1 ∉ S₀), True",
+      "CurlingNumberPartial.reaches_one_of_eventual_squares_thirteen": "∃ (L : List ℤ) (_ : L ≠ []) (_ : ∃ (B : ℕ), ∀ t ≥ B, (∀ i ≤ t, CurlingNumberPartial.k (CurlingNumberPartial.S L i) ≠ 1) → ∃ (Q : List ℤ), Q ≠ [] ∧ Q.length ≤ 13 ∧ Q ++ Q <:+ CurlingNumberPartial.S L t), True",
+      "CurlingNumberPartial.reaches_one_of_bounded_exact_three_periods": "∃ (L : List ℤ) (_ : L ≠ []) (N : ℕ) (P : ℕ) (_ : ∀ n ≥ N, CurlingNumberPartial.k (CurlingNumberPartial.S L n) = 3 → (∀ t < n, CurlingNumberPartial.k (CurlingNumberPartial.S L t) ≠ 1) → ∃ (Y : List ℤ), Y ≠ [] ∧ Y.length ≤ P ∧ Y ++ Y ++ Y <:+ CurlingNumberPartial.S L n), True",
+      "CurlingNumberPartial.fourth_power_root_le_eighty_five": "∃ (W : List ℤ) (X : List ℤ) (Y : List ℤ) (n : ℕ) (m : ℕ) (_ : CurlingNumberPartial.k (CurlingNumberPartial.S W n) < 3) (_ : n < m) (_ : ∀ (j : ℕ), n < j → j ≤ m → CurlingNumberPartial.k (CurlingNumberPartial.S W j) ≤ 4) (_ : CurlingNumberPartial.S W m = X ++ (List.replicate 4 Y).flatten), True",
+      "CurlingNumberPartial.binary_run_has_crossing_cube": "∃ (W : List ℤ) (j : ℕ) (_ : ∀ i ≤ 41, 2 ≤ CurlingNumberPartial.k (CurlingNumberPartial.S W (j + i)) ∧ CurlingNumberPartial.k (CurlingNumberPartial.S W (j + i)) ≤ 3), True",
+      "CurlingNumberPartial.high_excursions_agree": "∃ (A : List ℤ) (B : List ℤ) (n : ℕ) (m : ℕ) (a : ℕ) (t : ℕ) (_ : 1 ≤ a) (_ : CurlingNumberPartial.k (CurlingNumberPartial.S A n) < a) (_ : CurlingNumberPartial.k (CurlingNumberPartial.S B m) < a) (_ : ∀ i < t, a ≤ CurlingNumberPartial.k (CurlingNumberPartial.S A (n + 1 + i))) (_ : ∀ i < t, a ≤ CurlingNumberPartial.k (CurlingNumberPartial.S B (m + 1 + i))) (i : ℕ) (_ : i < t), True",
+      "CurlingNumberPartial.reaches_one_from_record_root": "∃ (L : List ℤ) (A : List ℤ) (Y : List ℤ) (m : ℕ) (p : ℕ) (B : ℕ) (t : ℕ) (_ : L ≠ []) (_ : L.length ≤ B) (_ : B < p) (_ : CurlingNumberPartial.k (CurlingNumberPartial.S L m) = 3) (_ : ∀ (r : ℕ), CurlingNumberPartial.IsPow (CurlingNumberPartial.word L) (L.length + m) r 3 → p ≤ r) (_ : ∀ j < m, (∃ (s : ℕ), CurlingNumberPartial.IsPow (CurlingNumberPartial.word L) (L.length + j) s 3) → ∃ s ≤ B, CurlingNumberPartial.IsPow (CurlingNumberPartial.word L) (L.length + j) s 3) (_ : Y.length = p) (_ : CurlingNumberPartial.S L m = A ++ (List.replicate 3 Y).flatten) (_ : t + 6 * B ≤ 3 * p + 2) (_ : CurlingNumberPartial.k (CurlingNumberPartial.S (List.replicate 3 Y).flatten t) = 1), True",
+      "CurlingNumberPartial.reaches_one_after_cube_record_iff": "∃ (L : List ℤ) (m : ℕ) (p : ℕ) (B : ℕ) (_ : L ≠ []) (_ : L.length ≤ B) (_ : B < p) (_ : p ≤ m) (_ : CurlingNumberPartial.IsPow (CurlingNumberPartial.word L) (L.length + m) p 3) (_ : ∀ (r : ℕ), CurlingNumberPartial.IsPow (CurlingNumberPartial.word L) (L.length + m) r 3 → p ≤ r) (_ : ∀ j < m, (∃ (s : ℕ), CurlingNumberPartial.IsPow (CurlingNumberPartial.word L) (L.length + j) s 3) → ∃ s ≤ B, CurlingNumberPartial.IsPow (CurlingNumberPartial.word L) (L.length + j) s 3) (_ : CurlingNumberPartial.k (CurlingNumberPartial.S L m) = 3) (_ : CurlingNumberPartial.k (CurlingNumberPartial.S L (m - p)) = 2), True"
+    },
+    "witnesses": {
+      "CurlingNumberPartial.binary_run_has_crossing_cube": [
+        "CurlingNumberPartial.binary_run_has_crossing_cube_nonvacuous"
+      ],
+      "CurlingNumberPartial.curling_number_conjecture_of_no_consecutive_large_values": [
+        "CurlingNumberPartial.curling_number_conjecture_of_no_consecutive_large_values_nonvacuous"
+      ],
+      "CurlingNumberPartial.fourth_power_root_le_eighty_five": [
+        "CurlingNumberPartial.fourth_power_root_le_eighty_five_nonvacuous"
+      ],
+      "CurlingNumberPartial.high_excursions_agree": [
+        "CurlingNumberPartial.high_excursions_agree_nonvacuous"
+      ],
+      "CurlingNumberPartial.reaches_one_after_cube_record_iff": [
+        "CurlingNumberPartial.reaches_one_after_cube_record_iff_nonvacuous"
+      ],
+      "CurlingNumberPartial.reaches_one_from_record_root": [
+        "CurlingNumberPartial.reaches_one_from_record_root_nonvacuous"
+      ],
+      "CurlingNumberPartial.reaches_one_of_bounded_exact_three_periods": [
+        "CurlingNumberPartial.reaches_one_of_bounded_exact_three_periods_nonvacuous"
+      ],
+      "CurlingNumberPartial.reaches_one_of_eventual_squares_thirteen": [
+        "CurlingNumberPartial.reaches_one_of_eventual_squares_thirteen_nonvacuous"
+      ],
+      "CurlingNumberPartial.reaches_one_of_missing_232223_int": [
+        "CurlingNumberPartial.reaches_one_of_missing_232223_int_nonvacuous"
+      ],
+      "CurlingNumberPartial.reaches_one_of_missing_32223": [
+        "CurlingNumberPartial.reaches_one_of_missing_32223_nonvacuous"
+      ],
+      "CurlingNumberPartial.reaches_one_of_missing_three_twos_then_three": [
+        "CurlingNumberPartial.reaches_one_of_missing_three_twos_then_three_nonvacuous"
+      ],
+      "CurlingNumberPartial.reaches_one_of_no_adjacent_two_three": [
+        "CurlingNumberPartial.reaches_one_of_no_adjacent_two_three_nonvacuous"
+      ],
+      "CurlingNumberPartial.recurrent_2223222": [],
+      "CurlingNumberPartial.recurrent_222322232": []
+    },
+    "surface": [
+      "CurlingNumberPartial.S",
+      "CurlingNumberPartial.k",
+      "CurlingNumberPartial.promotedWord",
+      "CurlingNumberPartial.word",
+      "CurlingNumberPartial.IsPow",
+      "CurlingNumberPartial.CurlingNumberConjecture"
+    ],
+    "domain_model_surface": [
+      "CurlingNumberPartial.S",
+      "CurlingNumberPartial.k",
+      "CurlingNumberPartial.promotedWord",
+      "CurlingNumberPartial.word",
+      "CurlingNumberPartial.IsPow",
+      "CurlingNumberPartial.CurlingNumberConjecture"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "CurlingNumberPartial.IsPow",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "CurlingNumberPartial.k",
+        "details": [
+          "SupSet.sSup"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "CurlingNumberPartial.reaches_one_after_cube_record_iff",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CurlingNumberPartial.k",
+          "CurlingNumberPartial.S"
+        ],
+        "name": "CurlingNumberPartial.fourth_power_root_le_eighty_five_nonvacuous",
+        "statement": "∃ (W : List ℤ) (X : List ℤ) (Y : List ℤ) (n : ℕ) (m : ℕ) (_ : CurlingNumberPartial.k (CurlingNumberPartial.S W n) < 3) (_ : n < m) (_ : ∀ (j : ℕ), n < j → j ≤ m → CurlingNumberPartial.k (CurlingNumberPartial.S W j) ≤ 4) (_ : CurlingNumberPartial.S W m = X ++ (List.replicate 4 Y).flatten), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CurlingNumberPartial.promotedWord"
+        ],
+        "name": "CurlingNumberPartial.promotedWord_test_neg",
+        "statement": "CurlingNumberPartial.promotedWord 2 4 ≠ [2, 2, 2, 2]"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CurlingNumberPartial.IsPow"
+        ],
+        "name": "CurlingNumberPartial.IsPow_test_neg",
+        "statement": "¬CurlingNumberPartial.IsPow (fun (i : ℕ) => ↑i) 3 1 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CurlingNumberPartial.k",
+          "CurlingNumberPartial.S"
+        ],
+        "name": "CurlingNumberPartial.high_excursions_agree_nonvacuous",
+        "statement": "∃ (A : List ℤ) (B : List ℤ) (n : ℕ) (m : ℕ) (a : ℕ) (t : ℕ) (_ : 1 ≤ a) (_ : CurlingNumberPartial.k (CurlingNumberPartial.S A n) < a) (_ : CurlingNumberPartial.k (CurlingNumberPartial.S B m) < a) (_ : ∀ i < t, a ≤ CurlingNumberPartial.k (CurlingNumberPartial.S A (n + 1 + i))) (_ : ∀ i < t, a ≤ CurlingNumberPartial.k (CurlingNumberPartial.S B (m + 1 + i))) (i : ℕ) (_ : i < t), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CurlingNumberPartial.word"
+        ],
+        "name": "CurlingNumberPartial.word_test_pos",
+        "statement": "CurlingNumberPartial.word [1] 2 = 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CurlingNumberPartial.k",
+          "CurlingNumberPartial.S",
+          "CurlingNumberPartial.IsPow",
+          "CurlingNumberPartial.word"
+        ],
+        "name": "CurlingNumberPartial.reaches_one_from_record_root_nonvacuous",
+        "statement": "∃ (L : List ℤ) (A : List ℤ) (Y : List ℤ) (m : ℕ) (p : ℕ) (B : ℕ) (t : ℕ) (_ : L ≠ []) (_ : L.length ≤ B) (_ : B < p) (_ : CurlingNumberPartial.k (CurlingNumberPartial.S L m) = 3) (_ : ∀ (r : ℕ), CurlingNumberPartial.IsPow (CurlingNumberPartial.word L) (L.length + m) r 3 → p ≤ r) (_ : ∀ j < m, (∃ (s : ℕ), CurlingNumberPartial.IsPow (CurlingNumberPartial.word L) (L.length + j) s 3) → ∃ s ≤ B, CurlingNumberPartial.IsPow (CurlingNumberPartial.word L) (L.length + j) s 3) (_ : Y.length = p) (_ : CurlingNumberPartial.S L m = A ++ (List.replicate 3 Y).flatten) (_ : t + 6 * B ≤ 3 * p + 2) (_ : CurlingNumberPartial.k (CurlingNumberPartial.S (List.replicate 3 Y).flatten t) = 1), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CurlingNumberPartial.k",
+          "CurlingNumberPartial.S"
+        ],
+        "name": "CurlingNumberPartial.binary_run_has_crossing_cube_nonvacuous",
+        "statement": "∃ (W : List ℤ) (j : ℕ) (_ : ∀ i ≤ 41, 2 ≤ CurlingNumberPartial.k (CurlingNumberPartial.S W (j + i)) ∧ CurlingNumberPartial.k (CurlingNumberPartial.S W (j + i)) ≤ 3), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CurlingNumberPartial.k",
+          "CurlingNumberPartial.S"
+        ],
+        "name": "CurlingNumberPartial.reaches_one_of_eventual_squares_thirteen_nonvacuous",
+        "statement": "∃ (L : List ℤ) (_ : L ≠ []) (_ : ∃ (B : ℕ), ∀ t ≥ B, (∀ i ≤ t, CurlingNumberPartial.k (CurlingNumberPartial.S L i) ≠ 1) → ∃ (Q : List ℤ), Q ≠ [] ∧ Q.length ≤ 13 ∧ Q ++ Q <:+ CurlingNumberPartial.S L t), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CurlingNumberPartial.k",
+          "CurlingNumberPartial.S"
+        ],
+        "name": "CurlingNumberPartial.reaches_one_of_bounded_exact_three_periods_nonvacuous",
+        "statement": "∃ (L : List ℤ) (_ : L ≠ []) (N : ℕ) (P : ℕ) (_ : ∀ n ≥ N, CurlingNumberPartial.k (CurlingNumberPartial.S L n) = 3 → (∀ t < n, CurlingNumberPartial.k (CurlingNumberPartial.S L t) ≠ 1) → ∃ (Y : List ℤ), Y ≠ [] ∧ Y.length ≤ P ∧ Y ++ Y ++ Y <:+ CurlingNumberPartial.S L n), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CurlingNumberPartial.k"
+        ],
+        "name": "CurlingNumberPartial.k_test_neg",
+        "statement": "CurlingNumberPartial.k [1, 2] ≠ 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CurlingNumberPartial.S"
+        ],
+        "name": "CurlingNumberPartial.S_test_pos",
+        "statement": "CurlingNumberPartial.S [1] 2 = [1, 1, 2]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "CurlingNumberPartial.curling_number_conjecture_of_no_consecutive_large_values_nonvacuous",
+        "statement": "∃ (S₀ : List ℤ) (_ : S₀ ≠ []) (_ : ∀ x ∈ S₀, 2 ≤ x → x + 1 ∉ S₀), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "CurlingNumberPartial.reaches_one_of_no_adjacent_two_three_nonvacuous",
+        "statement": "∃ (L : List ℤ) (_ : L ≠ []) (_ : ¬[2, 3] <:+: L), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "CurlingNumberPartial.reaches_one_of_missing_three_twos_then_three_nonvacuous",
+        "statement": "∃ (L : List ℤ) (_ : L ≠ []) (_ : ¬[2, 2, 2, 3] <:+: L), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CurlingNumberPartial.k",
+          "CurlingNumberPartial.S",
+          "CurlingNumberPartial.CurlingNumberConjecture"
+        ],
+        "name": "CurlingNumberPartial.recurrent_2223222_cond",
+        "statement": "(∃ (L : List ℤ) (_ : L ≠ []) (_ : ∀ (n : ℕ), CurlingNumberPartial.k (CurlingNumberPartial.S L n) ≠ 1) (x : ℕ), True) ↔ ¬CurlingNumberPartial.CurlingNumberConjecture"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CurlingNumberPartial.IsPow",
+          "CurlingNumberPartial.word",
+          "CurlingNumberPartial.k",
+          "CurlingNumberPartial.S"
+        ],
+        "name": "CurlingNumberPartial.reaches_one_after_cube_record_iff_nonvacuous",
+        "statement": "∃ (L : List ℤ) (m : ℕ) (p : ℕ) (B : ℕ) (_ : L ≠ []) (_ : L.length ≤ B) (_ : B < p) (_ : p ≤ m) (_ : CurlingNumberPartial.IsPow (CurlingNumberPartial.word L) (L.length + m) p 3) (_ : ∀ (r : ℕ), CurlingNumberPartial.IsPow (CurlingNumberPartial.word L) (L.length + m) r 3 → p ≤ r) (_ : ∀ j < m, (∃ (s : ℕ), CurlingNumberPartial.IsPow (CurlingNumberPartial.word L) (L.length + j) s 3) → ∃ s ≤ B, CurlingNumberPartial.IsPow (CurlingNumberPartial.word L) (L.length + j) s 3) (_ : CurlingNumberPartial.k (CurlingNumberPartial.S L m) = 3) (_ : CurlingNumberPartial.k (CurlingNumberPartial.S L (m - p)) = 2), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CurlingNumberPartial.word"
+        ],
+        "name": "CurlingNumberPartial.word_test_neg",
+        "statement": "CurlingNumberPartial.word [1] 2 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CurlingNumberPartial.promotedWord"
+        ],
+        "name": "CurlingNumberPartial.promotedWord_test_pos",
+        "statement": "CurlingNumberPartial.promotedWord 2 4 = [2, 2, 2, 3]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CurlingNumberPartial.S"
+        ],
+        "name": "CurlingNumberPartial.S_test_neg",
+        "statement": "CurlingNumberPartial.S [1] 2 ≠ [1, 1, 1]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CurlingNumberPartial.k"
+        ],
+        "name": "CurlingNumberPartial.k_test_pos",
+        "statement": "CurlingNumberPartial.k [1, 1] = 2"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CurlingNumberPartial.IsPow"
+        ],
+        "name": "CurlingNumberPartial.IsPow_test_pos",
+        "statement": "CurlingNumberPartial.IsPow (fun (x : ℕ) => 0) 3 1 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "CurlingNumberPartial.reaches_one_of_missing_232223_int_nonvacuous",
+        "statement": "∃ (L : List ℤ) (_ : L ≠ []) (_ : ¬[2, 3, 2, 2, 2, 3] <:+: L), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "CurlingNumberPartial.reaches_one_of_missing_32223_nonvacuous",
+        "statement": "∃ (L : List ℤ) (_ : L ≠ []) (_ : ∀ x ∈ L, x = 2 ∨ x = 3) (_ : ¬[3, 2, 2, 2, 3] <:+: L), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CurlingNumberPartial.k",
+          "CurlingNumberPartial.S",
+          "CurlingNumberPartial.CurlingNumberConjecture"
+        ],
+        "name": "CurlingNumberPartial.recurrent_222322232_cond",
+        "statement": "(∃ (L : List ℤ) (_ : L ≠ []) (_ : ∀ (n : ℕ), CurlingNumberPartial.k (CurlingNumberPartial.S L n) ≠ 1) (x : ℕ), True) ↔ ¬CurlingNumberPartial.CurlingNumberConjecture"
+      }
+    ],
+    "open_problems": {
+      "CurlingNumberPartial.CurlingNumberConjecture": {
+        "statement": "∀ (S₀ : List ℤ), S₀ ≠ [] → ∃ (m : ℕ), CurlingNumberPartial.k (CurlingNumberPartial.S S₀ m) = 1",
+        "statement_sha256": "2d5ed7e08f5ce556b42c72e8dfc4a6334552da9cd1e78068962c1cf18aa27040"
+      }
+    },
+    "conditional": {
+      "CurlingNumberPartial.recurrent_2223222": {
+        "claim_id": "recurrent_2223222",
+        "conditional_witness": "CurlingNumberPartial.recurrent_2223222_cond",
+        "open_problem": "CurlingNumberPartial.CurlingNumberConjecture",
+        "proposition": "∃ (L : List ℤ) (_ : L ≠ []) (_ : ∀ (n : ℕ), CurlingNumberPartial.k (CurlingNumberPartial.S L n) ≠ 1) (B : ℕ), True"
+      },
+      "CurlingNumberPartial.recurrent_222322232": {
+        "claim_id": "recurrent_222322232",
+        "conditional_witness": "CurlingNumberPartial.recurrent_222322232_cond",
+        "open_problem": "CurlingNumberPartial.CurlingNumberConjecture",
+        "proposition": "∃ (L : List ℤ) (_ : L ≠ []) (_ : ∀ (n : ℕ), CurlingNumberPartial.k (CurlingNumberPartial.S L n) ≠ 1) (B : ℕ), True"
+      }
+    }
+  }
+}

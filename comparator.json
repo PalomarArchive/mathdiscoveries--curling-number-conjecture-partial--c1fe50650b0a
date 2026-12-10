@@ -1,0 +1,26 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "CurlingNumberPartial.recurrent_2223222",
+    "CurlingNumberPartial.recurrent_222322232",
+    "CurlingNumberPartial.reaches_one_of_missing_232223_int",
+    "CurlingNumberPartial.reaches_one_of_missing_32223",
+    "CurlingNumberPartial.reaches_one_of_missing_three_twos_then_three",
+    "CurlingNumberPartial.reaches_one_of_no_adjacent_two_three",
+    "CurlingNumberPartial.curling_number_conjecture_of_no_consecutive_large_values",
+    "CurlingNumberPartial.reaches_one_of_eventual_squares_thirteen",
+    "CurlingNumberPartial.reaches_one_of_bounded_exact_three_periods",
+    "CurlingNumberPartial.fourth_power_root_le_eighty_five",
+    "CurlingNumberPartial.binary_run_has_crossing_cube",
+    "CurlingNumberPartial.high_excursions_agree",
+    "CurlingNumberPartial.reaches_one_from_record_root",
+    "CurlingNumberPartial.reaches_one_after_cube_record_iff"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "title": "Curling Number Conjecture: Partial Results on Seed Families, Recurrent Words and Power Bounds",
+  "description": "Lean 4 + Mathlib formalization of partial results on the Curling Number Conjecture (Chaffin and Sloane, arXiv:0912.2382), which remains open and is not proved here (14 compared theorems, one per claim; 212 declarations verified in Verify.lean; zero sorry and zero native_decide in Solution.lean and the library modules, with Challenge.lean holding the 14 statements as intentional sorry placeholders; standard axioms only). The 14 compared theorems comprise 5 independent theorems not found in the logged searches (T3 seeds omitting 2,3,2,2,2,3 reach 1, without recovering the step bounds of Zenodo 24703427, 24711952, or 24711964; T8 and T9 equivalent contrapositive constraints on any never-1 orbit for terminal squares of root length <= 13 and exact-3 terminal cube periods; T13 and T14 record-cube reductions), 1 conditional recurrence engine (T2 suffix 2,2,2,3,2,2,2,3,2, vacuous if the conjecture holds), 4 internal corollaries (T1, T4, T5, T6), and 4 theorems derivable from van de Bult et al. (arXiv:math/0602498) and not claimed as new (T7, T10, T11, T12). Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "theorem proving",
+    "curling number",
+    "Curling Number Conjecture",
+    "combinatorics on words"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/curling-number-conjecture-partial",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/math/0602498",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/0912.2382",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1212.6102",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.24703427",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.24711952",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.24711964",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    }
+  ],
+  "notes": "Unrefereed. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+}

@@ -1,0 +1,1525 @@
+@CurlingPartialBank.BinaryRunHasCrossingCube.CurlingNumberPartial.binary_run_has_crossing_cube : ∀ {W : List ℤ} (j : ℕ),
+  (∀ i ≤ 41,
+      2 ≤ CurlingNumberPartial.k (CurlingNumberPartial.S W (j + i)) ∧
+        CurlingNumberPartial.k (CurlingNumberPartial.S W (j + i)) ≤ 3) →
+    ∃ i < 41,
+      CurlingNumberPartial.S W (j + i) =
+          CurlingNumberPartial.S W j ++ CurlingPartialR69.M023.CurlingExcursion.promotedWord 2 i ∧
+        max 2 (CurlingNumberPartial.k (CurlingPartialR69.M023.CurlingExcursion.promotedWord 2 i)) = 2 ∧
+          CurlingNumberPartial.k (CurlingNumberPartial.S W (j + i)) = 3 ∧
+            ∀ (X Y : List ℤ),
+              Y ≠ [] → CurlingNumberPartial.S W (j + i) = X ++ (List.replicate 3 Y).flatten → i < 3 * Y.length
+'CurlingPartialBank.BinaryRunHasCrossingCube.CurlingNumberPartial.binary_run_has_crossing_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialBank.CurlingNumberConjectureOfNoConsecutiveLargeValues.CurlingNumberPartial.curling_number_conjecture_of_no_consecutive_large_values : ∀
+  (S₀ : List ℤ),
+  S₀ ≠ [] → (∀ x ∈ S₀, 2 ≤ x → x + 1 ∉ S₀) → ∃ m, CurlingNumberPartial.k (CurlingNumberPartial.S S₀ m) = 1
+'CurlingPartialBank.CurlingNumberConjectureOfNoConsecutiveLargeValues.CurlingNumberPartial.curling_number_conjecture_of_no_consecutive_large_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@CurlingPartialBank.FourthPowerRootLeEightyFive.CurlingNumberPartial.fourth_power_root_le_eighty_five : ∀
+  {W X Y : List ℤ} {n m : ℕ},
+  W.length ≤ n + 1 →
+    CurlingNumberPartial.k (CurlingNumberPartial.S W n) < 3 →
+      n < m →
+        (∀ (j : ℕ), n < j → j ≤ m → CurlingNumberPartial.k (CurlingNumberPartial.S W j) ≤ 4) →
+          CurlingNumberPartial.S W m = X ++ (List.replicate 4 Y).flatten → Y.length ≤ 85
+'CurlingPartialBank.FourthPowerRootLeEightyFive.CurlingNumberPartial.fourth_power_root_le_eighty_five' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialBank.HighExcursionsAgree.CurlingNumberPartial.high_excursions_agree : ∀ (A B : List ℤ) (n m a t : ℕ),
+  1 ≤ a →
+    A.length ≤ n + 1 →
+      B.length ≤ m + 1 →
+        CurlingNumberPartial.k (CurlingNumberPartial.S A n) < a →
+          CurlingNumberPartial.k (CurlingNumberPartial.S B m) < a →
+            (∀ i < t, a ≤ CurlingNumberPartial.k (CurlingNumberPartial.S A (n + 1 + i))) →
+              (∀ i < t, a ≤ CurlingNumberPartial.k (CurlingNumberPartial.S B (m + 1 + i))) →
+                ∀ i < t,
+                  CurlingNumberPartial.k (CurlingNumberPartial.S A (n + 1 + i)) =
+                    CurlingNumberPartial.k (CurlingNumberPartial.S B (m + 1 + i))
+'CurlingPartialBank.HighExcursionsAgree.CurlingNumberPartial.high_excursions_agree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@CurlingPartialBank.ReachesOneAfterCubeRecordIff.CurlingRecordTermination.reaches_one_after_cube_record_iff : ∀
+  {L : List ℤ} {m p B : ℕ},
+  L ≠ [] →
+    L.length ≤ B →
+      B < p →
+        p ≤ m →
+          CurlingPartialR64.M001.CurlingNumberPartial.IsPow
+              (CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word L) (L.length + m) p 3 →
+            (∀ (r : ℕ),
+                CurlingPartialR64.M001.CurlingNumberPartial.IsPow
+                    (CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word L) (L.length + m) r 3 →
+                  p ≤ r) →
+              (∀ j < m,
+                  (∃ s,
+                      CurlingPartialR64.M001.CurlingNumberPartial.IsPow
+                        (CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word L) (L.length + j) s 3) →
+                    ∃ s ≤ B,
+                      CurlingPartialR64.M001.CurlingNumberPartial.IsPow
+                        (CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word L) (L.length + j) s 3) →
+                CurlingNumberPartial.k (CurlingNumberPartial.S L m) = 3 →
+                  CurlingNumberPartial.k (CurlingNumberPartial.S L (m - p)) = 2 →
+                    have W := CurlingNumberPartial.S L (m + 1);
+                    CurlingNumberPartial.k W = 1 ↔ CurlingNumberPartial.k (List.drop (W.length - 2 * p) W) = 1
+'CurlingPartialBank.ReachesOneAfterCubeRecordIff.CurlingRecordTermination.reaches_one_after_cube_record_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@CurlingPartialBank.ReachesOneFromRecordRoot.CurlingRecordEscape.reaches_one_from_record_root : ∀ {L A Y : List ℤ}
+  {m p B t : ℕ},
+  L ≠ [] →
+    L.length ≤ B →
+      B < p →
+        CurlingNumberPartial.k (CurlingNumberPartial.S L m) = 3 →
+          (∀ (r : ℕ),
+              CurlingPartialR64.M001.CurlingNumberPartial.IsPow
+                  (CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word L) (L.length + m) r 3 →
+                p ≤ r) →
+            (∀ j < m,
+                (∃ s,
+                    CurlingPartialR64.M001.CurlingNumberPartial.IsPow
+                      (CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word L) (L.length + j) s 3) →
+                  ∃ s ≤ B,
+                    CurlingPartialR64.M001.CurlingNumberPartial.IsPow
+                      (CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word L) (L.length + j) s 3) →
+              Y.length = p →
+                CurlingNumberPartial.S L m = A ++ (List.replicate 3 Y).flatten →
+                  t + 6 * B ≤ 3 * p + 2 →
+                    CurlingNumberPartial.k (CurlingNumberPartial.S (List.replicate 3 Y).flatten t) = 1 →
+                      CurlingNumberPartial.k (CurlingNumberPartial.S L (m + t)) = 1
+'CurlingPartialBank.ReachesOneFromRecordRoot.CurlingRecordEscape.reaches_one_from_record_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialBank.ReachesOneOfBoundedExactThreePeriods.CurlingNumberPartial.ExactThree.reaches_one_of_bounded_exact_three_periods : ∀
+  (L : List ℤ),
+  L ≠ [] →
+    ∀ (N P : ℕ),
+      (∀ n ≥ N,
+          CurlingNumberPartial.k (CurlingNumberPartial.S L n) = 3 →
+            (∀ t < n, CurlingNumberPartial.k (CurlingNumberPartial.S L t) ≠ 1) →
+              ∃ Y, Y ≠ [] ∧ Y.length ≤ P ∧ Y ++ Y ++ Y <:+ CurlingNumberPartial.S L n) →
+        ∃ n, CurlingNumberPartial.k (CurlingNumberPartial.S L n) = 1
+'CurlingPartialBank.ReachesOneOfBoundedExactThreePeriods.CurlingNumberPartial.ExactThree.reaches_one_of_bounded_exact_three_periods' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialBank.ReachesOneOfEventualSquaresThirteen.ShortSquareOrbit.reaches_one_of_eventual_squares_thirteen : ∀
+  (L : List ℤ),
+  L ≠ [] →
+    (∃ B,
+        ∀ t ≥ B,
+          (∀ i ≤ t, CurlingNumberPartial.k (CurlingNumberPartial.S L i) ≠ 1) →
+            ∃ Q, Q ≠ [] ∧ Q.length ≤ 13 ∧ Q ++ Q <:+ CurlingNumberPartial.S L t) →
+      ∃ t, CurlingNumberPartial.k (CurlingNumberPartial.S L t) = 1
+'CurlingPartialBank.ReachesOneOfEventualSquaresThirteen.ShortSquareOrbit.reaches_one_of_eventual_squares_thirteen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialBank.ReachesOneOfMissing232223Int.CurlingMissingTransition.reaches_one_of_missing_232223_int : ∀
+  (L : List ℤ),
+  L ≠ [] →
+    (¬∃ j, CurlingPartialR64.M027.CurlingFirstFactors.AtEnd L [2, 3, 2, 2, 2, 3] j) →
+      ∃ n, CurlingNumberPartial.k (CurlingNumberPartial.S L n) = 1
+'CurlingPartialBank.ReachesOneOfMissing232223Int.CurlingMissingTransition.reaches_one_of_missing_232223_int' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@CurlingPartialBank.ReachesOneOfMissing32223.CurlingMarkedCubes.high_power_at_mark : ∀ {α : Type u_1} (x : ℕ → α)
+  (mark : ℕ → Prop) (N B : ℕ),
+  (∀ (M : ℕ), ∃ n ≥ M, mark n) →
+    (∀ n ≥ N, mark n → ∃ p, CurlingPartialR64.M001.CurlingNumberPartial.IsPow x n p 3) →
+      (∀ (n p : ℕ), mark n → CurlingPartialR64.M001.CurlingNumberPartial.IsPow x n p 3 → mark (n - p)) →
+        ∃ n p, N ≤ n ∧ mark n ∧ CurlingPartialR64.M001.CurlingNumberPartial.IsPow x n p (B + 3)
+'CurlingPartialBank.ReachesOneOfMissing32223.CurlingMarkedCubes.high_power_at_mark' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialBank.ReachesOneOfMissing32223.CurlingMissingTransition.reaches_one_of_missing_32223 : ∀ (L : List ℤ),
+  L ≠ [] →
+    (∀ x ∈ L, x = 2 ∨ x = 3) →
+      (¬∃ j, CurlingPartialR64.M027.CurlingFirstFactors.AtEnd L [3, 2, 2, 2, 3] j) →
+        ∃ n, CurlingNumberPartial.k (CurlingNumberPartial.S L n) = 1
+'CurlingPartialBank.ReachesOneOfMissing32223.CurlingMissingTransition.reaches_one_of_missing_32223' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialBank.ReachesOneOfMissing32223.CurlingMissingTransition.recurrent_three_twos_then_three : ∀ (L : List ℤ),
+  L ≠ [] →
+    (∀ (n : ℕ), CurlingNumberPartial.k (CurlingNumberPartial.S L n) ≠ 1) →
+      ∀ (B : ℕ),
+        ∃ t ≥ B,
+          (∀ j < 3, CurlingNumberPartial.k (CurlingNumberPartial.S L (t + j)) = 2) ∧
+            CurlingNumberPartial.k (CurlingNumberPartial.S L (t + 3)) = 3
+'CurlingPartialBank.ReachesOneOfMissing32223.CurlingMissingTransition.recurrent_three_twos_then_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialBank.ReachesOneOfMissing32223.CurlingMissingTransition.two_at_mark : ∀ (L : List ℤ),
+  L ≠ [] →
+    (∀ (n : ℕ), CurlingNumberPartial.k (CurlingNumberPartial.S L n) ≠ 1) →
+      ∀ (mark : ℕ → Prop),
+        (∀ (M : ℕ), ∃ n ≥ M, mark n) →
+          (∀ (n p : ℕ),
+              mark n →
+                CurlingPartialR64.M001.CurlingNumberPartial.IsPow
+                    (CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word L) n p 3 →
+                  mark (n - p)) →
+            ∀ (B : ℕ), ∃ t ≥ B, mark (L.length + t) ∧ CurlingNumberPartial.k (CurlingNumberPartial.S L t) = 2
+'CurlingPartialBank.ReachesOneOfMissing32223.CurlingMissingTransition.two_at_mark' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@CurlingPartialBank.ReachesOneOfMissingThreeTwosThenThree.CurlingMarkedCubes.high_power_at_mark : ∀ {α : Type u_1}
+  (x : ℕ → α) (mark : ℕ → Prop) (N B : ℕ),
+  (∀ (M : ℕ), ∃ n ≥ M, mark n) →
+    (∀ n ≥ N, mark n → ∃ p, CurlingPartialR64.M001.CurlingNumberPartial.IsPow x n p 3) →
+      (∀ (n p : ℕ), mark n → CurlingPartialR64.M001.CurlingNumberPartial.IsPow x n p 3 → mark (n - p)) →
+        ∃ n p, N ≤ n ∧ mark n ∧ CurlingPartialR64.M001.CurlingNumberPartial.IsPow x n p (B + 3)
+'CurlingPartialBank.ReachesOneOfMissingThreeTwosThenThree.CurlingMarkedCubes.high_power_at_mark' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialBank.ReachesOneOfMissingThreeTwosThenThree.CurlingMissingTransition.reaches_one_of_missing_three_twos_then_three : ∀
+  (L : List ℤ),
+  L ≠ [] →
+    (¬∃ a, a + 3 < L.length ∧ (∀ j < 3, L[a + j]? = some 2) ∧ L[a + 3]? = some 3) →
+      ∃ t, CurlingNumberPartial.k (CurlingNumberPartial.S L t) = 1
+'CurlingPartialBank.ReachesOneOfMissingThreeTwosThenThree.CurlingMissingTransition.reaches_one_of_missing_three_twos_then_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialBank.ReachesOneOfMissingThreeTwosThenThree.CurlingMissingTransition.recurrent_three_twos_then_three : ∀
+  (L : List ℤ),
+  L ≠ [] →
+    (∀ (n : ℕ), CurlingNumberPartial.k (CurlingNumberPartial.S L n) ≠ 1) →
+      ∀ (B : ℕ),
+        ∃ t ≥ B,
+          (∀ j < 3, CurlingNumberPartial.k (CurlingNumberPartial.S L (t + j)) = 2) ∧
+            CurlingNumberPartial.k (CurlingNumberPartial.S L (t + 3)) = 3
+'CurlingPartialBank.ReachesOneOfMissingThreeTwosThenThree.CurlingMissingTransition.recurrent_three_twos_then_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialBank.ReachesOneOfMissingThreeTwosThenThree.CurlingMissingTransition.seed_contains_three_twos_then_three : ∀
+  (L : List ℤ),
+  L ≠ [] →
+    (∀ (n : ℕ), CurlingNumberPartial.k (CurlingNumberPartial.S L n) ≠ 1) →
+      ∃ a, a + 3 < L.length ∧ (∀ j < 3, L[a + j]? = some 2) ∧ L[a + 3]? = some 3
+'CurlingPartialBank.ReachesOneOfMissingThreeTwosThenThree.CurlingMissingTransition.seed_contains_three_twos_then_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialBank.ReachesOneOfMissingThreeTwosThenThree.CurlingMissingTransition.two_at_mark : ∀ (L : List ℤ),
+  L ≠ [] →
+    (∀ (n : ℕ), CurlingNumberPartial.k (CurlingNumberPartial.S L n) ≠ 1) →
+      ∀ (mark : ℕ → Prop),
+        (∀ (M : ℕ), ∃ n ≥ M, mark n) →
+          (∀ (n p : ℕ),
+              mark n →
+                CurlingPartialR64.M001.CurlingNumberPartial.IsPow
+                    (CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word L) n p 3 →
+                  mark (n - p)) →
+            ∀ (B : ℕ), ∃ t ≥ B, mark (L.length + t) ∧ CurlingNumberPartial.k (CurlingNumberPartial.S L t) = 2
+'CurlingPartialBank.ReachesOneOfMissingThreeTwosThenThree.CurlingMissingTransition.two_at_mark' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialBank.ReachesOneOfNoAdjacentTwoThree.CurlingMissingTransition.reaches_one_of_no_adjacent_two_three : ∀
+  (L : List ℤ),
+  L ≠ [] →
+    (∀ (j : ℕ), L[j]? = some 2 → L[j + 1]? ≠ some 3) → ∃ n, CurlingNumberPartial.k (CurlingNumberPartial.S L n) = 1
+'CurlingPartialBank.ReachesOneOfNoAdjacentTwoThree.CurlingMissingTransition.reaches_one_of_no_adjacent_two_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialBank.Recurrent2223222.CurlingMissingTransition.recurrent_2223222 : ∀ (L : List ℤ),
+  L ≠ [] →
+    (∀ (n : ℕ), CurlingNumberPartial.k (CurlingNumberPartial.S L n) ≠ 1) →
+      CurlingPartialBank.Recurrent2223222.CurlingMissingTransition.OftenEnds L [2, 2, 2, 3, 2, 2, 2]
+'CurlingPartialBank.Recurrent2223222.CurlingMissingTransition.recurrent_2223222' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialBank.Recurrent222322232.CurlingMissingTransition.recurrent_222322232 : ∀ (L : List ℤ),
+  L ≠ [] →
+    (∀ (n : ℕ), CurlingNumberPartial.k (CurlingNumberPartial.S L n) ≠ 1) →
+      CurlingPartialBank.Recurrent222322232.CurlingMissingTransition.OftenEnds L [2, 3, 2, 2, 2, 3, 2, 2, 2]
+'CurlingPartialBank.Recurrent222322232.CurlingMissingTransition.recurrent_222322232' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingNumberPartial.S_getElem?_word : ∀ (L : List ℤ) (m i : ℕ),
+  i < (CurlingNumberPartial.S L m).length → (CurlingNumberPartial.S L m)[i]? = some (CurlingNumberPartial.word L i)
+'CurlingNumberPartial.S_getElem?_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+CurlingNumberPartial.chain_promotedWord_eq : ∀ (a n : ℕ),
+  CurlingPartialR69.M023.CurlingExcursion.promotedWord a n = CurlingNumberPartial.promotedWord a n
+'CurlingNumberPartial.chain_promotedWord_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+CurlingNumberPartial.chain_word_eq : ∀ (L : List ℤ),
+  CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word L = CurlingNumberPartial.word L
+'CurlingNumberPartial.chain_word_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+@CurlingNumberPartial.infix_of_atEnd : ∀ {W M : List ℤ} {j : ℕ},
+  CurlingPartialR64.M027.CurlingFirstFactors.AtEnd W M j → M <:+: W
+'CurlingNumberPartial.infix_of_atEnd' depends on axioms: [propext, Quot.sound]
+@CurlingNumberPartial.infix_of_getElem? : ∀ {L M : List ℤ} (a : ℕ), (∀ c < M.length, L[a + c]? = M[c]?) → M <:+: L
+'CurlingNumberPartial.infix_of_getElem?' depends on axioms: [propext, Quot.sound]
+CurlingNumberPartial.suffix_of_ends : ∀ (L R : List ℤ) (n : ℕ),
+  L.length ≤ n →
+    R.length ≤ n →
+      (∀ b < R.length, some (CurlingNumberPartial.word L (n - 1 - b)) = R[b]?) →
+        R.reverse <:+ CurlingNumberPartial.S L (n - L.length)
+'CurlingNumberPartial.suffix_of_ends' depends on axioms: [propext, Classical.choice, Quot.sound]
+CurlingNumberPartial.suffix_often : ∀ (L R : List ℤ),
+  (∀ (B : ℕ),
+      ∃ n ≥ B,
+        R.length ≤ n ∧
+          ∀ b < R.length, some (CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word L (n - 1 - b)) = R[b]?) →
+    ∀ (B : ℕ), ∃ t ≥ B, R.reverse <:+ CurlingNumberPartial.S L t
+'CurlingNumberPartial.suffix_often' depends on axioms: [propext, Classical.choice, Quot.sound]
+CurlingNumberPartial.S_length : ∀ (L : List ℤ) (n : ℕ), (CurlingNumberPartial.S L n).length = L.length + n
+'CurlingNumberPartial.S_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+@CurlingNumberPartial.S_ne_nil : ∀ {L : List ℤ}, L ≠ [] → ∀ (n : ℕ), CurlingNumberPartial.S L n ≠ []
+'CurlingNumberPartial.S_ne_nil' depends on axioms: [propext, Classical.choice, Quot.sound]
+CurlingNumberPartial.bddAbove_exponents : ∀ (L : List ℤ),
+  BddAbove {r | ∃ X Y, Y ≠ [] ∧ L = X ++ (List.replicate r Y).flatten}
+'CurlingNumberPartial.bddAbove_exponents' depends on axioms: [propext, Quot.sound]
+CurlingNumberPartial.curling_number_conjecture_singleton : ∀ (a : ℤ),
+  ∃ m, CurlingNumberPartial.k (CurlingNumberPartial.S [a] m) = 1
+'CurlingNumberPartial.curling_number_conjecture_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+@CurlingNumberPartial.exponent_le_length : ∀ {L X Y : List ℤ} {r : ℕ},
+  Y ≠ [] → L = X ++ (List.replicate r Y).flatten → r ≤ L.length
+'CurlingNumberPartial.exponent_le_length' depends on axioms: [propext, Quot.sound]
+@CurlingNumberPartial.k_attained : ∀ {L : List ℤ},
+  L ≠ [] → ∃ X Y, Y ≠ [] ∧ L = X ++ (List.replicate (CurlingNumberPartial.k L) Y).flatten
+'CurlingNumberPartial.k_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+CurlingNumberPartial.k_le_length : ∀ (L : List ℤ), CurlingNumberPartial.k L ≤ L.length
+'CurlingNumberPartial.k_le_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+CurlingNumberPartial.k_singleton : ∀ (a : ℤ), CurlingNumberPartial.k [a] = 1
+'CurlingNumberPartial.k_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+@CurlingNumberPartial.one_le_k : ∀ {L : List ℤ}, L ≠ [] → 1 ≤ CurlingNumberPartial.k L
+'CurlingNumberPartial.one_le_k' depends on axioms: [propext, Classical.choice, Quot.sound]
+@CurlingNumberPartial.binary_run_has_crossing_cube : ∀ {W : List ℤ} (j : ℕ),
+  (∀ i ≤ 41,
+      2 ≤ CurlingNumberPartial.k (CurlingNumberPartial.S W (j + i)) ∧
+        CurlingNumberPartial.k (CurlingNumberPartial.S W (j + i)) ≤ 3) →
+    ∃ i < 41,
+      CurlingNumberPartial.S W (j + i) = CurlingNumberPartial.S W j ++ CurlingNumberPartial.promotedWord 2 i ∧
+        max 2 (CurlingNumberPartial.k (CurlingNumberPartial.promotedWord 2 i)) = 2 ∧
+          CurlingNumberPartial.k (CurlingNumberPartial.S W (j + i)) = 3 ∧
+            ∀ (X Y : List ℤ),
+              Y ≠ [] → CurlingNumberPartial.S W (j + i) = X ++ (List.replicate 3 Y).flatten → i < 3 * Y.length
+'CurlingNumberPartial.binary_run_has_crossing_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+CurlingNumberPartial.curling_number_conjecture_of_no_consecutive_large_values : ∀ (S₀ : List ℤ),
+  S₀ ≠ [] → (∀ x ∈ S₀, 2 ≤ x → x + 1 ∉ S₀) → ∃ m, CurlingNumberPartial.k (CurlingNumberPartial.S S₀ m) = 1
+'CurlingNumberPartial.curling_number_conjecture_of_no_consecutive_large_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@CurlingNumberPartial.fourth_power_root_le_eighty_five : ∀ {W X Y : List ℤ} {n m : ℕ},
+  CurlingNumberPartial.k (CurlingNumberPartial.S W n) < 3 →
+    n < m →
+      (∀ (j : ℕ), n < j → j ≤ m → CurlingNumberPartial.k (CurlingNumberPartial.S W j) ≤ 4) →
+        CurlingNumberPartial.S W m = X ++ (List.replicate 4 Y).flatten → Y.length ≤ 85
+'CurlingNumberPartial.fourth_power_root_le_eighty_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+CurlingNumberPartial.high_excursions_agree : ∀ (A B : List ℤ) (n m a t : ℕ),
+  1 ≤ a →
+    CurlingNumberPartial.k (CurlingNumberPartial.S A n) < a →
+      CurlingNumberPartial.k (CurlingNumberPartial.S B m) < a →
+        (∀ i < t, a ≤ CurlingNumberPartial.k (CurlingNumberPartial.S A (n + 1 + i))) →
+          (∀ i < t, a ≤ CurlingNumberPartial.k (CurlingNumberPartial.S B (m + 1 + i))) →
+            ∀ i < t,
+              CurlingNumberPartial.k (CurlingNumberPartial.S A (n + 1 + i)) =
+                CurlingNumberPartial.k (CurlingNumberPartial.S B (m + 1 + i))
+'CurlingNumberPartial.high_excursions_agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+@CurlingNumberPartial.reaches_one_after_cube_record_iff : ∀ {L : List ℤ} {m p B : ℕ},
+  L ≠ [] →
+    L.length ≤ B →
+      B < p →
+        p ≤ m →
+          CurlingNumberPartial.IsPow (CurlingNumberPartial.word L) (L.length + m) p 3 →
+            (∀ (r : ℕ), CurlingNumberPartial.IsPow (CurlingNumberPartial.word L) (L.length + m) r 3 → p ≤ r) →
+              (∀ j < m,
+                  (∃ s, CurlingNumberPartial.IsPow (CurlingNumberPartial.word L) (L.length + j) s 3) →
+                    ∃ s ≤ B, CurlingNumberPartial.IsPow (CurlingNumberPartial.word L) (L.length + j) s 3) →
+                CurlingNumberPartial.k (CurlingNumberPartial.S L m) = 3 →
+                  CurlingNumberPartial.k (CurlingNumberPartial.S L (m - p)) = 2 →
+                    (CurlingNumberPartial.k (CurlingNumberPartial.S L (m + 1)) = 1 ↔
+                      CurlingNumberPartial.k
+                          (List.drop ((CurlingNumberPartial.S L (m + 1)).length - 2 * p)
+                            (CurlingNumberPartial.S L (m + 1))) =
+                        1)
+'CurlingNumberPartial.reaches_one_after_cube_record_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+@CurlingNumberPartial.reaches_one_from_record_root : ∀ {L A Y : List ℤ} {m p B t : ℕ},
+  L ≠ [] →
+    L.length ≤ B →
+      B < p →
+        CurlingNumberPartial.k (CurlingNumberPartial.S L m) = 3 →
+          (∀ (r : ℕ), CurlingNumberPartial.IsPow (CurlingNumberPartial.word L) (L.length + m) r 3 → p ≤ r) →
+            (∀ j < m,
+                (∃ s, CurlingNumberPartial.IsPow (CurlingNumberPartial.word L) (L.length + j) s 3) →
+                  ∃ s ≤ B, CurlingNumberPartial.IsPow (CurlingNumberPartial.word L) (L.length + j) s 3) →
+              Y.length = p →
+                CurlingNumberPartial.S L m = A ++ (List.replicate 3 Y).flatten →
+                  t + 6 * B ≤ 3 * p + 2 →
+                    CurlingNumberPartial.k (CurlingNumberPartial.S (List.replicate 3 Y).flatten t) = 1 →
+                      CurlingNumberPartial.k (CurlingNumberPartial.S L (m + t)) = 1
+'CurlingNumberPartial.reaches_one_from_record_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+CurlingNumberPartial.reaches_one_of_bounded_exact_three_periods : ∀ (L : List ℤ),
+  L ≠ [] →
+    ∀ (N P : ℕ),
+      (∀ n ≥ N,
+          CurlingNumberPartial.k (CurlingNumberPartial.S L n) = 3 →
+            (∀ t < n, CurlingNumberPartial.k (CurlingNumberPartial.S L t) ≠ 1) →
+              ∃ Y, Y ≠ [] ∧ Y.length ≤ P ∧ Y ++ Y ++ Y <:+ CurlingNumberPartial.S L n) →
+        ∃ n, CurlingNumberPartial.k (CurlingNumberPartial.S L n) = 1
+'CurlingNumberPartial.reaches_one_of_bounded_exact_three_periods' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingNumberPartial.reaches_one_of_eventual_squares_thirteen : ∀ (L : List ℤ),
+  L ≠ [] →
+    (∃ B,
+        ∀ t ≥ B,
+          (∀ i ≤ t, CurlingNumberPartial.k (CurlingNumberPartial.S L i) ≠ 1) →
+            ∃ Q, Q ≠ [] ∧ Q.length ≤ 13 ∧ Q ++ Q <:+ CurlingNumberPartial.S L t) →
+      ∃ t, CurlingNumberPartial.k (CurlingNumberPartial.S L t) = 1
+'CurlingNumberPartial.reaches_one_of_eventual_squares_thirteen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingNumberPartial.reaches_one_of_missing_232223_int : ∀ (L : List ℤ),
+  L ≠ [] → ¬[2, 3, 2, 2, 2, 3] <:+: L → ∃ n, CurlingNumberPartial.k (CurlingNumberPartial.S L n) = 1
+'CurlingNumberPartial.reaches_one_of_missing_232223_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+CurlingNumberPartial.reaches_one_of_missing_32223 : ∀ (L : List ℤ),
+  L ≠ [] →
+    (∀ x ∈ L, x = 2 ∨ x = 3) → ¬[3, 2, 2, 2, 3] <:+: L → ∃ n, CurlingNumberPartial.k (CurlingNumberPartial.S L n) = 1
+'CurlingNumberPartial.reaches_one_of_missing_32223' depends on axioms: [propext, Classical.choice, Quot.sound]
+CurlingNumberPartial.reaches_one_of_missing_three_twos_then_three : ∀ (L : List ℤ),
+  L ≠ [] → ¬[2, 2, 2, 3] <:+: L → ∃ t, CurlingNumberPartial.k (CurlingNumberPartial.S L t) = 1
+'CurlingNumberPartial.reaches_one_of_missing_three_twos_then_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingNumberPartial.reaches_one_of_no_adjacent_two_three : ∀ (L : List ℤ),
+  L ≠ [] → ¬[2, 3] <:+: L → ∃ n, CurlingNumberPartial.k (CurlingNumberPartial.S L n) = 1
+'CurlingNumberPartial.reaches_one_of_no_adjacent_two_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+CurlingNumberPartial.recurrent_2223222 : ∀ (L : List ℤ),
+  L ≠ [] →
+    (∀ (n : ℕ), CurlingNumberPartial.k (CurlingNumberPartial.S L n) ≠ 1) →
+      ∀ (B : ℕ), ∃ t ≥ B, [2, 2, 2, 3, 2, 2, 2] <:+ CurlingNumberPartial.S L t
+'CurlingNumberPartial.recurrent_2223222' depends on axioms: [propext, Classical.choice, Quot.sound]
+CurlingNumberPartial.recurrent_222322232 : ∀ (L : List ℤ),
+  L ≠ [] →
+    (∀ (n : ℕ), CurlingNumberPartial.k (CurlingNumberPartial.S L n) ≠ 1) →
+      ∀ (B : ℕ), ∃ t ≥ B, [2, 2, 2, 3, 2, 2, 2, 3, 2] <:+ CurlingNumberPartial.S L t
+'CurlingNumberPartial.recurrent_222322232' depends on axioms: [propext, Classical.choice, Quot.sound]
+@CurlingNumberPartial.IsPow.le : ∀ {α : Type u_1} {x : ℕ → α} {n p m : ℕ},
+  1 ≤ m → CurlingNumberPartial.IsPow x n p m → p ≤ n
+'CurlingNumberPartial.IsPow.le' depends on axioms: [propext, Classical.choice, Quot.sound]
+CurlingNumberPartial.S_eq_take_of_orbit : ∀ (L T : List ℤ) (N : ℕ),
+  List.take L.length T = L →
+    L.length + N ≤ T.length →
+      (∀ i < N, ↑(CurlingNumberPartial.k (List.take (L.length + i) T)) = T.getD (L.length + i) 0) →
+        ∀ i ≤ N, CurlingNumberPartial.S L i = List.take (L.length + i) T
+'CurlingNumberPartial.S_eq_take_of_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+@CurlingNumberPartial.isPow_congr : ∀ {α : Type u_1} {x y : ℕ → α} {n p m : ℕ},
+  (∀ i < n, x i = y i) → (CurlingNumberPartial.IsPow x n p m ↔ CurlingNumberPartial.IsPow y n p m)
+'CurlingNumberPartial.isPow_congr' depends on axioms: [propext, Quot.sound]
+CurlingNumberPartial.k_S_of_orbit : ∀ (L T : List ℤ) (N : ℕ),
+  List.take L.length T = L →
+    L.length + N ≤ T.length →
+      (∀ i < N, ↑(CurlingNumberPartial.k (List.take (L.length + i) T)) = T.getD (L.length + i) 0) →
+        ∀ i < N, ↑(CurlingNumberPartial.k (CurlingNumberPartial.S L i)) = T.getD (L.length + i) 0
+'CurlingNumberPartial.k_S_of_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+CurlingNumberPartial.word_of_orbit : ∀ (L T : List ℤ) (N : ℕ),
+  List.take L.length T = L →
+    L.length + N ≤ T.length →
+      (∀ i < N, ↑(CurlingNumberPartial.k (List.take (L.length + i) T)) = T.getD (L.length + i) 0) →
+        ∀ (i : ℕ), i + 1 ≤ N → CurlingNumberPartial.word L i = T.getD i 0
+'CurlingNumberPartial.word_of_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+@CurlingPartialR64.M001.CurlingNumberPartial.cube_step : ∀ {α : Type u_1} {x : ℕ → α} {n q r : ℕ},
+  CurlingPartialR64.M001.CurlingNumberPartial.IsPow x n q 3 →
+    (∀ (s : ℕ), CurlingPartialR64.M001.CurlingNumberPartial.IsPow x n s 3 → q ≤ s) →
+      CurlingPartialR64.M001.CurlingNumberPartial.IsPow x (n - q) r 3 → q ≤ r
+'CurlingPartialR64.M001.CurlingNumberPartial.cube_step' depends on axioms: [propext, Quot.sound]
+@CurlingPartialR64.M001.CurlingNumberPartial.exists_high_pow : ∀ {α : Type u_1} {x : ℕ → α} {N : ℕ},
+  (∀ (n : ℕ), N ≤ n → ∃ p, CurlingPartialR64.M001.CurlingNumberPartial.IsPow x n p 3) →
+    ∀ (B : ℕ), ∃ n p, N ≤ n ∧ CurlingPartialR64.M001.CurlingNumberPartial.IsPow x n p (B + 3)
+'CurlingPartialR64.M001.CurlingNumberPartial.exists_high_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+@CurlingPartialR64.M001.CurlingNumberPartial.pow_of_chain : ∀ {α : Type u_1} {x : ℕ → α} {q : ℕ} (m n : ℕ),
+  (∀ i ≤ m, CurlingPartialR64.M001.CurlingNumberPartial.IsPow x (n - i * q) q 3) →
+    (m + 3) * q ≤ n → CurlingPartialR64.M001.CurlingNumberPartial.IsPow x n q (m + 3)
+'CurlingPartialR64.M001.CurlingNumberPartial.pow_of_chain' depends on axioms: [propext, Quot.sound]
+CurlingPartialR64.M002.CurlingNumberPartial.bounded_of_never_one : ∀ (L : List ℤ),
+  L ≠ [] →
+    (∀ (n : ℕ), CurlingNumberPartial.k (CurlingNumberPartial.S L n) ≠ 1) →
+      ∃ M, ∀ (n : ℕ), CurlingNumberPartial.k (CurlingNumberPartial.S L n) ≤ M
+'CurlingPartialR64.M002.CurlingNumberPartial.bounded_of_never_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialR64.M002.CurlingNumberPartial.k_one_after_absent_in_half : ∀ (P T : List ℤ) (a : ℤ),
+  P.length ≤ T.length → a ∉ T → CurlingNumberPartial.k (P ++ T ++ [a]) = 1
+'CurlingPartialR64.M002.CurlingNumberPartial.k_one_after_absent_in_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialR64.M002.CurlingNumberPartial.output_in_seed_of_never_one : ∀ (L : List ℤ),
+  (∀ (n : ℕ), CurlingNumberPartial.k (CurlingNumberPartial.S L n) ≠ 1) →
+    ∀ (n : ℕ), Int.ofNat (CurlingNumberPartial.k (CurlingNumberPartial.S L n)) ∈ L
+'CurlingPartialR64.M002.CurlingNumberPartial.output_in_seed_of_never_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialR64.M002.CurlingNumberPartial.previous_letter_of_repetition : ∀ (W : List ℤ) (a : ℤ),
+  2 ≤ CurlingNumberPartial.k (W ++ [a]) →
+    ∃ E Z, W = E ++ a :: Z ∧ CurlingNumberPartial.k (W ++ [a]) * (Z.length + 1) ≤ W.length + 1
+'CurlingPartialR64.M002.CurlingNumberPartial.previous_letter_of_repetition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@CurlingPartialR64.M004.CurlingNumberPartial.generated_power_letter_bound : ∀ {L X Y : List ℤ} {n r : ℕ},
+  CurlingNumberPartial.S L n = X ++ (List.replicate (r + 1) Y).flatten → Y.length ≤ n → ∀ a ∈ Y, ↑r ≤ a
+'CurlingPartialR64.M004.CurlingNumberPartial.generated_power_letter_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@CurlingPartialR64.M004.CurlingNumberPartial.late_power_letter_bound : ∀ {L X Y : List ℤ} {n r : ℕ},
+  L.length ≤ n → 1 ≤ r → CurlingNumberPartial.S L n = X ++ (List.replicate (r + 1) Y).flatten → ∀ a ∈ Y, ↑r ≤ a
+'CurlingPartialR64.M004.CurlingNumberPartial.late_power_letter_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialR64.M006.CurlingNumberPartial.CubePeriods.late_unbounded_ge_three_periods : ∀ (S₀ : List ℤ) (N M : ℕ),
+  (∀ n ≥ N, 2 ≤ CurlingNumberPartial.k (CurlingNumberPartial.S S₀ n)) →
+    (∀ n ≥ N, CurlingNumberPartial.k (CurlingNumberPartial.S S₀ n) ≤ M) →
+      ∀ (P : ℕ),
+        ∃ n ≥ N,
+          3 ≤ CurlingNumberPartial.k (CurlingNumberPartial.S S₀ n) ∧
+            ∀ (X Y : List ℤ),
+              Y ≠ [] →
+                CurlingNumberPartial.S S₀ n =
+                    X ++ (List.replicate (CurlingNumberPartial.k (CurlingNumberPartial.S S₀ n)) Y).flatten →
+                  P < Y.length
+'CurlingPartialR64.M006.CurlingNumberPartial.CubePeriods.late_unbounded_ge_three_periods' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialR64.M006.CurlingNumberPartial.CubePeriods.long_ge_three_period_in_finite_run : ∀ (S₀ : List ℤ) (M P : ℕ),
+  2 ≤ M →
+    (∀ n < M * P + (M + 1) * (M - 1) ^ (M * P) + 1,
+        2 ≤ CurlingNumberPartial.k (CurlingNumberPartial.S S₀ n) ∧
+          CurlingNumberPartial.k (CurlingNumberPartial.S S₀ n) ≤ M) →
+      ∃ n < M * P + (M + 1) * (M - 1) ^ (M * P) + 1,
+        3 ≤ CurlingNumberPartial.k (CurlingNumberPartial.S S₀ n) ∧
+          ∀ (X Y : List ℤ),
+            Y ≠ [] →
+              CurlingNumberPartial.S S₀ n =
+                  X ++ (List.replicate (CurlingNumberPartial.k (CurlingNumberPartial.S S₀ n)) Y).flatten →
+                P < Y.length
+'CurlingPartialR64.M006.CurlingNumberPartial.CubePeriods.long_ge_three_period_in_finite_run' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialR64.M006.CurlingNumberPartial.CubePeriods.unbounded_ge_three_periods : ∀ (S₀ : List ℤ) (M : ℕ),
+  (∀ (n : ℕ), 2 ≤ CurlingNumberPartial.k (CurlingNumberPartial.S S₀ n)) →
+    (∀ (n : ℕ), CurlingNumberPartial.k (CurlingNumberPartial.S S₀ n) ≤ M) →
+      ∀ (P : ℕ),
+        ∃ n,
+          3 ≤ CurlingNumberPartial.k (CurlingNumberPartial.S S₀ n) ∧
+            ∀ (X Y : List ℤ),
+              Y ≠ [] →
+                CurlingNumberPartial.S S₀ n =
+                    X ++ (List.replicate (CurlingNumberPartial.k (CurlingNumberPartial.S S₀ n)) Y).flatten →
+                  P < Y.length
+'CurlingPartialR64.M006.CurlingNumberPartial.CubePeriods.unbounded_ge_three_periods' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialR64.M007.CurlingNumberPartial.S_getElem?_generated : ∀ (L : List ℤ) {n t : ℕ},
+  t < n →
+    (CurlingNumberPartial.S L n)[L.length + t]? = some (Int.ofNat (CurlingNumberPartial.k (CurlingNumberPartial.S L t)))
+'CurlingPartialR64.M007.CurlingNumberPartial.S_getElem?_generated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialR64.M007.CurlingNumberPartial.rotate_power_append : ∀ (U V : List ℤ) (r : ℕ),
+  (List.replicate r (U ++ V)).flatten ++ U = U ++ (List.replicate r (V ++ U)).flatten
+'CurlingPartialR64.M007.CurlingNumberPartial.rotate_power_append' depends on axioms: [propext]
+@CurlingPartialR64.M007.CurlingNumberPartial.two_three_rise_after_three_twos : ∀ {T₀ : List ℤ},
+  (∀ (n : ℕ),
+      CurlingNumberPartial.k (CurlingNumberPartial.S T₀ n) = 2 ∨
+        CurlingNumberPartial.k (CurlingNumberPartial.S T₀ n) = 3) →
+    ∀ {n : ℕ},
+      CurlingNumberPartial.k (CurlingNumberPartial.S T₀ n) = 2 →
+        CurlingNumberPartial.k (CurlingNumberPartial.S T₀ (n + 1)) = 2 →
+          CurlingNumberPartial.k (CurlingNumberPartial.S T₀ (n + 2)) = 2 →
+            CurlingNumberPartial.k (CurlingNumberPartial.S T₀ (n + 3)) = 3
+'CurlingPartialR64.M007.CurlingNumberPartial.two_three_rise_after_three_twos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@CurlingPartialR64.M008.CurlingNumberPartial.RecordBreak.mismatch_period_gap : ∀ {α : Type u_1} {x : ℕ → α}
+  {n p q a b : ℕ},
+  CurlingPartialR64.M001.CurlingNumberPartial.IsPow x n p (a + 1) →
+    CurlingPartialR64.M001.CurlingNumberPartial.IsPow x (n + 1) q (b + 1) →
+      x n ≠ x (n - p) → 0 < b → b * q ≤ p ∨ a * p < q
+'CurlingPartialR64.M008.CurlingNumberPartial.RecordBreak.mismatch_period_gap' depends on axioms: [propext, Quot.sound]
+@CurlingPartialR64.M008.CurlingNumberPartial.RecordBreak.record_forces_smaller_square : ∀ {α : Type u_1} {x : ℕ → α}
+  {n p q seed : ℕ},
+  seed ≤ p →
+    CurlingPartialR64.M001.CurlingNumberPartial.IsPow x n p 3 →
+      (∀ (r : ℕ), CurlingPartialR64.M001.CurlingNumberPartial.IsPow x n r 3 → p ≤ r) →
+        (∀ (j : ℕ), seed ≤ j → j < n → x j = x n → ∃ r < p, CurlingPartialR64.M001.CurlingNumberPartial.IsPow x j r 3) →
+          x n ≠ x (n - p) → CurlingPartialR64.M001.CurlingNumberPartial.IsPow x (n + 1) q 2 → q < p
+'CurlingPartialR64.M008.CurlingNumberPartial.RecordBreak.record_forces_smaller_square' depends on axioms: [propext,
+ Quot.sound]
+@CurlingPartialR64.M008.CurlingNumberPartial.RecordBreak.square_period_after_broken_cube : ∀ {α : Type u_1} {x : ℕ → α}
+  {n p q : ℕ},
+  CurlingPartialR64.M001.CurlingNumberPartial.IsPow x n p 3 →
+    CurlingPartialR64.M001.CurlingNumberPartial.IsPow x (n + 1) q 2 → x n ≠ x (n - p) → q < p ∨ 2 * p < q
+'CurlingPartialR64.M008.CurlingNumberPartial.RecordBreak.square_period_after_broken_cube' depends on axioms: [propext,
+ Quot.sound]
+@CurlingPartialR64.M008.CurlingNumberPartial.RecordBreak.transfer_earlier_cube : ∀ {α : Type u_1} {x : ℕ → α}
+  {n p q r : ℕ},
+  CurlingPartialR64.M001.CurlingNumberPartial.IsPow x n p 3 →
+    CurlingPartialR64.M001.CurlingNumberPartial.IsPow x (n + 1) q 2 →
+      2 * p < q →
+        r ≤ p →
+          CurlingPartialR64.M001.CurlingNumberPartial.IsPow x (n - q) r 3 →
+            CurlingPartialR64.M001.CurlingNumberPartial.IsPow x n r 3
+'CurlingPartialR64.M008.CurlingNumberPartial.RecordBreak.transfer_earlier_cube' depends on axioms: [propext, Quot.sound]
+@CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.binary_record_next_window : ∀ {L : List ℤ} {m p B : ℕ},
+  L ≠ [] →
+    L.length ≤ B →
+      B < p →
+        p ≤ m →
+          CurlingPartialR64.M001.CurlingNumberPartial.IsPow
+              (CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word L) (L.length + m) p 3 →
+            (∀ (r : ℕ),
+                CurlingPartialR64.M001.CurlingNumberPartial.IsPow
+                    (CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word L) (L.length + m) r 3 →
+                  p ≤ r) →
+              (∀ j < m,
+                  (∃ s,
+                      CurlingPartialR64.M001.CurlingNumberPartial.IsPow
+                        (CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word L) (L.length + j) s 3) →
+                    ∃ s ≤ B,
+                      CurlingPartialR64.M001.CurlingNumberPartial.IsPow
+                        (CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word L) (L.length + j) s 3) →
+                CurlingNumberPartial.k (CurlingNumberPartial.S L m) = 3 →
+                  CurlingNumberPartial.k (CurlingNumberPartial.S L (m - p)) = 2 →
+                    have W := CurlingNumberPartial.S L (m + 1);
+                    CurlingNumberPartial.k W = CurlingNumberPartial.k (List.drop (W.length - 2 * p) W)
+'CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.binary_record_next_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.orbit_power_of_suffix : ∀ {L X Y : List ℤ} {m r : ℕ},
+  Y ≠ [] →
+    CurlingNumberPartial.S L m = X ++ (List.replicate r Y).flatten →
+      0 < r →
+        CurlingPartialR64.M001.CurlingNumberPartial.IsPow
+          (CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word L) (L.length + m) Y.length r
+'CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.orbit_power_of_suffix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word_generated : ∀ (L : List ℤ) (j : ℕ),
+  CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word L (L.length + j) =
+    Int.ofNat (CurlingNumberPartial.k (CurlingNumberPartial.S L j))
+'CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word_generated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@CurlingPartialR64.M014.CurlingNumberPartial.RecordFuture.future_period_span : ∀ {α : Type u_1} {x : ℕ → α}
+  {seed n p B q b t : ℕ},
+  seed ≤ B →
+    B < p →
+      0 < t →
+        (∀ (r : ℕ), CurlingPartialR64.M001.CurlingNumberPartial.IsPow x n r 3 → p ≤ r) →
+          (∀ (i : ℕ),
+              seed ≤ i → i < n → x i = x n → ∃ r ≤ B, CurlingPartialR64.M001.CurlingNumberPartial.IsPow x i r 3) →
+            CurlingPartialR64.M001.CurlingNumberPartial.IsPow x (n + t) q (b + 1) → b * q < t + 3 * B
+'CurlingPartialR64.M014.CurlingNumberPartial.RecordFuture.future_period_span' depends on axioms: [propext, Quot.sound]
+@CurlingPartialR64.M014.CurlingNumberPartial.RecordFuture.record_agrees_with_bare_cube : ∀ {L A Y : List ℤ}
+  {m p B t : ℕ},
+  L ≠ [] →
+    L.length ≤ B →
+      B < p →
+        CurlingNumberPartial.k (CurlingNumberPartial.S L m) = 3 →
+          (∀ (r : ℕ),
+              CurlingPartialR64.M001.CurlingNumberPartial.IsPow
+                  (CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word L) (L.length + m) r 3 →
+                p ≤ r) →
+            (∀ j < m,
+                (∃ s,
+                    CurlingPartialR64.M001.CurlingNumberPartial.IsPow
+                      (CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word L) (L.length + j) s 3) →
+                  ∃ s ≤ B,
+                    CurlingPartialR64.M001.CurlingNumberPartial.IsPow
+                      (CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word L) (L.length + j) s 3) →
+              Y.length = p →
+                CurlingNumberPartial.S L m = A ++ (List.replicate 3 Y).flatten →
+                  t + 6 * B ≤ 3 * p + 2 →
+                    have C := (List.replicate 3 Y).flatten;
+                    CurlingNumberPartial.S L (m + t) = A ++ CurlingNumberPartial.S C t ∧
+                      CurlingNumberPartial.k (CurlingNumberPartial.S L (m + t)) =
+                        CurlingNumberPartial.k (CurlingNumberPartial.S C t)
+'CurlingPartialR64.M014.CurlingNumberPartial.RecordFuture.record_agrees_with_bare_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@CurlingPartialR64.M014.CurlingNumberPartial.RecordFuture.record_future_suffix_bound : ∀ {L X Y : List ℤ}
+  {m p B b t : ℕ},
+  L ≠ [] →
+    L.length ≤ B →
+      B < p →
+        0 < t →
+          CurlingNumberPartial.k (CurlingNumberPartial.S L m) = 3 →
+            (∀ (r : ℕ),
+                CurlingPartialR64.M001.CurlingNumberPartial.IsPow
+                    (CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word L) (L.length + m) r 3 →
+                  p ≤ r) →
+              (∀ j < m,
+                  (∃ s,
+                      CurlingPartialR64.M001.CurlingNumberPartial.IsPow
+                        (CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word L) (L.length + j) s 3) →
+                    ∃ s ≤ B,
+                      CurlingPartialR64.M001.CurlingNumberPartial.IsPow
+                        (CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word L) (L.length + j) s 3) →
+                Y ≠ [] →
+                  CurlingNumberPartial.S L (m + t) = X ++ (List.replicate (b + 1) Y).flatten → b * Y.length < t + 3 * B
+'CurlingPartialR64.M014.CurlingNumberPartial.RecordFuture.record_future_suffix_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@CurlingPartialR64.M016.CurlingNumberPartial.HighChain.last_mem_of_suffix : ∀ {A Y P : List ℤ} {c : ℤ},
+  Y ≠ [] → P ++ [c] = A ++ Y → c ∈ Y
+'CurlingPartialR64.M016.CurlingNumberPartial.HighChain.last_mem_of_suffix' depends on axioms: [propext]
+CurlingPartialR64.M016.CurlingNumberPartial.HighChain.late_output_pred_ge : ∀ (L : List ℤ),
+  L ≠ [] →
+    ∀ {n r : ℕ},
+      L.length ≤ n + 1 →
+        1 ≤ r →
+          r + 1 ≤ CurlingNumberPartial.k (CurlingNumberPartial.S L (n + 1)) →
+            r ≤ CurlingNumberPartial.k (CurlingNumberPartial.S L n)
+'CurlingPartialR64.M016.CurlingNumberPartial.HighChain.late_output_pred_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialR64.M017.CurlingNumberPartial.Computable.flatten_replicate_length : ∀ (Y : List ℤ) (r : ℕ),
+  (List.replicate r Y).flatten.length = r * Y.length
+'CurlingPartialR64.M017.CurlingNumberPartial.Computable.flatten_replicate_length' depends on axioms: [propext]
+CurlingPartialR64.M017.CurlingNumberPartial.Computable.flatten_replicate_succ : ∀ (Y : List ℤ) (s : ℕ),
+  (List.replicate (s + 1) Y).flatten = (List.replicate s Y).flatten ++ Y
+'CurlingPartialR64.M017.CurlingNumberPartial.Computable.flatten_replicate_succ' depends on axioms: [propext]
+CurlingPartialR64.M017.CurlingNumberPartial.Computable.k_eq_kc : ∀ (L : List ℤ),
+  CurlingNumberPartial.k L = CurlingPartialR64.M017.CurlingNumberPartial.Computable.kc L
+'CurlingPartialR64.M017.CurlingNumberPartial.Computable.k_eq_kc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@CurlingPartialR64.M017.CurlingNumberPartial.Computable.repOK_of_witness : ∀ {L X Y : List ℤ} {r : ℕ},
+  Y ≠ [] → L = X ++ (List.replicate r Y).flatten → CurlingPartialR64.M017.CurlingNumberPartial.Computable.RepOK L r
+'CurlingPartialR64.M017.CurlingNumberPartial.Computable.repOK_of_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@CurlingPartialR64.M017.CurlingNumberPartial.Computable.witness_of_repOK : ∀ {L : List ℤ} {r : ℕ},
+  CurlingPartialR64.M017.CurlingNumberPartial.Computable.RepOK L r →
+    ∃ X Y, Y ≠ [] ∧ L = X ++ (List.replicate r Y).flatten
+'CurlingPartialR64.M017.CurlingNumberPartial.Computable.witness_of_repOK' depends on axioms: [propext, Quot.sound]
+@CurlingPartialR64.M019.CurlingFreshSuffix.span_of_fresh_tail : ∀ {W X Y : List ℤ} {d b t : ℕ},
+  CurlingPartialR64.M019.CurlingFreshSuffix.FreshTail W d →
+    Y ≠ [] → CurlingNumberPartial.S W t = X ++ (List.replicate (b + 1) Y).flatten → b * Y.length ≤ t + d
+'CurlingPartialR64.M019.CurlingFreshSuffix.span_of_fresh_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@CurlingPartialR64.M019.CurlingFreshSuffix.truncate_at_fresh_tail : ∀ {A T : List ℤ} {d t : ℕ},
+  CurlingPartialR64.M019.CurlingFreshSuffix.FreshTail (A ++ T) d →
+    T ≠ [] →
+      t + 2 * d ≤ T.length →
+        CurlingNumberPartial.S (A ++ T) t = A ++ CurlingNumberPartial.S T t ∧
+          CurlingNumberPartial.k (CurlingNumberPartial.S (A ++ T) t) =
+            CurlingNumberPartial.k (CurlingNumberPartial.S T t)
+'CurlingPartialR64.M019.CurlingFreshSuffix.truncate_at_fresh_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialR64.M022.CurlingNumberPartial.FastCurl.S_succ_reverse : ∀ (L : List ℤ) (n : ℕ),
+  (CurlingNumberPartial.S L (n + 1)).reverse =
+    Int.ofNat (CurlingNumberPartial.k (CurlingNumberPartial.S L n)) :: (CurlingNumberPartial.S L n).reverse
+'CurlingPartialR64.M022.CurlingNumberPartial.FastCurl.S_succ_reverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialR64.M022.CurlingNumberPartial.FastCurl.exists_one_of_reachR : ∀ (L : List ℤ) (fuel n : ℕ),
+  CurlingPartialR64.M022.CurlingNumberPartial.FastCurl.reachR (CurlingNumberPartial.S L n).reverse fuel = true →
+    ∃ m, CurlingNumberPartial.k (CurlingNumberPartial.S L m) = 1
+'CurlingPartialR64.M022.CurlingNumberPartial.FastCurl.exists_one_of_reachR' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@CurlingPartialR64.M022.CurlingNumberPartial.FastCurl.isRepR_of_witness : ∀ {L X Y : List ℤ} {r : ℕ},
+  Y ≠ [] →
+    1 ≤ r →
+      L = X ++ (List.replicate r Y).flatten →
+        CurlingPartialR64.M022.CurlingNumberPartial.FastCurl.isRepR L.reverse Y.length r = true
+'CurlingPartialR64.M022.CurlingNumberPartial.FastCurl.isRepR_of_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialR64.M022.CurlingNumberPartial.FastCurl.kR_eq : ∀ (R : List ℤ),
+  CurlingPartialR64.M022.CurlingNumberPartial.FastCurl.kR R = CurlingNumberPartial.k R.reverse
+'CurlingPartialR64.M022.CurlingNumberPartial.FastCurl.kR_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+@CurlingPartialR64.M022.CurlingNumberPartial.FastCurl.k_eq_of_certOK : ∀ {L : List ℤ} {c p : ℕ},
+  CurlingPartialR64.M022.CurlingNumberPartial.FastCurl.certOK L.reverse c p = true → CurlingNumberPartial.k L = c
+'CurlingPartialR64.M022.CurlingNumberPartial.FastCurl.k_eq_of_certOK' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialR64.M022.CurlingNumberPartial.FastCurl.reverse_flatten_replicate : ∀ (Z : List ℤ) (r : ℕ),
+  (List.replicate r Z).flatten.reverse = (List.replicate r Z.reverse).flatten
+'CurlingPartialR64.M022.CurlingNumberPartial.FastCurl.reverse_flatten_replicate' depends on axioms: [propext]
+@CurlingPartialR64.M022.CurlingNumberPartial.FastCurl.witness_of_isRepR : ∀ {R : List ℤ} {p r : ℕ},
+  CurlingPartialR64.M022.CurlingNumberPartial.FastCurl.isRepR R p r = true →
+    ∃ X Y, Y ≠ [] ∧ R.reverse = X ++ (List.replicate r Y).flatten
+'CurlingPartialR64.M022.CurlingNumberPartial.FastCurl.witness_of_isRepR' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialR64.M027.CurlingFirstFactors.factor_in_binary_seed : ∀ (L M : List ℤ) (depth : ℕ),
+  M ≠ [] →
+    CurlingPartialR64.M027.CurlingFirstFactors.forced depth (M.length - 1) M = true →
+      (∀ x ∈ L, x = 2 ∨ x = 3) →
+        (∀ (n : ℕ), CurlingNumberPartial.k (CurlingNumberPartial.S L n) ≠ 1) →
+          ∀ (n : ℕ),
+            (∃ j, CurlingPartialR64.M027.CurlingFirstFactors.AtEnd (CurlingNumberPartial.S L n) M j) →
+              ∃ j, CurlingPartialR64.M027.CurlingFirstFactors.AtEnd L M j
+'CurlingPartialR64.M027.CurlingFirstFactors.factor_in_binary_seed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialR64.M027.CurlingFirstFactors.forced_32223 : CurlingPartialR64.M027.CurlingFirstFactors.forced 9 4
+    [3, 2, 2, 2, 3] =
+  true
+'CurlingPartialR64.M027.CurlingFirstFactors.forced_32223' depends on axioms: [propext, Classical.choice, Quot.sound]
+CurlingPartialR64.M027.CurlingFirstFactors.forced_sound : ∀ (depth d : ℕ) (A T : List ℤ),
+  d < T.length →
+    CurlingPartialR64.M019.CurlingFreshSuffix.FreshTail (A ++ T) d →
+      (∀ x ∈ A, x = 2 ∨ x = 3) →
+        CurlingPartialR64.M027.CurlingFirstFactors.forced depth d T = true →
+          ∃ n, CurlingNumberPartial.k (CurlingNumberPartial.S (A ++ T) n) = 1
+'CurlingPartialR64.M027.CurlingFirstFactors.forced_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+@CurlingPartialR64.M030.CurlingNumberPartial.base_floorBlock : ∀ {m : ℕ},
+  2 ≤ m →
+    CurlingPartialR64.M030.CurlingNumberPartial.IsFloorBlock m
+      (CurlingPartialR64.M030.CurlingNumberPartial.floorSeq m (m + 2))
+      (CurlingPartialR64.M030.CurlingNumberPartial.floorSeq (m + 1) 1)
+'CurlingPartialR64.M030.CurlingNumberPartial.base_floorBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+@CurlingPartialR64.M030.CurlingNumberPartial.floorBlock_repeat : ∀ {m : ℕ} {B G : List ℤ},
+  2 ≤ m →
+    CurlingPartialR64.M030.CurlingNumberPartial.IsFloorBlock m B G →
+      CurlingPartialR64.M030.CurlingNumberPartial.floorSeq m ((m + 1) * B.length) = (List.replicate (m + 1) B).flatten
+'CurlingPartialR64.M030.CurlingNumberPartial.floorBlock_repeat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@CurlingPartialR64.M030.CurlingNumberPartial.floorSeq_embeds_next : ∀ {m : ℕ},
+  2 ≤ m →
+    ∀ (J : ℕ),
+      ∃ n A,
+        CurlingPartialR64.M030.CurlingNumberPartial.floorSeq m n =
+          A ++ CurlingPartialR64.M030.CurlingNumberPartial.floorSeq (m + 1) J
+'CurlingPartialR64.M030.CurlingNumberPartial.floorSeq_embeds_next' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@CurlingPartialR64.M030.CurlingNumberPartial.floorSeq_getElem? : ∀ {m j n : ℕ},
+  j < n →
+    (CurlingPartialR64.M030.CurlingNumberPartial.floorSeq m n)[j]? =
+      some (Int.ofNat (max m (CurlingNumberPartial.k (CurlingPartialR64.M030.CurlingNumberPartial.floorSeq m j))))
+'CurlingPartialR64.M030.CurlingNumberPartial.floorSeq_getElem?' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialR64.M030.CurlingNumberPartial.floorSeq_length : ∀ (m n : ℕ),
+  (CurlingPartialR64.M030.CurlingNumberPartial.floorSeq m n).length = n
+'CurlingPartialR64.M030.CurlingNumberPartial.floorSeq_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+@CurlingPartialR64.M030.CurlingNumberPartial.floorSeq_power_letter_bound : ∀ {m n r : ℕ} {X Y : List ℤ},
+  1 ≤ r →
+    Y ≠ [] →
+      CurlingPartialR64.M030.CurlingNumberPartial.floorSeq m n = X ++ (List.replicate (r + 1) Y).flatten →
+        ∀ a ∈ Y, Int.ofNat r ≤ a
+'CurlingPartialR64.M030.CurlingNumberPartial.floorSeq_power_letter_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@CurlingPartialR64.M030.CurlingNumberPartial.floorSeq_prefix : ∀ {m i j : ℕ},
+  i ≤ j →
+    ∃ T,
+      CurlingPartialR64.M030.CurlingNumberPartial.floorSeq m j =
+        CurlingPartialR64.M030.CurlingNumberPartial.floorSeq m i ++ T
+'CurlingPartialR64.M030.CurlingNumberPartial.floorSeq_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+@CurlingPartialR64.M030.CurlingNumberPartial.floorSeq_take : ∀ {m i j : ℕ},
+  i ≤ j →
+    List.take i (CurlingPartialR64.M030.CurlingNumberPartial.floorSeq m j) =
+      CurlingPartialR64.M030.CurlingNumberPartial.floorSeq m i
+'CurlingPartialR64.M030.CurlingNumberPartial.floorSeq_take' depends on axioms: [propext, Classical.choice, Quot.sound]
+@CurlingPartialR64.M030.CurlingNumberPartial.floorSeq_unbounded : ∀ {m : ℕ},
+  2 ≤ m → ∀ (K : ℕ), ∃ j, K < max m (CurlingNumberPartial.k (CurlingPartialR64.M030.CurlingNumberPartial.floorSeq m j))
+'CurlingPartialR64.M030.CurlingNumberPartial.floorSeq_unbounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialR64.M030.CurlingNumberPartial.floorSeq_unbounded_mem : ∀ (d m : ℕ),
+  m ≥ 2 → ∃ n, ∃ x ∈ CurlingPartialR64.M030.CurlingNumberPartial.floorSeq m n, Int.ofNat (m + d) ≤ x
+'CurlingPartialR64.M030.CurlingNumberPartial.floorSeq_unbounded_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialR64.M030.CurlingNumberPartial.floorSeq_zero_getElem? : ∀ (m : ℕ) {n : ℕ},
+  0 < n → (CurlingPartialR64.M030.CurlingNumberPartial.floorSeq m n)[0]? = some (Int.ofNat m)
+'CurlingPartialR64.M030.CurlingNumberPartial.floorSeq_zero_getElem?' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialR64.M030.CurlingNumberPartial.k_nil_eq_zero : CurlingNumberPartial.k [] = 0
+'CurlingPartialR64.M030.CurlingNumberPartial.k_nil_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+@CurlingPartialR64.M031.CurlingTwoPositions.max_k_cut_after_letter : ∀ {L P T : List ℤ} {a n : ℕ},
+  L.length ≤ n →
+    CurlingNumberPartial.S L n = P ++ [Int.ofNat a] ++ T →
+      max (a + 1) (CurlingNumberPartial.k (CurlingNumberPartial.S L n)) = max (a + 1) (CurlingNumberPartial.k T)
+'CurlingPartialR64.M031.CurlingTwoPositions.max_k_cut_after_letter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialR64.M032.CurlingNumberPartial.FloorRun.S_eq_append_runBlock : ∀ (L : List ℤ) (i t : ℕ),
+  CurlingNumberPartial.S L (i + t) =
+    CurlingNumberPartial.S L i ++ CurlingPartialR64.M032.CurlingNumberPartial.FloorRun.runBlock L i t
+'CurlingPartialR64.M032.CurlingNumberPartial.FloorRun.S_eq_append_runBlock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@CurlingPartialR64.M032.CurlingNumberPartial.FloorRun.late_high_run_eq_floorSeq : ∀ {L : List ℤ} {i a g : ℕ},
+  L.length ≤ i + 1 →
+    CurlingNumberPartial.k (CurlingNumberPartial.S L i) = a →
+      (∀ u < g, a + 1 ≤ CurlingNumberPartial.k (CurlingNumberPartial.S L (i + 1 + u))) →
+        CurlingPartialR64.M032.CurlingNumberPartial.FloorRun.runBlock L (i + 1) g =
+          CurlingPartialR64.M030.CurlingNumberPartial.floorSeq (a + 1) g
+'CurlingPartialR64.M032.CurlingNumberPartial.FloorRun.late_high_run_eq_floorSeq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@CurlingPartialR64.M032.CurlingNumberPartial.FloorRun.late_high_run_output_eq : ∀ {L : List ℤ} {i a g : ℕ},
+  L.length ≤ i + 1 →
+    CurlingNumberPartial.k (CurlingNumberPartial.S L i) = a →
+      (∀ u ≤ g, a + 1 ≤ CurlingNumberPartial.k (CurlingNumberPartial.S L (i + 1 + u))) →
+        CurlingNumberPartial.k (CurlingNumberPartial.S L (i + 1 + g)) =
+          max (a + 1) (CurlingNumberPartial.k (CurlingPartialR64.M030.CurlingNumberPartial.floorSeq (a + 1) g))
+'CurlingPartialR64.M032.CurlingNumberPartial.FloorRun.late_high_run_output_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@CurlingPartialR64.M032.CurlingNumberPartial.FloorRun.late_high_run_return_k_le : ∀ {L : List ℤ} {i a g : ℕ},
+  L.length ≤ i + 1 →
+    CurlingNumberPartial.k (CurlingNumberPartial.S L i) = a →
+      (∀ u < g, a + 1 ≤ CurlingNumberPartial.k (CurlingNumberPartial.S L (i + 1 + u))) →
+        CurlingNumberPartial.k (CurlingNumberPartial.S L (i + 1 + g)) ≤ a →
+          CurlingNumberPartial.k (CurlingPartialR64.M030.CurlingNumberPartial.floorSeq (a + 1) g) ≤ a
+'CurlingPartialR64.M032.CurlingNumberPartial.FloorRun.late_high_run_return_k_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialR64.M032.CurlingNumberPartial.FloorRun.late_return_uniform_bound : ∀ (a K : ℕ),
+  1 ≤ a →
+    ∃ G,
+      ∀ (L : List ℤ) (i : ℕ),
+        L.length ≤ i + 1 →
+          CurlingNumberPartial.k (CurlingNumberPartial.S L i) = a →
+            (∀ u ≤ G, CurlingNumberPartial.k (CurlingNumberPartial.S L (i + 1 + u)) ≤ K) →
+              ∃ u < G, CurlingNumberPartial.k (CurlingNumberPartial.S L (i + 1 + u)) ≤ a
+'CurlingPartialR64.M032.CurlingNumberPartial.FloorRun.late_return_uniform_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialR64.M032.CurlingNumberPartial.FloorRun.late_two_gap_structure : ∀ (K : ℕ),
+  ∃ G,
+    ∀ (L : List ℤ) (i : ℕ),
+      L.length ≤ i + 1 →
+        CurlingNumberPartial.k (CurlingNumberPartial.S L i) = 2 →
+          (∀ u ≤ G,
+              2 ≤ CurlingNumberPartial.k (CurlingNumberPartial.S L (i + 1 + u)) ∧
+                CurlingNumberPartial.k (CurlingNumberPartial.S L (i + 1 + u)) ≤ K) →
+            ∃ g < G,
+              CurlingNumberPartial.k (CurlingNumberPartial.S L (i + 1 + g)) = 2 ∧
+                CurlingPartialR64.M032.CurlingNumberPartial.FloorRun.runBlock L (i + 1) g =
+                    CurlingPartialR64.M030.CurlingNumberPartial.floorSeq 3 g ∧
+                  CurlingNumberPartial.k (CurlingPartialR64.M030.CurlingNumberPartial.floorSeq 3 g) ≤ 2
+'CurlingPartialR64.M032.CurlingNumberPartial.FloorRun.late_two_gap_structure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialR64.M032.CurlingNumberPartial.FloorRun.runBlock_length : ∀ (L : List ℤ) (i t : ℕ),
+  (CurlingPartialR64.M032.CurlingNumberPartial.FloorRun.runBlock L i t).length = t
+'CurlingPartialR64.M032.CurlingNumberPartial.FloorRun.runBlock_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialR64.M034.CurlingNumberPartial.GlueReplay.suffix_k_le : ∀ (A T : List ℤ),
+  CurlingNumberPartial.k T ≤ CurlingNumberPartial.k (A ++ T)
+'CurlingPartialR64.M034.CurlingNumberPartial.GlueReplay.suffix_k_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@CurlingPartialR64.M036.CurlingRecurrence.CurlingMarkedCubes.high_power_at_mark : ∀ {α : Type u_1} (x : ℕ → α)
+  (mark : ℕ → Prop) (N B : ℕ),
+  (∀ (M : ℕ), ∃ n ≥ M, mark n) →
+    (∀ n ≥ N, mark n → ∃ p, CurlingPartialR64.M001.CurlingNumberPartial.IsPow x n p 3) →
+      (∀ (n p : ℕ), mark n → CurlingPartialR64.M001.CurlingNumberPartial.IsPow x n p 3 → mark (n - p)) →
+        ∃ n p, N ≤ n ∧ mark n ∧ CurlingPartialR64.M001.CurlingNumberPartial.IsPow x n p (B + 3)
+'CurlingPartialR64.M036.CurlingRecurrence.CurlingMarkedCubes.high_power_at_mark' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialR64.M036.CurlingRecurrence.CurlingMissingTransition.recurrent_2223222 : ∀ (L : List ℤ),
+  L ≠ [] →
+    (∀ (n : ℕ), CurlingNumberPartial.k (CurlingNumberPartial.S L n) ≠ 1) →
+      CurlingPartialR64.M036.CurlingRecurrence.CurlingMissingTransition.OftenEnds L [2, 2, 2, 3, 2, 2, 2]
+'CurlingPartialR64.M036.CurlingRecurrence.CurlingMissingTransition.recurrent_2223222' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialR64.M036.CurlingRecurrence.CurlingMissingTransition.recurrent_222322232 : ∀ (L : List ℤ),
+  L ≠ [] →
+    (∀ (n : ℕ), CurlingNumberPartial.k (CurlingNumberPartial.S L n) ≠ 1) →
+      CurlingPartialR64.M036.CurlingRecurrence.CurlingMissingTransition.OftenEnds L [2, 3, 2, 2, 2, 3, 2, 2, 2]
+'CurlingPartialR64.M036.CurlingRecurrence.CurlingMissingTransition.recurrent_222322232' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialR64.M036.CurlingRecurrence.CurlingMissingTransition.recurrent_three_twos_then_three : ∀ (L : List ℤ),
+  L ≠ [] →
+    (∀ (n : ℕ), CurlingNumberPartial.k (CurlingNumberPartial.S L n) ≠ 1) →
+      ∀ (B : ℕ),
+        ∃ t ≥ B,
+          (∀ j < 3, CurlingNumberPartial.k (CurlingNumberPartial.S L (t + j)) = 2) ∧
+            CurlingNumberPartial.k (CurlingNumberPartial.S L (t + 3)) = 3
+'CurlingPartialR64.M036.CurlingRecurrence.CurlingMissingTransition.recurrent_three_twos_then_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialR64.M036.CurlingRecurrence.CurlingMissingTransition.recurrent_two_extension : ∀ (L R : List ℤ),
+  L ≠ [] →
+    (∀ (n : ℕ), CurlingNumberPartial.k (CurlingNumberPartial.S L n) ≠ 1) →
+      CurlingPartialR64.M036.CurlingRecurrence.CurlingMissingTransition.OftenEnds L R →
+        CurlingPartialR64.M036.CurlingRecurrence.CurlingRecurrentFactors.transfers R = true →
+          CurlingPartialR64.M036.CurlingRecurrence.CurlingMissingTransition.OftenEnds L (2 :: R)
+'CurlingPartialR64.M036.CurlingRecurrence.CurlingMissingTransition.recurrent_two_extension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialR64.M036.CurlingRecurrence.CurlingMissingTransition.two_at_mark : ∀ (L : List ℤ),
+  L ≠ [] →
+    (∀ (n : ℕ), CurlingNumberPartial.k (CurlingNumberPartial.S L n) ≠ 1) →
+      ∀ (mark : ℕ → Prop),
+        (∀ (M : ℕ), ∃ n ≥ M, mark n) →
+          (∀ (n p : ℕ),
+              mark n →
+                CurlingPartialR64.M001.CurlingNumberPartial.IsPow
+                    (CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word L) n p 3 →
+                  mark (n - p)) →
+            ∀ (B : ℕ), ∃ t ≥ B, mark (L.length + t) ∧ CurlingNumberPartial.k (CurlingNumberPartial.S L t) = 2
+'CurlingPartialR64.M036.CurlingRecurrence.CurlingMissingTransition.two_at_mark' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@CurlingPartialR64.M036.CurlingRecurrence.CurlingRecurrentFactors.ends_back : ∀ {x : ℕ → ℤ} {R : List ℤ} {n p : ℕ},
+  CurlingPartialR64.M036.CurlingRecurrence.CurlingRecurrentFactors.transfers R = true →
+    CurlingPartialR64.M036.CurlingRecurrence.CurlingRecurrentFactors.Ends x R n →
+      CurlingPartialR64.M001.CurlingNumberPartial.IsPow x n p 3 →
+        CurlingPartialR64.M036.CurlingRecurrence.CurlingRecurrentFactors.Ends x R (n - p)
+'CurlingPartialR64.M036.CurlingRecurrence.CurlingRecurrentFactors.ends_back' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@CurlingPartialR64.M036.CurlingRecurrence.CurlingRecurrentFactors.ends_cons : ∀ {x : ℕ → ℤ} {R : List ℤ} {n : ℕ},
+  CurlingPartialR64.M036.CurlingRecurrence.CurlingRecurrentFactors.Ends x R n →
+    CurlingPartialR64.M036.CurlingRecurrence.CurlingRecurrentFactors.Ends x (x n :: R) (n + 1)
+'CurlingPartialR64.M036.CurlingRecurrence.CurlingRecurrentFactors.ends_cons' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialR64.M041.CurlingNumberPartial.HighSuffix.bounded_high_power_span : ∀ (K : ℕ),
+  ∃ G,
+    ∀ {L X Y : List ℤ} {b n e : ℕ},
+      L.length ≤ b + 1 →
+        b < n →
+          CurlingNumberPartial.k (CurlingNumberPartial.S L b) = 2 →
+            (∀ (t : ℕ),
+                b < t →
+                  t ≤ n →
+                    2 ≤ CurlingNumberPartial.k (CurlingNumberPartial.S L t) ∧
+                      CurlingNumberPartial.k (CurlingNumberPartial.S L t) ≤ K) →
+              4 ≤ e → CurlingNumberPartial.S L n = X ++ (List.replicate e Y).flatten → e * Y.length < G
+'CurlingPartialR64.M041.CurlingNumberPartial.HighSuffix.bounded_high_power_span' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@CurlingPartialR64.M041.CurlingNumberPartial.HighSuffix.high_power_after_two : ∀ {L X Y : List ℤ} {a n e : ℕ},
+  L.length ≤ n →
+    a < n →
+      CurlingNumberPartial.k (CurlingNumberPartial.S L a) = 2 →
+        4 ≤ e → CurlingNumberPartial.S L n = X ++ (List.replicate e Y).flatten → e * Y.length < n - a
+'CurlingPartialR64.M041.CurlingNumberPartial.HighSuffix.high_power_after_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@CurlingPartialR64.M065.CurlingNumberPartial.SuffixLength.suffix_eq_of_length_eq : ∀ {A B T : List ℤ},
+  A <:+ T → B <:+ T → A.length = B.length → A = B
+'CurlingPartialR64.M065.CurlingNumberPartial.SuffixLength.suffix_eq_of_length_eq' depends on axioms: [propext]
+CurlingPartialR64.M081.CurlingNumberPartial.FreshPower.first_232223_test : CurlingPartialR64.M081.CurlingNumberPartial.FreshPower.possible
+    7 5 [2, 3, 2, 2, 2, 3] =
+  false
+'CurlingPartialR64.M081.CurlingNumberPartial.FreshPower.first_232223_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@CurlingPartialR64.M081.CurlingNumberPartial.FreshPower.hit_of_failed_power_test : ∀ {W H : List ℤ} {d fuel : ℕ},
+  CurlingPartialR64.M019.CurlingFreshSuffix.FreshTail W d →
+    H <:+ W →
+      d < H.length →
+        CurlingPartialR64.M081.CurlingNumberPartial.FreshPower.possible fuel d H = false →
+          ∃ i < fuel, CurlingNumberPartial.k (CurlingNumberPartial.S W i) = 1
+'CurlingPartialR64.M081.CurlingNumberPartial.FreshPower.hit_of_failed_power_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@CurlingPartialR64.M081.CurlingNumberPartial.FreshPower.possible_of_avoids : ∀ {W H : List ℤ} {d t fuel : ℕ},
+  CurlingPartialR64.M019.CurlingFreshSuffix.FreshTail W d →
+    H <:+ CurlingNumberPartial.S W t →
+      d + t < H.length →
+        (∀ i < fuel, 2 ≤ CurlingNumberPartial.k (CurlingNumberPartial.S W (t + i))) →
+          CurlingPartialR64.M081.CurlingNumberPartial.FreshPower.possible fuel (d + t) H = true
+'CurlingPartialR64.M081.CurlingNumberPartial.FreshPower.possible_of_avoids' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@CurlingPartialR64.M083.CurlingNumberPartial.FirstPowerFactor.initial_factor_or_hit : ∀ {L M : List ℤ} {fuel : ℕ},
+  M ≠ [] →
+    CurlingPartialR64.M081.CurlingNumberPartial.FreshPower.possible fuel (M.length - 1) M = false →
+      ∀ (t : ℕ),
+        (∃ j, CurlingPartialR64.M027.CurlingFirstFactors.AtEnd (CurlingNumberPartial.S L t) M j) →
+          (∃ j, CurlingPartialR64.M027.CurlingFirstFactors.AtEnd L M j) ∨
+            ∃ i < t + fuel, CurlingNumberPartial.k (CurlingNumberPartial.S L i) = 1
+'CurlingPartialR64.M083.CurlingNumberPartial.FirstPowerFactor.initial_factor_or_hit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialR64.M085.OrbitPrefix.stage_getElem_eq_word : ∀ (L : List ℤ) (m i : ℕ)
+  (hi : i < (CurlingNumberPartial.S L m).length),
+  (CurlingNumberPartial.S L m)[i] = CurlingPartialR64.M010.CurlingNumberPartial.RecordWindow.word L i
+'CurlingPartialR64.M085.OrbitPrefix.stage_getElem_eq_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+CurlingPartialR64.M085.OrbitPrefix.stage_prefix : ∀ (L : List ℤ) {m m' : ℕ},
+  m ≤ m' → ∃ t, CurlingNumberPartial.S L m' = CurlingNumberPartial.S L m ++ t
+'CurlingPartialR64.M085.OrbitPrefix.stage_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+@CurlingPartialR64.M097.CoveredAlphabet.five_after_two : ∀ {L : List ℤ} {a j : ℕ},
+  L.length ≤ a + 1 →
+    CurlingNumberPartial.k (CurlingNumberPartial.S L a) = 2 →
+      j < 5 →
+        (∀ i ≤ j, 2 ≤ CurlingNumberPartial.k (CurlingNumberPartial.S L (a + i))) →
+          CurlingNumberPartial.k (CurlingNumberPartial.S L (a + j)) ≤ 3
+'CurlingPartialR64.M097.CoveredAlphabet.five_after_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+@CurlingPartialR64.M097.CoveredAlphabet.propagate : ∀ {Y : List ℤ} {s p : ℕ} {A : ℤ → Prop},
+  (∀ j < p, ∀ (x : ℤ), Y[s + j]? = some x → A x) →
+    (∀ (i : ℕ), s + p ≤ i → i < Y.length → ∃ Q, Q ≠ [] ∧ Q.length ≤ p ∧ Q ++ Q <:+ List.take (i + 1) Y) →
+      ∀ (j : ℕ), s + j < Y.length → ∀ (x : ℤ), Y[s + j]? = some x → A x
+'CurlingPartialR64.M097.CoveredAlphabet.propagate' depends on axioms: [propext, Quot.sound]
+@CurlingPartialR64.M098.GeneratedCover.block_letter : ∀ {L : List ℤ} {a N i : ℕ},
+  i < N →
+    (CurlingPartialR64.M032.CurlingNumberPartial.FloorRun.runBlock L a N)[i]? =
+      some (Int.ofNat (CurlingNumberPartial.k (CurlingNumberPartial.S L (a + i))))
+'CurlingPartialR64.M098.GeneratedCover.block_letter' depends on axioms: [propext, Classical.choice, Quot.sound]
+@CurlingPartialR64.M098.GeneratedCover.square_in_block : ∀ {L Q : List ℤ} {a N i : ℕ},
+  i ≤ N →
+    2 * Q.length ≤ i →
+      Q ++ Q <:+ CurlingNumberPartial.S L (a + i) →
+        Q ++ Q <:+ List.take i (CurlingPartialR64.M032.CurlingNumberPartial.FloorRun.runBlock L a N)
+'CurlingPartialR64.M098.GeneratedCover.square_in_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+@CurlingPartialR64.M098.GeneratedCover.take_block : ∀ {L : List ℤ} {a N i : ℕ},
+  i ≤ N →
+    List.take i (CurlingPartialR64.M032.CurlingNumberPartial.FloorRun.runBlock L a N) =
+      CurlingPartialR64.M032.CurlingNumberPartial.FloorRun.runBlock L a i
+'CurlingPartialR64.M098.GeneratedCover.take_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+@CurlingPartialR64.M103.RecurrentCover.excludes : ∀ {L : List ℤ} {q N B : ℕ},
+  L ≠ [] →
+    (∀ (n : ℕ), CurlingNumberPartial.k (CurlingNumberPartial.S L n) ≠ 1) →
+      (∀ t ≥ N,
+          CurlingNumberPartial.k (CurlingNumberPartial.S L t) = 2 ∨
+            CurlingNumberPartial.k (CurlingNumberPartial.S L t) = 3) →
+        (∀ t ≥ B, ∃ U, U ≠ [] ∧ U.length ≤ q ∧ U ++ U <:+ CurlingNumberPartial.S L t) →
+          ∀ (c : CurlingPartialR64.M103.RecurrentCover.Tree) (R : List ℤ),
+            CurlingPartialR64.M103.RecurrentCover.check q c R = true →
+              ¬CurlingPartialR64.M036.CurlingRecurrence.CurlingMissingTransition.OftenEnds L R
+'CurlingPartialR64.M103.RecurrentCover.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+CurlingPartialR69.M001.CurlingNumberPartial.S_succ : ∀ (S₀ : List ℤ) (n : ℕ),
+  CurlingNumberPartial.S S₀ (n + 1) =
+    CurlingNumberPartial.S S₀ n ++ [↑(CurlingNumberPartial.k (CurlingNumberPartial.S S₀ n))]
+'CurlingPartialR69.M001.CurlingNumberPartial.S_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+CurlingPartialR69.M001.CurlingNumberPartial.k_S_succ_eq_one_of_fresh : ∀ (S₀ : List ℤ) (n : ℕ),
+  ↑(CurlingNumberPartial.k (CurlingNumberPartial.S S₀ n)) ∉ CurlingNumberPartial.S S₀ n →
+    CurlingNumberPartial.k (CurlingNumberPartial.S S₀ (n + 1)) = 1
+'CurlingPartialR69.M001.CurlingNumberPartial.k_S_succ_eq_one_of_fresh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@CurlingPartialR69.M001.CurlingNumberPartial.k_append_singleton_eq_one : ∀ {L : List ℤ} {a : ℤ},
+  a ∉ L → CurlingNumberPartial.k (L ++ [a]) = 1
+'CurlingPartialR69.M001.CurlingNumberPartial.k_append_singleton_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@CurlingPartialR69.M001.CurlingNumberPartial.le_k_of_rep : ∀ {L X Y : List ℤ} {r : ℕ},
+  Y ≠ [] → L = X ++ (List.replicate r Y).flatten → r ≤ CurlingNumberPartial.k L
+'CurlingPartialR69.M001.CurlingNumberPartial.le_k_of_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+@CurlingPartialR69.M001.CurlingNumberPartial.mem_of_rep_two_le : ∀ {L X Y : List ℤ} {a : ℤ} {r : ℕ},
+  Y ≠ [] → 2 ≤ r → L ++ [a] = X ++ (List.replicate r Y).flatten → a ∈ L
+'CurlingPartialR69.M001.CurlingNumberPartial.mem_of_rep_two_le' depends on axioms: [propext, Quot.sound]
+CurlingPartialR69.M002.CurlingNumberPartial.S_add : ∀ (S₀ : List ℤ) (n i : ℕ),
+  CurlingNumberPartial.S S₀ (n + i) =
+    CurlingNumberPartial.S S₀ n ++
+      List.map (fun t => ↑(CurlingNumberPartial.k (CurlingNumberPartial.S S₀ (n + t)))) (List.range i)
+'CurlingPartialR69.M002.CurlingNumberPartial.S_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+CurlingPartialR69.M002.CurlingNumberPartial.curling_tail_not_eventually_periodic : ∀ (S₀ : List ℤ),
+  ¬∃ N p,
+      0 < p ∧
+        ∀ (m : ℕ),
+          N ≤ m →
+            CurlingNumberPartial.k (CurlingNumberPartial.S S₀ (m + p)) =
+              CurlingNumberPartial.k (CurlingNumberPartial.S S₀ m)
+'CurlingPartialR69.M002.CurlingNumberPartial.curling_tail_not_eventually_periodic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@CurlingPartialR69.M002.CurlingNumberPartial.k_S_mem_of_ne_one : ∀ {S₀ : List ℤ} (n : ℕ),
+  (∀ j ≤ n + 1, CurlingNumberPartial.k (CurlingNumberPartial.S S₀ j) ≠ 1) →
+    ↑(CurlingNumberPartial.k (CurlingNumberPartial.S S₀ n)) ∈ S₀
+'CurlingPartialR69.M002.CurlingNumberPartial.k_S_mem_of_ne_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@CurlingPartialR69.M002.CurlingNumberPartial.mem_S : ∀ {S₀ : List ℤ} {n : ℕ} {x : ℤ},
+  x ∈ CurlingNumberPartial.S S₀ n → x ∈ S₀ ∨ ∃ j < n, x = ↑(CurlingNumberPartial.k (CurlingNumberPartial.S S₀ j))
+'CurlingPartialR69.M002.CurlingNumberPartial.mem_S' depends on axioms: [propext, Classical.choice, Quot.sound]
+CurlingPartialR69.M002.CurlingNumberPartial.tail_mem_of_never_one : ∀ (S₀ : List ℤ),
+  (∀ (m : ℕ), 2 ≤ CurlingNumberPartial.k (CurlingNumberPartial.S S₀ m)) →
+    ∀ (m : ℕ), ↑(CurlingNumberPartial.k (CurlingNumberPartial.S S₀ m)) ∈ S₀
+'CurlingPartialR69.M002.CurlingNumberPartial.tail_mem_of_never_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@CurlingPartialR69.M002.CurlingNumberPartial.tail_periodic_iter : ∀ {S₀ : List ℤ} {N p : ℕ},
+  (∀ (m : ℕ),
+      N ≤ m →
+        CurlingNumberPartial.k (CurlingNumberPartial.S S₀ (m + p)) =
+          CurlingNumberPartial.k (CurlingNumberPartial.S S₀ m)) →
+    ∀ (j t : ℕ),
+      CurlingNumberPartial.k (CurlingNumberPartial.S S₀ (N + j * p + t)) =
+        CurlingNumberPartial.k (CurlingNumberPartial.S S₀ (N + t))
+'CurlingPartialR69.M002.CurlingNumberPartial.tail_periodic_iter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialR69.M003.CurlingNumberPartial.map_range_mul_of_periodic : ∀ (c : ℕ → ℤ) (N p j : ℕ),
+  (∀ (m : ℕ), N ≤ m → c (m + p) = c m) →
+    List.map (fun i => c (N + i)) (List.range (j * p)) =
+      (List.replicate j (List.map (fun i => c (N + i)) (List.range p))).flatten
+'CurlingPartialR69.M003.CurlingNumberPartial.map_range_mul_of_periodic' depends on axioms: [propext, Quot.sound]
+CurlingPartialR69.M003.CurlingNumberPartial.periodic_iter_add : ∀ (c : ℕ → ℤ) {N p : ℕ},
+  (∀ (m : ℕ), N ≤ m → c (m + p) = c m) → ∀ (j i : ℕ), c (N + (j * p + i)) = c (N + i)
+'CurlingPartialR69.M003.CurlingNumberPartial.periodic_iter_add' depends on axioms: [propext, Quot.sound]
+CurlingPartialR69.M004.CurlingNumberPartial.exists_cross_up : ∀ (t : ℕ → ℕ) (w a : ℕ),
+  t a < w → ∀ (b : ℕ), a ≤ b → w ≤ t b → ∃ j, a ≤ j ∧ j < b ∧ t j < w ∧ w ≤ t (j + 1)
+'CurlingPartialR69.M004.CurlingNumberPartial.exists_cross_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+CurlingPartialR69.M004.CurlingNumberPartial.flatten_replicate_succ_snoc : ∀ (Z' : List ℤ) (b : ℤ) (n : ℕ),
+  (List.replicate (n + 1) (Z' ++ [b])).flatten = Z' ++ (List.replicate n (b :: Z')).flatten ++ [b]
+'CurlingPartialR69.M004.CurlingNumberPartial.flatten_replicate_succ_snoc' depends on axioms: [propext]
+CurlingPartialR69.M004.CurlingNumberPartial.k_S_succ_le : ∀ (S₀ : List ℤ) (m : ℕ),
+  CurlingNumberPartial.k (CurlingNumberPartial.S S₀ (m + 1)) ≤ CurlingNumberPartial.k (CurlingNumberPartial.S S₀ m) + 1
+'CurlingPartialR69.M004.CurlingNumberPartial.k_S_succ_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+CurlingPartialR69.M004.CurlingNumberPartial.k_append_singleton_le : ∀ (L : List ℤ) (a : ℤ),
+  CurlingNumberPartial.k (L ++ [a]) ≤ CurlingNumberPartial.k L + 1
+'CurlingPartialR69.M004.CurlingNumberPartial.k_append_singleton_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialR69.M004.CurlingNumberPartial.tail_le_toNat_sum_of_never_one : ∀ (S₀ : List ℤ),
+  (∀ (m : ℕ), 2 ≤ CurlingNumberPartial.k (CurlingNumberPartial.S S₀ m)) →
+    ∀ (m : ℕ), CurlingNumberPartial.k (CurlingNumberPartial.S S₀ m) ≤ (List.map Int.toNat S₀).sum
+'CurlingPartialR69.M004.CurlingNumberPartial.tail_le_toNat_sum_of_never_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialR69.M004.CurlingNumberPartial.tail_not_eventually_const : ∀ (S₀ : List ℤ) (N v : ℕ),
+  ¬∀ (m : ℕ), N ≤ m → CurlingNumberPartial.k (CurlingNumberPartial.S S₀ m) = v
+'CurlingPartialR69.M004.CurlingNumberPartial.tail_not_eventually_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialR69.M005.CurlingNumberPartial.generated_letter_ge_of_power : ∀ (W X A B : List ℤ) (a : ℤ) (n r : ℕ),
+  CurlingNumberPartial.S W (n + (B.length + 1)) = X ++ (List.replicate (r + 1) (A ++ a :: B)).flatten → ↑r ≤ a
+'CurlingPartialR69.M005.CurlingNumberPartial.generated_letter_ge_of_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialR69.M005.CurlingNumberPartial.letters_ge_of_generated_power : ∀ (W X Y : List ℤ) (m r : ℕ),
+  Y.length ≤ m → CurlingNumberPartial.S W m = X ++ (List.replicate (r + 1) Y).flatten → ∀ a ∈ Y, ↑r ≤ a
+'CurlingPartialR69.M005.CurlingNumberPartial.letters_ge_of_generated_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialR69.M007.CurlingNumberPartial.late_power_after_low_letter : ∀ (W U V X Y : List ℤ) (a : ℤ) (m r : ℕ),
+  W.length ≤ m →
+    1 ≤ r →
+      a < ↑r →
+        CurlingNumberPartial.S W m = U ++ a :: V →
+          CurlingNumberPartial.S W m = X ++ (List.replicate (r + 1) Y).flatten →
+            (List.replicate (r + 1) Y).flatten <:+ V
+'CurlingPartialR69.M007.CurlingNumberPartial.late_power_after_low_letter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialR69.M007.CurlingNumberPartial.letters_ge_of_late_power : ∀ (W X Y : List ℤ) (m r : ℕ),
+  W.length ≤ m →
+    1 ≤ r →
+      CurlingNumberPartial.S W m = X ++ (List.replicate (r + 1) Y).flatten →
+        ∀ a ∈ (List.replicate (r + 1) Y).flatten, ↑r ≤ a
+'CurlingPartialR69.M007.CurlingNumberPartial.letters_ge_of_late_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@CurlingPartialR69.M008.CurlingNumberPartial.finite_predictor_mismatch : ∀ {Q : Type u_1} [inst : Fintype Q] (F : Q → Q)
+  (g : Q → ℕ) (q : Q) (W : List ℤ) (M N : ℕ),
+  (∀ (m : ℕ), CurlingNumberPartial.k (CurlingNumberPartial.S W m) ≤ M) →
+    ∃ i < (M + 1) * Fintype.card Q, CurlingNumberPartial.k (CurlingNumberPartial.S W (N + i)) ≠ g (F^[i] q)
+'CurlingPartialR69.M008.CurlingNumberPartial.finite_predictor_mismatch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialR69.M009.CurlingNumberPartial.window_mismatch_in_interval : ∀ (W : List ℤ) (M N w : ℕ),
+  (∀ (m : ℕ), CurlingNumberPartial.k (CurlingNumberPartial.S W m) ≤ M) →
+    ∃ j < (M + 1) ^ (w + 1),
+      CurlingNumberPartial.k (CurlingNumberPartial.S W (N + j + w)) ≠
+        CurlingNumberPartial.k
+          (List.map (fun i => ↑(CurlingNumberPartial.k (CurlingNumberPartial.S W (N + j + i)))) (List.range w))
+'CurlingPartialR69.M009.CurlingNumberPartial.window_mismatch_in_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialR69.M010.CurlingNumberPartial.jump_boundary_alternative : ∀ (W X Y : List ℤ) (n r B : ℕ),
+  Y ≠ [] →
+    B < Y.length →
+      2 ≤ r →
+        2 ≤ CurlingNumberPartial.k (CurlingNumberPartial.S W n) →
+          CurlingNumberPartial.S W (n + Y.length) = X ++ (List.replicate r Y).flatten →
+            (∃ U Z,
+                Z ≠ [] ∧
+                  CurlingNumberPartial.S W n =
+                      U ++ (List.replicate (CurlingNumberPartial.k (CurlingNumberPartial.S W n)) Z).flatten ∧
+                    Z.length ≤ B) →
+              (∀ (U Z : List ℤ),
+                  Z ≠ [] → CurlingNumberPartial.S W (n + Y.length) = U ++ (List.replicate r Z).flatten → B < Z.length) →
+                r = 2 ∧ Y.length < 2 * B ∨ 3 ≤ r ∧ CurlingNumberPartial.k (CurlingNumberPartial.S W n) + 1 = r
+'CurlingPartialR69.M010.CurlingNumberPartial.jump_boundary_alternative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialR69.M010.CurlingNumberPartial.short_power_lifts_at_previous_boundary : ∀ (X Y Z : List ℤ) (r : ℕ),
+  3 ≤ r ∨ r * Z.length ≤ (r - 1) * Y.length →
+    Z ≠ [] →
+      Z.length ≤ Y.length →
+        (List.replicate r Z).flatten <:+ X ++ (List.replicate (r - 1) Y).flatten →
+          (List.replicate r Z).flatten <:+ (List.replicate r Y).flatten
+'CurlingPartialR69.M010.CurlingNumberPartial.short_power_lifts_at_previous_boundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialR69.M011.CurlingNumberPartial.square_jump_border : ∀ (X Y Z : List ℤ),
+  Z ≠ [] →
+    Z.length < Y.length →
+      Z ++ Z <:+ X ++ Y →
+        ¬Z ++ Z <:+ Y ++ Y → ∃ A D, A ≠ [] ∧ D ≠ [] ∧ Z = D ++ A ∧ Y = A ++ D ++ A ∧ D <:+ X ∧ ¬D <:+ Y
+'CurlingPartialR69.M011.CurlingNumberPartial.square_jump_border' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialR69.M013.CurlingNumberPartial.generated_square_jump_context : ∀ (W X Y : List ℤ) (N B m : ℕ),
+  N + Y.length ≤ m →
+    B < Y.length →
+      (∀ (j : ℕ), 2 ≤ CurlingNumberPartial.k (CurlingNumberPartial.S W j)) →
+        CurlingNumberPartial.S W m = X ++ (Y ++ Y) →
+          (∀ (j : ℕ),
+              N ≤ j →
+                j < m →
+                  ∃ U Z,
+                    Z ≠ [] ∧
+                      CurlingNumberPartial.S W j =
+                          U ++ (List.replicate (CurlingNumberPartial.k (CurlingNumberPartial.S W j)) Z).flatten ∧
+                        Z.length ≤ B) →
+            (∀ (U Z : List ℤ), Z ≠ [] → CurlingNumberPartial.S W m = U ++ (Z ++ Z) → B < Z.length) →
+              ∃ A D, A ≠ [] ∧ D ≠ [] ∧ Y = A ++ D ++ A ∧ D <:+ X ∧ ¬D <:+ Y ∧ D.length + Y.length ≤ 2 * B
+'CurlingPartialR69.M013.CurlingNumberPartial.generated_square_jump_context' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialR69.M014.CurlingNumberPartial.short_power_within_first_phases : ∀ (W X Y : List ℤ) (n r B : ℕ),
+  3 ≤ r →
+    r < Y.length →
+      CurlingNumberPartial.k (CurlingNumberPartial.S W n) + 1 = r →
+        CurlingNumberPartial.S W (n + Y.length) = X ++ (List.replicate r Y).flatten →
+          (∀ j < Y.length,
+              ∃ U Z,
+                Z ≠ [] ∧
+                  CurlingNumberPartial.S W (n + j) =
+                      U ++ (List.replicate (CurlingNumberPartial.k (CurlingNumberPartial.S W (n + j))) Z).flatten ∧
+                    Z.length ≤ B) →
+            ∃ i,
+              0 < i ∧
+                i ≤ r ∧
+                  CurlingNumberPartial.k (CurlingNumberPartial.S W (n + i)) = r ∧
+                    ∃ U Z, Z ≠ [] ∧ CurlingNumberPartial.S W (n + i) = U ++ (List.replicate r Z).flatten ∧ Z.length ≤ B
+'CurlingPartialR69.M014.CurlingNumberPartial.short_power_within_first_phases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialR69.M017.CurlingNumberPartial.reverse_flatten_replicate' : ∀ (Y : List ℤ) (r : ℕ),
+  (List.replicate r Y).flatten.reverse = (List.replicate r Y.reverse).flatten
+'CurlingPartialR69.M017.CurlingNumberPartial.reverse_flatten_replicate'' depends on axioms: [propext]
+CurlingPartialR69.M018.CurlingNumberPartial.low_value_or_long_higher_power : ∀ (W : List ℤ) (M a B N : ℕ),
+  (∀ (m : ℕ), CurlingNumberPartial.k (CurlingNumberPartial.S W m) ≤ M) →
+    ∃ j < (M + 1) ^ (M * B + 1),
+      have m := N + j + M * B;
+      CurlingNumberPartial.k (CurlingNumberPartial.S W m) < a ∨
+        a < CurlingNumberPartial.k (CurlingNumberPartial.S W m) ∧
+          ∀ (X Y : List ℤ),
+            Y ≠ [] →
+              CurlingNumberPartial.S W m =
+                  X ++ (List.replicate (CurlingNumberPartial.k (CurlingNumberPartial.S W m)) Y).flatten →
+                B < Y.length
+'CurlingPartialR69.M018.CurlingNumberPartial.low_value_or_long_higher_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialR69.M018.CurlingNumberPartial.window_predictor_mismatch : ∀ (W : List ℤ) (M N w : ℕ) (g : List ℤ → ℕ),
+  (∀ (m : ℕ), CurlingNumberPartial.k (CurlingNumberPartial.S W m) ≤ M) →
+    ∃ j < (M + 1) ^ (w + 1),
+      CurlingNumberPartial.k (CurlingNumberPartial.S W (N + j + w)) ≠
+        g (List.map (fun i => ↑(CurlingNumberPartial.k (CurlingNumberPartial.S W (N + j + i)))) (List.range w))
+'CurlingPartialR69.M018.CurlingNumberPartial.window_predictor_mismatch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@CurlingPartialR69.M021.SuffixPower.le_k_of_suffix_power : ∀ {w Y : List ℤ} {r : ℕ},
+  Y ≠ [] → (List.replicate r Y).flatten <:+ w → r ≤ CurlingNumberPartial.k w
+'CurlingPartialR69.M021.SuffixPower.le_k_of_suffix_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+@CurlingPartialR69.M021.SuffixPower.suffix_power_of_le_k : ∀ {w : List ℤ},
+  w ≠ [] → ∀ {r : ℕ}, r ≤ CurlingNumberPartial.k w → ∃ Y, Y ≠ [] ∧ (List.replicate r Y).flatten <:+ w
+'CurlingPartialR69.M021.SuffixPower.suffix_power_of_le_k' depends on axioms: [propext, Classical.choice, Quot.sound]
+@CurlingPartialR69.M023.CurlingExcursion.clip_after_low : ∀ {W P V : List ℤ} {a j : ℕ} {c : ℤ},
+  1 ≤ a →
+    W.length ≤ j →
+      c < ↑a →
+        CurlingNumberPartial.S W j = P ++ c :: V →
+          max a (CurlingNumberPartial.k (CurlingNumberPartial.S W j)) = max a (CurlingNumberPartial.k V)
+'CurlingPartialR69.M023.CurlingExcursion.clip_after_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+@CurlingPartialR69.M023.CurlingExcursion.excursion_prefix : ∀ {W : List ℤ} {a n t : ℕ},
+  1 ≤ a →
+    W.length ≤ n + 1 →
+      CurlingNumberPartial.k (CurlingNumberPartial.S W n) < a →
+        (∀ i < t, a ≤ CurlingNumberPartial.k (CurlingNumberPartial.S W (n + 1 + i))) →
+          CurlingNumberPartial.S W (n + 1 + t) =
+              CurlingNumberPartial.S W (n + 1) ++ CurlingPartialR69.M023.CurlingExcursion.promotedWord a t ∧
+            max a (CurlingNumberPartial.k (CurlingNumberPartial.S W (n + 1 + t))) =
+              max a (CurlingNumberPartial.k (CurlingPartialR69.M023.CurlingExcursion.promotedWord a t))
+'CurlingPartialR69.M023.CurlingExcursion.excursion_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+@CurlingPartialR69.M024.CurlingRestart.crossing_before_overshoot : ∀ {W : List ℤ} {a M t : ℕ} (j : ℕ),
+  (∀ i ≤ t,
+      a ≤ CurlingNumberPartial.k (CurlingNumberPartial.S W (j + i)) ∧
+        CurlingNumberPartial.k (CurlingNumberPartial.S W (j + i)) ≤ M) →
+    M < CurlingNumberPartial.k (CurlingPartialR69.M023.CurlingExcursion.promotedWord a t) →
+      ∃ i < t,
+        CurlingNumberPartial.S W (j + i) =
+            CurlingNumberPartial.S W j ++ CurlingPartialR69.M023.CurlingExcursion.promotedWord a i ∧
+          max a (CurlingNumberPartial.k (CurlingPartialR69.M023.CurlingExcursion.promotedWord a i)) <
+              CurlingNumberPartial.k (CurlingNumberPartial.S W (j + i)) ∧
+            ∀ (X Y : List ℤ),
+              Y ≠ [] →
+                CurlingNumberPartial.S W (j + i) =
+                    X ++ (List.replicate (CurlingNumberPartial.k (CurlingNumberPartial.S W (j + i))) Y).flatten →
+                  i < CurlingNumberPartial.k (CurlingNumberPartial.S W (j + i)) * Y.length
+'CurlingPartialR69.M024.CurlingRestart.crossing_before_overshoot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@CurlingPartialR69.M025.CurlingPowerBound.power_length_after_promoted_overshoot : ∀ {W X Y : List ℤ} {a M n m e t : ℕ},
+  1 ≤ a →
+    a ≤ M →
+      W.length ≤ n + 1 →
+        CurlingNumberPartial.k (CurlingNumberPartial.S W n) < a →
+          (∀ (j : ℕ), n < j → j ≤ m → CurlingNumberPartial.k (CurlingNumberPartial.S W j) ≤ M) →
+            M < CurlingNumberPartial.k (CurlingPartialR69.M023.CurlingExcursion.promotedWord a t) →
+              n < m →
+                a ≤ e → CurlingNumberPartial.S W m = X ++ (List.replicate (e + 1) Y).flatten → (e + 1) * Y.length < t
+'CurlingPartialR69.M025.CurlingPowerBound.power_length_after_promoted_overshoot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialR69.M026.CurlingCertificate.floor_three_exceeds_four : ∀ (f : ℕ → List ℤ),
+  f 0 = [] →
+    (∀ (j : ℕ), f (j + 1) = f j ++ [↑(max 3 (CurlingNumberPartial.k (f j)))]) → 4 < CurlingNumberPartial.k (f 342)
+'CurlingPartialR69.M026.CurlingCertificate.floor_three_exceeds_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialR69.M026.CurlingCertificate.floor_two_exceeds_three : ∀ (f : ℕ → List ℤ),
+  f 0 = [] →
+    (∀ (j : ℕ), f (j + 1) = f j ++ [↑(max 2 (CurlingNumberPartial.k (f j)))]) → 3 < CurlingNumberPartial.k (f 41)
+'CurlingPartialR69.M026.CurlingCertificate.floor_two_exceeds_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingPartialR69.M026.CurlingCertificate.hasPower_iff : ∀ (v : List ℤ) {r : ℕ},
+  0 < r → (CurlingPartialR69.M026.CurlingCertificate.hasPower v r = true ↔ r ≤ CurlingNumberPartial.k v.reverse)
+'CurlingPartialR69.M026.CurlingCertificate.hasPower_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+@CurlingPartialR69.M026.CurlingCertificate.trace_end : ∀ {a : ℕ},
+  0 < a →
+    ∀ (f : ℕ → List ℤ),
+      (∀ (j : ℕ), f (j + 1) = f j ++ [↑(max a (CurlingNumberPartial.k (f j)))]) →
+        ∀ (xs : List ℕ) (j : ℕ) (v : List ℤ),
+          f j = v.reverse →
+            CurlingPartialR69.M026.CurlingCertificate.traceOK a v xs = true →
+              f (j + xs.length) =
+                v.reverse ++
+                  List.map (fun x => x) do
+                    let a ← xs
+                    pure ↑a
+'CurlingPartialR69.M026.CurlingCertificate.trace_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+@CurlingPartialR69.M026.CurlingCertificate.trace_step : ∀ {a x : ℕ} {v : List ℤ} {xs : List ℕ},
+  0 < a →
+    CurlingPartialR69.M026.CurlingCertificate.traceOK a v (x :: xs) = true →
+      max a (CurlingNumberPartial.k v.reverse) = x ∧
+        CurlingPartialR69.M026.CurlingCertificate.traceOK a (↑x :: v) xs = true
+'CurlingPartialR69.M026.CurlingCertificate.trace_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+CurlingNumberPartial.IsPow_test_neg : ¬CurlingNumberPartial.IsPow (fun i => ↑i) 3 1 2
+'CurlingNumberPartial.IsPow_test_neg' does not depend on any axioms
+CurlingNumberPartial.IsPow_test_pos : CurlingNumberPartial.IsPow (fun x => 0) 3 1 3
+'CurlingNumberPartial.IsPow_test_pos' does not depend on any axioms
+CurlingNumberPartial.S_test_neg : CurlingNumberPartial.S [1] 2 ≠ [1, 1, 1]
+'CurlingNumberPartial.S_test_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+CurlingNumberPartial.S_test_pos : CurlingNumberPartial.S [1] 2 = [1, 1, 2]
+'CurlingNumberPartial.S_test_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+CurlingNumberPartial.binary_run_has_crossing_cube_nonvacuous : ∃ W j,
+  ∃ (_ :
+    ∀ i ≤ 41,
+      2 ≤ CurlingNumberPartial.k (CurlingNumberPartial.S W (j + i)) ∧
+        CurlingNumberPartial.k (CurlingNumberPartial.S W (j + i)) ≤ 3),
+    True
+'CurlingNumberPartial.binary_run_has_crossing_cube_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingNumberPartial.curling_number_conjecture_of_no_consecutive_large_values_nonvacuous : ∃ S₀,
+  ∃ (_ : S₀ ≠ []) (_ : ∀ x ∈ S₀, 2 ≤ x → x + 1 ∉ S₀), True
+'CurlingNumberPartial.curling_number_conjecture_of_no_consecutive_large_values_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingNumberPartial.fourth_power_root_le_eighty_five_nonvacuous : ∃ W X Y n m,
+  ∃ (_ : CurlingNumberPartial.k (CurlingNumberPartial.S W n) < 3) (_ : n < m) (_ :
+    ∀ (j : ℕ), n < j → j ≤ m → CurlingNumberPartial.k (CurlingNumberPartial.S W j) ≤ 4) (_ :
+    CurlingNumberPartial.S W m = X ++ (List.replicate 4 Y).flatten), True
+'CurlingNumberPartial.fourth_power_root_le_eighty_five_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingNumberPartial.high_excursions_agree_nonvacuous : ∃ A B n m a t,
+  ∃ (_ : 1 ≤ a) (_ : CurlingNumberPartial.k (CurlingNumberPartial.S A n) < a) (_ :
+    CurlingNumberPartial.k (CurlingNumberPartial.S B m) < a) (_ :
+    ∀ i < t, a ≤ CurlingNumberPartial.k (CurlingNumberPartial.S A (n + 1 + i))) (_ :
+    ∀ i < t, a ≤ CurlingNumberPartial.k (CurlingNumberPartial.S B (m + 1 + i))), ∃ i, ∃ (_ : i < t), True
+'CurlingNumberPartial.high_excursions_agree_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+CurlingNumberPartial.k_test_neg : CurlingNumberPartial.k [1, 2] ≠ 2
+'CurlingNumberPartial.k_test_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+CurlingNumberPartial.k_test_pos : CurlingNumberPartial.k [1, 1] = 2
+'CurlingNumberPartial.k_test_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+CurlingNumberPartial.promotedWord_test_neg : CurlingNumberPartial.promotedWord 2 4 ≠ [2, 2, 2, 2]
+'CurlingNumberPartial.promotedWord_test_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+CurlingNumberPartial.promotedWord_test_pos : CurlingNumberPartial.promotedWord 2 4 = [2, 2, 2, 3]
+'CurlingNumberPartial.promotedWord_test_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+CurlingNumberPartial.reaches_one_after_cube_record_iff_nonvacuous : ∃ L m p B,
+  ∃ (_ : L ≠ []) (_ : L.length ≤ B) (_ : B < p) (_ : p ≤ m) (_ :
+    CurlingNumberPartial.IsPow (CurlingNumberPartial.word L) (L.length + m) p 3) (_ :
+    ∀ (r : ℕ), CurlingNumberPartial.IsPow (CurlingNumberPartial.word L) (L.length + m) r 3 → p ≤ r) (_ :
+    ∀ j < m,
+      (∃ s, CurlingNumberPartial.IsPow (CurlingNumberPartial.word L) (L.length + j) s 3) →
+        ∃ s ≤ B, CurlingNumberPartial.IsPow (CurlingNumberPartial.word L) (L.length + j) s 3)
+    (_ : CurlingNumberPartial.k (CurlingNumberPartial.S L m) = 3) (_ :
+    CurlingNumberPartial.k (CurlingNumberPartial.S L (m - p)) = 2), True
+'CurlingNumberPartial.reaches_one_after_cube_record_iff_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingNumberPartial.reaches_one_from_record_root_nonvacuous : ∃ L A Y m p B t,
+  ∃ (_ : L ≠ []) (_ : L.length ≤ B) (_ : B < p) (_ : CurlingNumberPartial.k (CurlingNumberPartial.S L m) = 3) (_ :
+    ∀ (r : ℕ), CurlingNumberPartial.IsPow (CurlingNumberPartial.word L) (L.length + m) r 3 → p ≤ r) (_ :
+    ∀ j < m,
+      (∃ s, CurlingNumberPartial.IsPow (CurlingNumberPartial.word L) (L.length + j) s 3) →
+        ∃ s ≤ B, CurlingNumberPartial.IsPow (CurlingNumberPartial.word L) (L.length + j) s 3)
+    (_ : Y.length = p) (_ : CurlingNumberPartial.S L m = A ++ (List.replicate 3 Y).flatten) (_ : t + 6 * B ≤ 3 * p + 2)
+    (_ : CurlingNumberPartial.k (CurlingNumberPartial.S (List.replicate 3 Y).flatten t) = 1), True
+'CurlingNumberPartial.reaches_one_from_record_root_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingNumberPartial.reaches_one_of_bounded_exact_three_periods_nonvacuous : ∃ L,
+  ∃ (_ : L ≠ []),
+    ∃ N P,
+      ∃ (_ :
+        ∀ n ≥ N,
+          CurlingNumberPartial.k (CurlingNumberPartial.S L n) = 3 →
+            (∀ t < n, CurlingNumberPartial.k (CurlingNumberPartial.S L t) ≠ 1) →
+              ∃ Y, Y ≠ [] ∧ Y.length ≤ P ∧ Y ++ Y ++ Y <:+ CurlingNumberPartial.S L n),
+        True
+'CurlingNumberPartial.reaches_one_of_bounded_exact_three_periods_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingNumberPartial.reaches_one_of_eventual_squares_thirteen_nonvacuous : ∃ L,
+  ∃ (_ : L ≠ []) (_ :
+    ∃ B,
+      ∀ t ≥ B,
+        (∀ i ≤ t, CurlingNumberPartial.k (CurlingNumberPartial.S L i) ≠ 1) →
+          ∃ Q, Q ≠ [] ∧ Q.length ≤ 13 ∧ Q ++ Q <:+ CurlingNumberPartial.S L t),
+    True
+'CurlingNumberPartial.reaches_one_of_eventual_squares_thirteen_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CurlingNumberPartial.reaches_one_of_missing_232223_int_nonvacuous : ∃ L,
+  ∃ (_ : L ≠ []) (_ : ¬[2, 3, 2, 2, 2, 3] <:+: L), True
+'CurlingNumberPartial.reaches_one_of_missing_232223_int_nonvacuous' depends on axioms: [propext, Quot.sound]
+CurlingNumberPartial.reaches_one_of_missing_32223_nonvacuous : ∃ L,
+  ∃ (_ : L ≠ []) (_ : ∀ x ∈ L, x = 2 ∨ x = 3) (_ : ¬[3, 2, 2, 2, 3] <:+: L), True
+'CurlingNumberPartial.reaches_one_of_missing_32223_nonvacuous' depends on axioms: [propext, Quot.sound]
+CurlingNumberPartial.reaches_one_of_missing_three_twos_then_three_nonvacuous : ∃ L,
+  ∃ (_ : L ≠ []) (_ : ¬[2, 2, 2, 3] <:+: L), True
+'CurlingNumberPartial.reaches_one_of_missing_three_twos_then_three_nonvacuous' depends on axioms: [propext, Quot.sound]
+CurlingNumberPartial.reaches_one_of_no_adjacent_two_three_nonvacuous : ∃ L, ∃ (_ : L ≠ []) (_ : ¬[2, 3] <:+: L), True
+'CurlingNumberPartial.reaches_one_of_no_adjacent_two_three_nonvacuous' depends on axioms: [propext, Quot.sound]
+CurlingNumberPartial.recurrent_222322232_cond : (∃ L,
+    ∃ (_ : L ≠ []) (_ : ∀ (n : ℕ), CurlingNumberPartial.k (CurlingNumberPartial.S L n) ≠ 1), ∃ x, True) ↔
+  ¬CurlingNumberPartial.CurlingNumberConjecture
+'CurlingNumberPartial.recurrent_222322232_cond' depends on axioms: [propext, Classical.choice, Quot.sound]
+CurlingNumberPartial.recurrent_2223222_cond : (∃ L,
+    ∃ (_ : L ≠ []) (_ : ∀ (n : ℕ), CurlingNumberPartial.k (CurlingNumberPartial.S L n) ≠ 1), ∃ x, True) ↔
+  ¬CurlingNumberPartial.CurlingNumberConjecture
+'CurlingNumberPartial.recurrent_2223222_cond' depends on axioms: [propext, Classical.choice, Quot.sound]
+CurlingNumberPartial.word_test_neg : CurlingNumberPartial.word [1] 2 ≠ 1
+'CurlingNumberPartial.word_test_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+CurlingNumberPartial.word_test_pos : CurlingNumberPartial.word [1] 2 = 2
+'CurlingNumberPartial.word_test_pos' depends on axioms: [propext, Classical.choice, Quot.sound]

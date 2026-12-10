@@ -1,0 +1,179 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Curling Number Conjecture: Partial Results on Seed Families, Recurrent Words and Power Bounds"
+  description: >-
+    The Curling Number Conjecture (Chaffin and Sloane, arXiv:0912.2382) asserts
+    that every curling sequence started from a nonempty finite integer seed
+    eventually appends curling number 1. It remains open, and this package does
+    not prove it. This Lean 4 + Mathlib package proves 14 compared theorems
+    (14 of 14 claims; 212 verified declarations; zero sorry and zero
+    native_decide in the proof modules; standard axioms only): 5 independent
+    theorems not found in the logged searches (T3 seeds omitting 2,3,2,2,2,3
+    reach 1, without step bounds; T8 and T9 equivalent contrapositive constraints
+    on any never-1 orbit ruling out eventual squares of root length <= 13 and
+    bounded-root cubes at curling number 3; T13 and T14 record-cube reductions),
+    1 conditional recurrence engine (T2 suffix 2,2,2,3,2,2,2,3,2, vacuous if
+    the conjecture holds), 4 internal corollaries (T1, T4, T5, T6), and
+    4 theorems derivable from van de Bult et al. (arXiv:math/0602498) and not
+    claimed as new (T7, T10, T11, T12). Generated and checked by AI systems.
+    No human mathematician has yet refereed the proof.
+    https://mathdiscoveries.org/results/curling-number-conjecture-partial
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.CO", "math.NT"]
+  msc2020: ["11B83", "05A05", "11B85"]
+
+sources:
+  - title: "Curling Number Conjecture: Partial Results on Seed Families, Recurrent Words and Power Bounds"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/curling-number-conjecture-partial"
+    type: paper
+    location: "https://mathdiscoveries.org/results/curling-number-conjecture-partial"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Companion catalog page listing the 14 claims (5 independent not found in the logged searches, 1 conditional recurrence engine, 4 internal corollaries, 4 derivable from arXiv:math/0602498). Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "A slow-growing sequence defined by an unusual recurrence"
+    authors:
+      - "F. J. van de Bult"
+      - "D. C. Gijswijt"
+      - "J. P. Linderman"
+      - "N. J. A. Sloane"
+      - "A. R. Wilks"
+    id: "arXiv:math/0602498"
+    type: paper
+    location: "J. Integer Sequences 10 (2007), Article 07.1.2; arXiv:math/0602498"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Read in full (arXiv v1 text extraction). Source from which T7 (Section 5.1 plus append bound), T10 (Section 4.6 position 343 in A^(3) and Section 3), T11 (Section 4.6 position 42 in A^(2)), and T12 (adapting Section 3 Lemma 3 and Theorem 4) can be derived (not printed there for arbitrary seeds). Table 10 also records the length-6 {2, 3} starting string 2,2,2,3,2,2 extending to length 14 (eight appends before the first 1)."
+  - title: "Eight hateful sequences"
+    authors:
+      - "N. J. A. Sloane"
+    id: "arXiv:0805.2128"
+    type: paper
+    location: "arXiv:0805.2128 (v1, 14 May 2008)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Section 5 (The Curling Number Conjecture) and front matter read from the arXiv v1 PDF text extraction; the other seven sections were not read. Gives an earlier printed statement of the general Curling Number Conjecture for any finite string over any alphabet and presents the worked length-6 {2, 3} seed 2,2,2,3,2,2 extending for 14 terms (eight appends before the first 1, matching Table 10 of arXiv:math/0602498). In CurlingNumberPartial/Sanity.lean, the contribution on [2,2,2,3,2,2] is the formal verification of the two guarded premises of T8 and T9, not the orbit itself."
+  - title: "The curling number conjecture"
+    authors:
+      - "B. Chaffin"
+      - "N. J. A. Sloane"
+    id: "arXiv:0912.2382"
+    type: paper
+    location: "arXiv:0912.2382"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Read in full (arXiv v5 text extraction). States the Curling Number Conjecture as Conjecture 1, crediting van de Bult, Gijswijt, Linderman, Sloane, and Wilks (J. Integer Sequences 10 (2007), Article 07.1.2, arXiv:math/0602498); it remains open. The definitions of k and S in this package are copied from the formal-conjectures statement of this conjecture."
+  - title: "On curling numbers of integer sequences"
+    authors:
+      - "B. Chaffin"
+      - "J. P. Linderman"
+      - "N. J. A. Sloane"
+      - "A. R. Wilks"
+    id: "arXiv:1212.6102"
+    type: paper
+    location: "J. Integer Sequences 16 (2013), Article 13.4.3; arXiv:1212.6102"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Read in full (arXiv v3 text extraction). Reports maximal tail lengths Omega(n) for {2, 3} seeds (n <= 48, conjecturally up to 80), proves Theorem 7 and recurrences for c(n, k) (Theorems 8, 20), proves Theorem 23 (a first-disagreement merge argument assuming the conjecture, unlike T12 which does not assume it), and states in Section 6 that the conjecture remains open even for {2, 3} seeds."
+  - title: "The Curling Number Conjecture (Chaffin--Sloane; OEIS A094004) for Seeds with at Most One Adjacent Pair 22: Termination within N/2+18 Steps"
+    authors:
+      - "Yi Yu"
+    id: "doi:10.5281/zenodo.24703427"
+    type: paper
+    location: "Zenodo preprint (2026-11-30), doi:10.5281/zenodo.24703427"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Version record doi:10.5281/zenodo.24703428; read in full from TeX source. Written proof produced with AI assistance, not formalized in Lean. Gives step bound floor(N/2) + 18 for nonempty integer seeds of length N with at most one 22 (overlaps counted) and each b >= 4 occurring at most once. Every such seed avoids 2,2,2 and hence 2,3,2,2,2,3, so its reach-1 statement is contained in T3 (reaches_one_of_missing_232223_int); this package recovers none of the step bounds of doi:10.5281/zenodo.24703427, doi:10.5281/zenodo.24711952, or doi:10.5281/zenodo.24711964."
+  - title: "The Curling Number Conjecture (arXiv:0912.2382): A Logarithmic Termination Bound for Seeds with at Most One 22"
+    authors:
+      - "Yi Yu"
+    id: "doi:10.5281/zenodo.24711952"
+    type: paper
+    location: "Zenodo preprint (2026-12-01), doi:10.5281/zenodo.24711952"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Version record doi:10.5281/zenodo.24711953; read in full from TeX source. Written proof produced with AI assistance, not formalized in Lean. Gives step bound < 145 + 70 log_{3/2}(N + 1) for nonempty integer seeds of length N with at most one 22 (overlaps counted), at most one 4, and each b >= 5 occurring at most b - 2 times (and re-proves floor(N/2) + 18). Reach-1 statement is contained in T3; this package recovers none of the step bounds of doi:10.5281/zenodo.24703427, doi:10.5281/zenodo.24711952, or doi:10.5281/zenodo.24711964."
+  - title: "The Curling Number Conjecture (arXiv:0912.2382): A Uniform Bound Under an Arithmetic-Progression Condition"
+    authors:
+      - "Yi Yu"
+    id: "doi:10.5281/zenodo.24711964"
+    type: paper
+    location: "Zenodo preprint (2026-12-01), doi:10.5281/zenodo.24711964"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Concept DOI doi:10.5281/zenodo.24711963; read in full from TeX source. Written proof produced with AI assistance, not formalized in Lean. Gives uniform step bound min{floor(N/2) + 18, 78} appends for nonempty integer seeds of length N with no 222 satisfying its arithmetic-progression condition on 22-end positions and positions of values b >= 4. Every such seed avoids 2,2,2 and hence 2,3,2,2,2,3, so its reach-1 statement is contained in T3 (and T5); this package recovers none of the step bounds of doi:10.5281/zenodo.24703427, doi:10.5281/zenodo.24711952, or doi:10.5281/zenodo.24711964."
+
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Arxiv/0912.2382/CurlingNumberConjecture.lean"
+    relationship: adapts
+    note: "Lean 4 statement of the Curling Number Conjecture in google-deepmind/formal-conjectures. The definitions k and S in Challenge.lean and CurlingNumberPartial/Defs.lean are copied verbatim from it, with 0 imports of that repository; the conjecture is stated here as CurlingNumberConjecture and never assumed. The 14 compared theorems are partial results that file does not contain."
+
+status:
+  scope: "Lean 4 + Mathlib formalization of 14 compared theorems (14 of 14 claims; 212 declarations verified in CurlingNumberPartial/Verify.lean; Challenge.lean, Solution.lean, comparator.json), all proved with zero sorry, zero native_decide, and standard axioms only in Solution.lean and the CurlingNumberPartial library; Challenge.lean intentionally holds 14 sorry specification placeholders. The 14 compared theorems partition into 5 independent theorems not found in the logged searches (T3, T8, T9, T13, T14), 1 conditional recurrence engine vacuous if the conjecture holds (T2), 4 internal corollaries inside the deposit (T1, T4, T5, T6), and 4 theorems derivable from arXiv:math/0602498 and not claimed as new (T7, T10, T11, T12). Twelve theorems (T3-T14) carry concrete non-degenerate witnesses in CurlingNumberPartial/Sanity.lean (on T8 and T9 these exercise the finite pre-1 prefix; on T14 both sides of the equivalence are false). T2 and T1 carry Lean receipts recurrent_222322232_cond and recurrent_2223222_cond proving satisfiability iff not CurlingNumberConjecture. T10 and T12 are proved with no seed-length hypotheses. The conjecture itself is not proved, and no step bounds from Zenodo 24703427, 24711952, or 24711964 are recovered. Results left out of the compared set are listed with reasons in CurlingNumberPartial/BARRIERS.md."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems"
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using distinct AI systems for initial specification authoring, statement refinement, independent statement-fidelity review, and proof construction, paired with Lean 4 kernel checking on a cloud build machine (lake build, CurlingNumberPartial/Verify.lean, and the local specification comparison recorded in CurlingNumberPartial/receipt.json); specific model identifiers omitted in public reader copies, earlier proof-construction model versions, the specific model version of the statement refinement, and raw prompt/session transcripts are unrecorded in this archive."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "cloud build VM"
+      prompting_notes: "The human author selected the problem scope, built and operated the automated workflow, and curated the repository; automated AI systems carried out the mathematical work, Lean 4 formalization and statement-fidelity checks, while mechanical checking was performed by the Lean 4 kernel."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; distinct AI systems handled the mathematical work, Lean 4 formalization, and independent statement-fidelity review (one AI system authored the initial Challenge.lean specification, a separate AI system contributed the arbitrary-seed excursion formulations and docstrings, and an independent AI system performed both the statement-fidelity backtranslation and audit roles, while earlier proof-construction work mixed multiple model families; specific model identifiers omitted in public reader copies, historical proof-construction model versions, and raw prompt/session transcripts are unrecorded in this repository); the Lean 4 kernel (lake build and CurlingNumberPartial/Verify.lean axiom checks) performed mechanical checking. The package has not been submitted to the Palomar Registry. No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "All 14 compared theorems match the 14 claims of this finding (companion archive https://mathdiscoveries.org/results/curling-number-conjecture-partial). The Curling Number Conjecture is registered as an open problem (CurlingNumberPartial.CurlingNumberConjecture), stated and never assumed. Classification (5 + 1 + 4 + 4 = 14): 5 independent theorems not found in the logged searches (T3, T8, T9, T13, T14), 1 conditional recurrence engine (T2, satisfiable iff not CurlingNumberConjecture via recurrent_222322232_cond), 4 internal corollaries (T1 from T2, also conditional via recurrent_2223222_cond; T4, T5, T6 from T3, with T4's {2, 3} hypothesis unused), and 4 theorems derivable from arXiv:math/0602498 and not claimed as new (T7, T10, T11, T12). T8 and T9 are stated as implications in Lean and are equivalent by contraposition to constraints on any never-1 orbit; for terminating orbits their pre-1 guard activates only on the finite pre-1 prefix. T10 and T12 have no seed-length hypotheses. Results excluded from the compared set are listed in CurlingNumberPartial/BARRIERS.md."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI systems (automated statement-fidelity assessment)"
+  notes: "Kernel-checked in a full Lean 4.35 build of CurlingNumberPartial/Verify.lean on a cloud build machine, with the local specification comparison recorded in CurlingNumberPartial/receipt.json. An automated statement-fidelity assessment mapped the 14 formal statements, the definitions, the non-vacuity witnesses and the open-problem receipts against the informal claims; CurlingNumberPartial/fidelity.json records the ledger. Independent Palomar Comparator replay has not been run. No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "CurlingNumberPartial"
+  theorems:
+    - name: "recurrent_2223222"
+      informal: "[T1 — internal corollary of T2 at bound B + 2; conditional, vacuous if the conjecture holds] In every nonempty integer orbit that never reaches curling number 1, the word 2,2,2,3,2,2,2 is a suffix of arbitrarily late states (hypotheses satisfiable iff the Curling Number Conjecture fails)."
+    - name: "recurrent_222322232"
+      informal: "[T2 — conditional recurrence engine of T3; vacuous if the conjecture holds] In every nonempty integer orbit that never reaches curling number 1, the word 2,2,2,3,2,2,2,3,2 is a suffix of arbitrarily late states (hypotheses satisfiable iff the Curling Number Conjecture fails)."
+    - name: "reaches_one_of_missing_232223_int"
+      informal: "[T3 — independent, not found in the logged searches] Every nonempty integer seed that does not contain 2,3,2,2,2,3 as a contiguous factor eventually reaches curling number 1 (contains, without step bounds, the reach-1 statements of Zenodo 24703427, 24711952, and 24711964)."
+    - name: "reaches_one_of_missing_32223"
+      informal: "[T4 — internal corollary of T3; {2, 3} hypothesis unused] Every nonempty seed with all entries in {2, 3} that does not contain 3,2,2,2,3 as a contiguous factor eventually reaches curling number 1."
+    - name: "reaches_one_of_missing_three_twos_then_three"
+      informal: "[T5 — internal corollary of T3] Every nonempty integer seed that does not contain 2,2,2,3 as a contiguous factor eventually reaches curling number 1."
+    - name: "reaches_one_of_no_adjacent_two_three"
+      informal: "[T6 — internal corollary of T3] Every nonempty integer seed that does not contain 2,3 as a contiguous factor eventually reaches curling number 1."
+    - name: "curling_number_conjecture_of_no_consecutive_large_values"
+      informal: "[T7 — derivable from arXiv:math/0602498 Section 5.1 plus append bound, and corollary of T6; not claimed as new] Every nonempty integer seed in which no entry x >= 2 has x + 1 also an entry eventually reaches curling number 1."
+    - name: "reaches_one_of_eventual_squares_thirteen"
+      informal: "[T8 — independent, not found in the logged searches; never-1 orbit constraint] Equivalent by contraposition to: in every nonempty integer orbit that never reaches curling number 1, arbitrarily late states have no terminal square of nonempty root length at most 13. Stated in Lean as an implication guarded by (forall i <= t, k (S L i) != 1), which activates only on the finite pre-1 prefix for terminating seeds."
+    - name: "reaches_one_of_bounded_exact_three_periods"
+      informal: "[T9 — independent, not found in the logged searches; never-1 orbit constraint] Equivalent by contraposition to: in every nonempty integer orbit that never reaches curling number 1, for every P arbitrarily late curling-number-3 states have every terminal cube root of length > P. Stated in Lean as an implication guarded by (forall t < n, k (S L t) != 1), which activates only on the finite prefix up to the first 1 for terminating seeds."
+    - name: "fourth_power_root_le_eighty_five"
+      informal: "[T10 — derivable from arXiv:math/0602498 Sections 4.6 and 3; not claimed as new] After any stage n with curling number below 3 (no restriction on W.length), if every later curling number up to stage m is at most 4, then every terminal fourth power of the state at stage m has root length at most 85."
+    - name: "binary_run_has_crossing_cube"
+      informal: "[T11 — derivable from arXiv:math/0602498 Section 4.6; not claimed as new] In any run of 42 consecutive curling numbers in {2, 3}, the orbit first departs from the order-2 promoted word at an offset i < 41 where it emits 3 while promotedWord 2 emits 2, and every terminal cube of that state has root length greater than i / 3."
+    - name: "high_excursions_agree"
+      informal: "[T12 — derivable from arXiv:math/0602498 Section 3 adapting Lemma 3 and Theorem 4; related to arXiv:1212.6102 Theorem 23 without assuming the conjecture; not claimed as new] Two orbits, each immediately after any stage with curling number below a >= 1 (no restriction on A.length or B.length), produce the same curling numbers for as long as both stay at least a."
+    - name: "reaches_one_from_record_root"
+      informal: "[T13 — independent, not found in the logged searches] At a first terminal cube of minimal period p (where every earlier cube-bearing stage has minimum terminal cube period at most B, and seed length at most B < p) with curling number 3, if the orbit of the bare cube reaches 1 after t steps with t + 6B <= 3p + 2, then the full orbit reaches 1 after the same t further steps."
+    - name: "reaches_one_after_cube_record_iff"
+      informal: "[T14 — independent, not found in the logged searches] At a first terminal cube of minimal period p with seed length at most B < p <= m (where every earlier cube-bearing stage has minimum terminal cube period at most B), curling number 3 now and 2 one period earlier, the next state has curling number 1 iff its last 2p entries have curling number 1."
