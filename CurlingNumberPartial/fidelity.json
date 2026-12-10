@@ -53,12 +53,12 @@
     },
     {
       "claim_id": "missing_32223",
-      "informal_statement": "Internal corollary of T3 (the `{2, 3}` entry hypothesis is unused). Every nonempty seed `L` with every entry equal to `2` or `3` that does not contain `[3,2,2,2,3]` as a contiguous factor reaches one: `∃ n, k (S L n) = 1`.",
+      "informal_statement": "Internal corollary logically implied by T3 (the `{2, 3}` entry hypothesis is redundant in an alternative deduction from T3, whereas the shipped Lean proof in `Bank/ReachesOneOfMissing32223.lean` uses it directly to establish binary outputs and passes it to `factor_in_binary_seed`). Every nonempty seed `L` with every entry equal to `2` or `3` that does not contain `[3,2,2,2,3]` as a contiguous factor reaches one: `∃ n, k (S L n) = 1`.",
       "lean_theorem": "CurlingNumberPartial.reaches_one_of_missing_32223",
       "lean_statement_sha256": "e438b0ce2b95fc93b9714604750b651673a8b6a6a2162b0e3816c98d29ace41c",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean (reaches_one_of_missing_32223) and the informal claim ledger, T4. A nonempty seed over {2,3} omitting the contiguous factor 32223 reaches one. T4 retains the ledger’s binary premise even though forbidding this factor already implies T3’s omission for any integer seed. Sanity.lean: `reaches_one_of_missing_32223_nonvacuous` supplies [2,2,2,3,2,2,3] and certifies both binary membership and the five-entry exclusion.",
+      "justification": "Challenge.lean states T4 for a nonempty integer seed with every entry in {2, 3} and with no contiguous 32223. Main.lean (lines 72–76) passes binary to the bank theorem and uses infix_of_atEnd to translate the omission. Under the contradiction hypothesis never, output_in_seed_of_never_one puts each output in the seed. Applying binary gives bin, which forces the output preceding a recurrent 2223 block to be 3 via two_three_rise_after_three_twos. The proof then supplies binary itself to factor_in_binary_seed to transfer the resulting 32223 into the seed, contradicting omits (ReachesOneOfMissing32223.lean, lines 336–357). Separately, 232223 ends in 32223, so any integer seed omitting 32223 also omits 232223. T3 therefore implies the conclusion for every nonempty such seed without an alphabet restriction. Sanity.lean witnesses all T4 premises with [2,2,2,3,2,2,3].",
       "nonvacuous_witness": "CurlingNumberPartial.reaches_one_of_missing_32223_nonvacuous"
     },
     {
@@ -257,11 +257,10 @@
   ],
   "external_hypotheses": [],
   "scope": {
-    "summary": "The ledger in the informal claim ledger covers 14 compared theorems (5 independent not found in the logged searches, 1 conditional recurrence engine, 4 internal corollaries, 4 derivable from prior literature), 6 definitions (including 1 registered open problem), 6 domain-model checks, 3 footgun sign-offs, 12 non-vacuity witnesses, and 2 conditional-on-open-problem receipts. See Challenge.lean, Sanity.lean, BARRIERS.md, formalization.yaml and receipt.json (spec_footguns and sanity).",
+    "summary": "The ledger in the informal claim ledger covers 14 compared theorems (5 independent not found in the logged searches, 1 conditional recurrence engine, 4 internal corollaries, 4 derivable from prior literature), 6 definitions (including 1 registered open problem), 6 domain-model checks, 3 footgun sign-offs, 12 non-vacuity witnesses, and 2 conditional-on-open-problem receipts.",
     "disclosures": [
-      "I used staged text, JSON and hashes only. I performed no computational search, orbit simulation, numerical experiment or arithmetic replay. Literature classifications are those of the informal claim ledger.",
-      "I did not build or run Lean directly. Verify.lean contains the axiom queries. The supplied receipt.json has mode static_pre_seal, print_axioms_statements 212 and kernel_fidelity null."
+      "The supplied receipt.json records status = PASS, kernel_bound = true, allow_native_decide = false and declarations_verified = 212. The recorded axioms_stdout_sha256 is deae847d2724527d0708b0e5d87b4d3083f757a27d2fd5a2617c5babb6d43122. sanity.ok = true. The sanity.theorems list contains 24 public theorems: nonvacuous_witnesses = 12, positive_tests = 5 and negative_tests = 5, plus two conditional-equivalence theorems for T1 and T2. kernel_audit.ok = true, kernel_audit.spec_comparator_checked = 23 and kernel_audit.spec_mismatches = [] (0 mismatches). These are local specification checks against Challenge.lean. kernel_fidelity.ok = true and kernel_fidelity.spec_module = Challenge.",
+      "Literature classifications follow the staged ledger. The previous automated assessment’s finite checks of the five T3–T7 witness seeds and the two sides of the T14 witness supplied a check on the examples only."
     ]
-  },
-  "shipped_source_files": 67
+  }
 }
