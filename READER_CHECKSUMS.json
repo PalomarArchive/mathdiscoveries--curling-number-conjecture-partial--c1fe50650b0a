@@ -3,14 +3,6 @@
   "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its source digest and exact shipped bytes; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged.",
   "files": [
     {
-      "path": "CurlingNumberPartial/README.md",
-      "source_sha256": "07110b67c846a93237833ca42c34897a60632d3a4fbe6050bcd0b6b380b26f7c",
-      "source_lines": 17,
-      "reader_sha256": "257c111bb465c9c99eef36a0c72d71e4c453c34f255aa5a2820964b2f6205bec",
-      "reader_lines": 17,
-      "summary": "standalone reader metadata export; reader prose normalized"
-    },
-    {
       "path": "CurlingNumberPartial/fidelity.json",
       "source_sha256": "f150522234b5ae7c79bc1e0f4767642e4ae7c644eaa3b2295d57802cead14ee9",
       "source_lines": 307,
@@ -28,18 +20,18 @@
     },
     {
       "path": "README.md",
-      "source_sha256": "38fc13419d8a732af2d79d6d6e9c250e5c97535e9d2eeb10fe50b800efccee41",
+      "source_sha256": "867596f5c0e8dd653099453f571e2aa2301b7135e07ba272ecd868b5267e20e3",
       "source_lines": 83,
-      "reader_sha256": "5b929cfdfaf42a3f393609cffc326759f5c356f844e6dc3e460e830b3376c5fd",
+      "reader_sha256": "8afd31c92e486fad0e2e9b2665c0dd09b257f304065b1bd9c4d016cfe2caaf23",
       "reader_lines": 85,
       "summary": "reader checksum note added"
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "ea895f00351074bf2ceb480fdfb891ea1f030783e1da115e82c46dff99a208aa",
-      "source_lines": 179,
-      "reader_sha256": "338c07b40eaec90aa5370e87579a1dddc0f76e3cf07ed25510b3de4cef7bc036",
-      "reader_lines": 179,
+      "source_sha256": "fae9063834081ee5d7e8a32555c77b07ac7d058b2c783171dc1b773b6ccf7d6b",
+      "source_lines": 180,
+      "reader_sha256": "220ef3477cdb6b766ce017f959656e4de7eff07885d0099c0046f4683cd8fe54",
+      "reader_lines": 180,
       "summary": "standalone reader metadata export"
     }
   ]
