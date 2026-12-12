@@ -27,7 +27,7 @@ The 14 compared theorems are **not** 14 independent results (and the 212 verifie
    - **T2 `recurrent_222322232`:** Engine of T3; in any nonempty integer orbit that never reaches `1`, `2,2,2,3,2,2,2,3,2` is a suffix of arbitrarily late states. Its hypothesis is satisfiable if and only if `¬ CurlingNumberConjecture` (`recurrent_222322232_cond`).
 
 3. **Internal corollaries inside this deposit — not double-counted as independent (4 theorems).**
-   - **T1 `recurrent_2223222`:** Corollary of T2 at bound `B + 2` (likewise vacuous if the conjecture holds; `recurrent_2223222_cond`).
+   - **T1 `recurrent_2223222`:** Logically implied by T2 via an alternative deduction at bound `B + 2` (dropping the trailing `3, 2`; likewise vacuous if the conjecture holds, `recurrent_2223222_cond`); the shipped Lean proof (`CurlingNumberPartial/Bank/Recurrent2223222.lean`) instead extends recurrence of `2,2,2,3` (`recurrent_2223`) by three successive `2`s (`2,2,2,3` → `2,2,2,3,2` → `2,2,2,3,2,2` → `2,2,2,3,2,2,2`) via three kernel-checked (`decide +kernel`) `transfers` finite overlap checks in `recurrent_two_extension`.
    - **T4 `reaches_one_of_missing_32223`:** Logically implied by T3 (`3,2,2,2,3` is a factor of `2,3,2,2,2,3`, making the `{2, 3}` entry hypothesis redundant in that alternative deduction from T3); the shipped Lean proof (`CurlingNumberPartial/Bank/ReachesOneOfMissing32223.lean`) uses the `{2, 3}` hypothesis directly to constrain curling outputs to `{2, 3}` and transfer `3,2,2,2,3` back to the seed via `factor_in_binary_seed`.
    - **T5 `reaches_one_of_missing_three_twos_then_three`:** Corollary of T3 (`2,2,2,3` is a factor of `2,3,2,2,2,3`).
    - **T6 `reaches_one_of_no_adjacent_two_three`:** Corollary of T3 (`2,3` is a factor of `2,3,2,2,2,3`).
