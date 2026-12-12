@@ -3,6 +3,14 @@
   "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its source digest and exact shipped bytes; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged.",
   "files": [
     {
+      "path": "CITATION.cff",
+      "source_sha256": "af72741cc135cb9aca2655f8de3d511ab4d402f4f8383f9635e7885b6d281004",
+      "source_lines": 10,
+      "reader_sha256": "2e77c68f7aefd9f8c0c536688addfbf08ee3e88c25af41ab280ecebd323ab1b8",
+      "reader_lines": 11,
+      "summary": "standalone reader metadata export"
+    },
+    {
       "path": "CurlingNumberPartial/fidelity.json",
       "source_sha256": "a01eab05a4577b7ec7e22bdc07b65e6f454182a16466789c478799da90ccf0eb",
       "source_lines": 308,
@@ -22,7 +30,7 @@
       "path": "README.md",
       "source_sha256": "4a3a8bf7f16f69a38e139fe530ef4688a6d53c2c4bca0ae90826a2012e13af64",
       "source_lines": 83,
-      "reader_sha256": "9f5e48a114ddd5348652be101a5307584791a42dfe69dbb47a8be48aee6aa803",
+      "reader_sha256": "1a8fbdfc8b754db8e8c550dc4d0ee25ef2c4f56a2f958b1e1e513ffa1d99ae23",
       "reader_lines": 85,
       "summary": "reader checksum note added"
     },
@@ -33,13 +41,6 @@
       "reader_sha256": "d2b88bcd8076a5611cbaa1ab78eae8d38816229232df2c50acede81654a1e13f",
       "reader_lines": 180,
       "summary": "standalone reader metadata export"
-    },
-    {
-      "path": "CITATION.cff",
-      "source_sha256": "af72741cc135cb9aca2655f8de3d511ab4d402f4f8383f9635e7885b6d281004",
-      "source_lines": 10,
-      "reader_sha256": "2e77c68f7aefd9f8c0c536688addfbf08ee3e88c25af41ab280ecebd323ab1b8",
-      "reader_lines": 11
     }
   ]
 }
