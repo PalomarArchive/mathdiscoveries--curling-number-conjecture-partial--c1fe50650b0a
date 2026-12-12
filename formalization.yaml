@@ -35,12 +35,12 @@ sources:
   - title: "Curling Number Conjecture: Partial Results on Seed Families, Recurrent Words and Power Bounds"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/curling-number-conjecture-partial"
+    id: "https://doi.org/10.5281/zenodo.25109016"
     type: paper
-    location: "https://mathdiscoveries.org/results/curling-number-conjecture-partial"
+    location: "https://doi.org/10.5281/zenodo.25109016"
     relationship: formalizes
     author_endorsement: participated
-    note: "Companion catalog page and dated 2026-12-10 literature search log (arXiv, zbMATH, CORE, OEIS, MathOverflow/Math.SE, and Zenodo; Semantic Scholar and OpenAlex were attempted and incomplete due to HTTP 429 rate limiting) listing the 14 claims (5 independent absent from the cited prior work and 2026-12-10 search log, 1 conditional recurrence engine, 4 internal corollaries, 4 derivable from arXiv:math/0602498). Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+    note: "Companion catalog page and dated 2026-12-10 literature search log (arXiv, zbMATH, CORE, OEIS, MathOverflow/Math.SE, and Zenodo; Semantic Scholar and OpenAlex were attempted and incomplete due to HTTP 429 rate limiting) listing the 14 claims (5 independent absent from the cited prior work and 2026-12-10 search log, 1 conditional recurrence engine, 4 internal corollaries, 4 derivable from arXiv:math/0602498). Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/curling-number-conjecture-partial."
   - title: "A slow-growing sequence defined by an unusual recurrence"
     authors:
       - "F. J. van de Bult"
