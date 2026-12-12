@@ -5,21 +5,22 @@ project:
   name: "Curling Number Conjecture: Partial Results on Seed Families, Recurrent Words and Power Bounds"
   description: >-
     The Curling Number Conjecture (Chaffin and Sloane, arXiv:0912.2382) asserts
-    that every curling sequence from a nonempty integer seed eventually appends
-    1; it remains open and is not proved here. This Lean 4 + Mathlib package
-    proves 14 compared theorems (14 of 14 claims; 212 declarations in
-    Verify.lean; zero sorry, zero native_decide in proof modules; standard
-    axioms only): 5 independent theorems absent from cited prior work and the
-    2026-12-10 search log (T3 seeds omitting 2,3,2,2,2,3 reach 1, without step
-    bounds; T8 and T9 equivalent contrapositives: an orbit that never reaches 1
-    has arbitrarily late states with no terminal square of root length <= 13
-    and, for every bound P, arbitrarily late curling-number-3 stages at which
-    every terminal cube root is longer than P; T13 and T14 record-cube
-    reductions), 1 conditional recurrence engine (T2 suffix 2,2,2,3,2,2,2,3,2,
-    vacuous if the conjecture holds), 4 internal corollaries (T1, T4, T5, T6),
-    and 4 theorems derivable from arXiv:math/0602498, not claimed as new (T7,
-    T10, T11, T12). Generated and checked by AI systems. No human mathematician
-    has yet refereed the proof.
+    every nonempty integer seed's curling sequence eventually appends 1; it
+    remains open and is not proved here. This Lean 4 + Mathlib package proves
+    14 compared theorems (14 of 14 claims; 212 Verify.lean declarations; zero
+    sorry, zero native_decide in proof modules; standard axioms only): 5
+    independent theorems absent from cited prior work and 2026-12-10 search log
+    (T3 seeds omitting 2,3,2,2,2,3 reach 1, without step bounds; T8, T9
+    equivalent contrapositives: never-1 orbits have arbitrarily late states
+    without terminal squares of root length <= 13 and, for every P, arbitrarily
+    late curling-number-3 stages with every terminal cube root longer than P;
+    T13, T14 record-cube reductions), 1 conditional recurrence engine (T2 suffix
+    2,2,2,3,2,2,2,3,2, vacuous if the conjecture holds), 4 internal corollaries
+    (T1, T4-T6), and 4 theorems derivable from arXiv:math/0602498, not claimed
+    as new (T7; T10 bounding fourth-power roots, T11 forcing a cube to cross
+    the start of a run of 2s and 3s, T12 proving high excursions agree).
+    Generated and checked by AI systems. No human mathematician has yet
+    refereed the proof.
     https://mathdiscoveries.org/results/curling-number-conjecture-partial
   authors:
     - "Tyler B. Hughes"
